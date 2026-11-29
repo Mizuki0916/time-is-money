@@ -1,6 +1,21 @@
 {
- "generated_at": "2026-11-29T17:31:16.052519+09:00",
+ "generated_at": "2026-11-29T17:55:08.928764+09:00",
  "videos": [
+  {
+   "video_id": "RVwbxaNpLF0",
+   "title": "11/29【半導体株また騙し上げ⁉海外勢が日本株を9000億円大量売却‼】日経平均上昇○○警戒。キオクシア助かるか⁉️米国株、ナスダック、ハイテク株急騰。ドル円159円。仮想通貨BTC急落",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "published": "2026-11-29T08:29:26+00:00",
+   "overview": "",
+   "market_view": "",
+   "market": "",
+   "no_transcript": true,
+   "skip_reason": "動画が非公開・削除・配信予定などで取得できません",
+   "picks": []
+  },
   {
    "video_id": "VhTdgMeBGqc",
    "title": "明日の注目銘柄を見ていく！（キオクシア・JX金属・太陽誘電・三菱重工業・アドバンテスト・古河電工など）株式テクニカルチャート分析",
@@ -130,64 +145,6 @@
      "ticker": "4661",
      "stance": "bullish",
      "timestamp": "36:08"
-    }
-   ]
-  },
-  {
-   "video_id": "iB9tD27SwK0",
-   "title": "11/27,日本株,半導体株また騙し上げか⁉キオクシア急騰一時的⁉日経平均続伸。信用買い減ってない‼米国株、ナスダック、ハイテク株乱高下。ドル円159円。仮想通貨BTC急落",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "published": "2026-11-27T14:36:23+00:00",
-   "overview": "日経平均の大幅続伸や半導体株の自律反発に対し、ボリンジャーバンド25日線に向かう「騙し上げ」の可能性を警戒しています。12月の損益通算に向けた個人投資家の投げ売りが完了していないため、含み損を抱えた銘柄には強い戻り売り圧力がかかると分析。テクニカル指標や需給面を重視し、安易な底打ち判断を避けて慎重にリスク管理を行うよう呼びかけています。",
-   "market_view": "日経平均の急騰は25日移動平均線へ戻る一時的な反発の範囲内であり、12月の損益通算売りを控えて戻り売りや二番底形成を警戒するスタンスです。",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "キオクシア",
-     "ticker": "285A",
-     "stance": "bearish",
-     "timestamp": "27:44"
-    },
-    {
-     "name": "東京エレクトロン",
-     "ticker": "8035",
-     "stance": "bearish",
-     "timestamp": "1:03:24"
-    },
-    {
-     "name": "JX金属",
-     "ticker": "5016",
-     "stance": "neutral",
-     "timestamp": "03:16"
-    },
-    {
-     "name": "シフト",
-     "ticker": "3697",
-     "stance": "bullish",
-     "timestamp": "11:22"
-    },
-    {
-     "name": "イビデン",
-     "ticker": "4062",
-     "stance": "bearish",
-     "timestamp": "20:54"
-    },
-    {
-     "name": "積水ハウス",
-     "ticker": "1928",
-     "stance": "neutral",
-     "timestamp": "13:28"
-    },
-    {
-     "name": "パン・パシフィック・インターナショナルホールディングス",
-     "ticker": "7532",
-     "stance": "neutral",
-     "timestamp": "1:00:41"
     }
    ]
   },

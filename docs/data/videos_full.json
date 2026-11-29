@@ -1,6 +1,23 @@
 {
  "videos": [
   {
+   "video_id": "RVwbxaNpLF0",
+   "title": "11/29【半導体株また騙し上げ⁉海外勢が日本株を9000億円大量売却‼】日経平均上昇○○警戒。キオクシア助かるか⁉️米国株、ナスダック、ハイテク株急騰。ドル円159円。仮想通貨BTC急落",
+   "published": "2026-11-29T08:29:26+00:00",
+   "description": "◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n◆爆益戦略\n①https://youtu.be/oYvsDRcrXdw\n②https://youtu.be/GIkbz__uwn0\n③https",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "no_transcript": true,
+   "skip_reason": "動画が非公開・削除・配信予定などで取得できません",
+   "attempts": 1,
+   "overview": "",
+   "market_view": "",
+   "market": "",
+   "picks": []
+  },
+  {
    "video_id": "6RlQyQnOsBU",
    "title": "11/28【半導体株また騙し上げ⁉海外勢が日本株を9000億円大量売却‼】日経平均上昇○○警戒。キオクシア助かるか⁉️米国株、ナスダック、ハイテク株急騰。ドル円159円。仮想通貨BTC急落",
    "published": "2026-11-28T03:00:02+00:00",
@@ -82,137 +99,6 @@
       "信用倍率高止まりによる二極化相場において、需給の良好な内需・選好銘柄として底堅い上昇が期待される。"
      ],
      "timestamp": "36:08",
-     "confidence": "medium"
-    }
-   ]
-  },
-  {
-   "video_id": "iB9tD27SwK0",
-   "title": "11/27,日本株,半導体株また騙し上げか⁉キオクシア急騰一時的⁉日経平均続伸。信用買い減ってない‼米国株、ナスダック、ハイテク株乱高下。ドル円159円。仮想通貨BTC急落",
-   "published": "2026-11-27T14:36:23+00:00",
-   "description": "◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n◆爆益戦略\n①https://youtu.be/oYvsDRcrXdw\n②https://youtu.be/GIkbz__uwn0\n③https",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "no_transcript": false,
-   "skip_reason": "",
-   "overview": "日経平均の大幅続伸や半導体株の自律反発に対し、ボリンジャーバンド25日線に向かう「騙し上げ」の可能性を警戒しています。12月の損益通算に向けた個人投資家の投げ売りが完了していないため、含み損を抱えた銘柄には強い戻り売り圧力がかかると分析。テクニカル指標や需給面を重視し、安易な底打ち判断を避けて慎重にリスク管理を行うよう呼びかけています。",
-   "market_view": "日経平均の急騰は25日移動平均線へ戻る一時的な反発の範囲内であり、12月の損益通算売りを控えて戻り売りや二番底形成を警戒するスタンスです。",
-   "market": "JP",
-   "picks": [
-    {
-     "name": "キオクシア",
-     "name_en": "Kioxia Holdings Corporation",
-     "ticker": "285A",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "リバランス後の買い一巡と戻り売りに警戒",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "TOPIXリバランス需要や空売りの踏み上げで急騰したが、過去数ヶ月で買った信用買いの含み損が多く残る。",
-      "ボリンジャーバンド25日線付近までの戻り後は、12月の損益通算売りを含めて戻り売り圧力に警戒が必要とされる。"
-     ],
-     "timestamp": "27:44",
-     "confidence": "high"
-    },
-    {
-     "name": "東京エレクトロン",
-     "name_en": "Tokyo Electron Limited",
-     "ticker": "8035",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "100日・200日線のデッドクロス控え下落警戒",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "100日移動平均線と200日移動平均線のデッドクロス形成が控えており、戻り一巡後の再下落に注意が必要。"
-     ],
-     "timestamp": "1:03:24",
-     "confidence": "medium"
-    },
-    {
-     "name": "JX金属",
-     "name_en": "JX Advanced Metals Corporation",
-     "ticker": "5016",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "自律反発後の中央線までの起動修正を注視",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "フィボナッチ423.6%戻しライン付近からの反転上昇で、ボリンジャーバンドから日足が一旦剥がれている。",
-      "MACD等のゴールデンクロスが形成されても、ボリバン中央線までの起動修正後の騙し上げや再下落に警戒が必要。"
-     ],
-     "timestamp": "03:16",
-     "confidence": "medium"
-    },
-    {
-     "name": "シフト",
-     "name_en": "SHIFT Inc.",
-     "ticker": "3697",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "5日・25日線のGC形成で短期上値追い期待",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "5日線と25日線のゴールデンクロス形成が近く、短期的にフィボナッチのレッドゾーンを目指す展開を期待。"
-     ],
-     "timestamp": "11:22",
-     "confidence": "medium"
-    },
-    {
-     "name": "イビデン",
-     "name_en": "IBIDEN CO., LTD.",
-     "ticker": "4062",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "信用買いの捕まりが多く戻り売り圧力強し",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "直近1週間以外の買い方は半年近く含み損を抱えており、ボリバン25日線付近まで戻っても戻り売り圧力が非常に強い。"
-     ],
-     "timestamp": "20:54",
-     "confidence": "medium"
-    },
-    {
-     "name": "積水ハウス",
-     "name_en": "Sekisui House, Ltd.",
-     "ticker": "1928",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "配当を取りつつレンジ推移を見守る中長期向け",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "需給面は良好だがチャートはボックス圏の推移であり、高配当を受け取りながらの中長期投資に向く形状。"
-     ],
-     "timestamp": "13:28",
-     "confidence": "low"
-    },
-    {
-     "name": "パン・パシフィック・インターナショナルホールディングス",
-     "name_en": "Pan Pacific International Holdings Corporation",
-     "ticker": "7532",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "200日線タッチでの一部利益確定売りを推奨",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "バンドウォーク調整後にパラボリックやMACDが下落トレンドを示しており、200日線付近での一部利確を推奨。"
-     ],
-     "timestamp": "1:00:41",
      "confidence": "medium"
     }
    ]
