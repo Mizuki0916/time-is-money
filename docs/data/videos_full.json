@@ -3,19 +3,99 @@
   {
    "video_id": "RVwbxaNpLF0",
    "title": "11/29【半導体株また騙し上げ⁉海外勢が日本株を9000億円大量売却‼】日経平均上昇○○警戒。キオクシア助かるか⁉️米国株、ナスダック、ハイテク株急騰。ドル円159円。仮想通貨BTC急落",
-   "published": "2026-11-29T08:29:26+00:00",
+   "published": "2026-11-29T14:09:33+00:00",
    "description": "◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n◆爆益戦略\n①https://youtu.be/oYvsDRcrXdw\n②https://youtu.be/GIkbz__uwn0\n③https",
    "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
    "channel_name": "Sho's投資情報局",
    "channel_short": "Sho",
    "slot": 3,
-   "no_transcript": true,
-   "skip_reason": "この動画には字幕がありません",
-   "attempts": 6,
-   "overview": "",
-   "market_view": "",
-   "market": "",
-   "picks": []
+   "no_transcript": false,
+   "skip_reason": "",
+   "overview": "動画では、12月頭にかけての日本株および半導体株の動向について解説されています。2018年の相場パターンと同様に12月前半に天井をつけて下落する展開や移動平均線のデッドクロス形成を警戒しつつ、信用買残が積み上がった銘柄の受給悪化や年末の損益通算売りへの注意を呼びかけています。任天堂やオリエンタルランドのような回転の効いた受給の軽い銘柄と、キオクシアなど需給の重い銘柄の二極化が指摘されています。",
+   "market_view": "2018年と同様の12月頭にかけての上昇後の下落や移動平均線のデッドクロス形成を警戒し、年末に向けた投げ売りへのリスク管理を推奨しています。",
+   "market": "MIX",
+   "picks": [
+    {
+     "name": "任天堂",
+     "name_en": "Nintendo Co., Ltd.",
+     "ticker": "7974",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "信用買いが多くとも含み益で受給は軽め",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "半年前の安値圏で買われた信用買いが多く含み益状態のため老狽売りが出にくく、見た目ほど受給は重くない。"
+     ],
+     "timestamp": "07:26",
+     "confidence": "medium"
+    },
+    {
+     "name": "ソニーグループ",
+     "name_en": "Sony Group Corporation",
+     "ticker": "6758",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "捕まっている投資家が少なく受給良好",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "半年前の高値で買っていた層の投げ売りは完了しており、直近の極一部以外は捕まっておらず回転が効いている。"
+     ],
+     "timestamp": "10:11",
+     "confidence": "medium"
+    },
+    {
+     "name": "オリエンタルランド",
+     "name_en": "Oriental Land Co., Ltd.",
+     "ticker": "4661",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "信用売りが多く踏み上げで受給軽め",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "信用買いよりも信用売りの残高が多く踏み上げによる上昇となっており、捕まっている層が少なく受給が軽い。"
+     ],
+     "timestamp": "10:44",
+     "confidence": "medium"
+    },
+    {
+     "name": "キオクシアホールディングス",
+     "name_en": "Kioxia Holdings Corporation",
+     "ticker": "285A",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "膨大な信用買残により受給悪化が継続",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "信用買残が約2300万株と高水準で捕まっている投資家が多く、年末や期日の4月に向け売り圧力が続く恐れがある。"
+     ],
+     "timestamp": "12:45",
+     "confidence": "high"
+    },
+    {
+     "name": "アドバンテスト",
+     "name_en": "Advantest Corporation",
+     "ticker": "6857",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "12月頭のデッドクロス形成に警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "12月頭に25日線と200日線のデッドクロス形成が予定されており、上昇しても25日移動平均線で頭を抑えられる展開に注意。"
+     ],
+     "timestamp": "39:03",
+     "confidence": "medium"
+    }
+   ]
   },
   {
    "video_id": "6RlQyQnOsBU",
