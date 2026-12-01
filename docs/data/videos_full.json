@@ -206,9 +206,9 @@
    ]
   },
   {
-   "video_id": "RVwbxaNpLF0",
-   "title": "11/29【半導体株また騙し上げ⁉海外勢が日本株を9000億円大量売却‼】日経平均上昇○○警戒。キオクシア助かるか⁉️米国株、ナスダック、ハイテク株急騰。ドル円159円。仮想通貨BTC急落",
-   "published": "2026-11-29T14:09:33+00:00",
+   "video_id": "imWkBTBRsJw",
+   "title": "11/30【日本株、半導体株爆上げに油断するな‼空売り勢木端微塵】日経平均６万円回復→１２月急落か⁉キオクシア高値掴み助かる⁉️米国株、ナスダック、ハイテク株急騰。ドル円159円。仮想通貨BTC急落",
+   "published": "2026-11-30T09:15:00+00:00",
    "description": "◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n◆爆益戦略\n①https://youtu.be/oYvsDRcrXdw\n②https://youtu.be/GIkbz__uwn0\n③https",
    "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
    "channel_name": "Sho's投資情報局",
@@ -216,88 +216,77 @@
    "slot": 3,
    "no_transcript": false,
    "skip_reason": "",
-   "overview": "動画では、12月頭にかけての日本株および半導体株の動向について解説されています。2018年の相場パターンと同様に12月前半に天井をつけて下落する展開や移動平均線のデッドクロス形成を警戒しつつ、信用買残が積み上がった銘柄の受給悪化や年末の損益通算売りへの注意を呼びかけています。任天堂やオリエンタルランドのような回転の効いた受給の軽い銘柄と、キオクシアなど需給の重い銘柄の二極化が指摘されています。",
-   "market_view": "2018年と同様の12月頭にかけての上昇後の下落や移動平均線のデッドクロス形成を警戒し、年末に向けた投げ売りへのリスク管理を推奨しています。",
-   "market": "MIX",
+   "overview": "日経平均株価はAI半導体株の反発により大幅続進したものの、アナリストは信用買い残の高止まりや空売り燃料の不足を指摘し、現在の上昇を短命なショートカバーと分析しています。2018年相場の類似性から12月に向けた騙し上げや急落のリスクを警戒する姿勢を示しました。個別銘柄では、戻り売りの圧力が強い半導体関連株よりも、需給が軽く移動平均線がゴールデンクロスを形成しているバリュー株を評価しています。",
+   "market_view": "半導体株中心の反発は一時的なショートカバーによる騙し上げの可能性が高く、12月の損益通算売りや金利イベントを控えて急落を警戒すべき局面です。",
+   "market": "JP",
    "picks": [
     {
-     "name": "任天堂",
-     "name_en": "Nintendo Co., Ltd.",
-     "ticker": "7974",
+     "name": "日経平均株価",
+     "name_en": "Nikkei 225",
+     "ticker": "",
      "market": "JP",
-     "stance": "neutral",
-     "stance_note": "信用買いが多くとも含み益で受給は軽め",
+     "stance": "bearish",
+     "stance_note": "ショートカバー主導の反発は短命で12月の急落を警戒",
      "target_price": "",
      "entry": "",
      "stop": "",
      "reasons": [
-      "半年前の安値圏で買われた信用買いが多く含み益状態のため老狽売りが出にくく、見た目ほど受給は重くない。"
+      "空売り比率低下でメイン燃料が不足しておりショートカバーによる上昇は短命に終わる可能性が高い。",
+      "200日移動平均線と下位移動平均線のデッドクロス懸念があり2018年同様の騙し上げを警戒。",
+      "信用買残が5.6兆円規模で高止まりしており12月の損益通算による投げ売り圧力が強い。"
      ],
-     "timestamp": "07:26",
+     "timestamp": "01:20",
+     "confidence": "high"
+    },
+    {
+     "name": "キオクシア",
+     "name_en": "Kioxia Holdings",
+     "ticker": "285A",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "自律反発に過ぎず高値掴みの投げ売り圧力を警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "3日連続続伸で25日移動平均線への軌道修正が入っているが単なるテクニカルリバウンドに過ぎない。",
+      "高値圏で信用買いした投資家の含み損が多く12月の期日売りや損益通算による売りに押されやすい。"
+     ],
+     "timestamp": "35:14",
+     "confidence": "high"
+    },
+    {
+     "name": "オリエンタルランド",
+     "name_en": "Oriental Land",
+     "ticker": "4661",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "需給が軽く長期移動平均線のゴールデンクロスが強み",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "6月安値からの反転上昇が継続しており200日移動平均線と長期線がゴールデンクロスを形成。",
+      "信用需給が良好で売り圧力が軽いため年末に向けて右肩上がりのトレンドが持続しやすい形状。"
+     ],
+     "timestamp": "41:30",
      "confidence": "medium"
     },
     {
      "name": "ソニーグループ",
-     "name_en": "Sony Group Corporation",
+     "name_en": "Sony Group",
      "ticker": "6758",
      "market": "JP",
-     "stance": "neutral",
-     "stance_note": "捕まっている投資家が少なく受給良好",
+     "stance": "bullish",
+     "stance_note": "6月安値からのゴールデンクロス形成で好需給を維持",
      "target_price": "",
      "entry": "",
      "stop": "",
      "reasons": [
-      "半年前の高値で買っていた層の投げ売りは完了しており、直近の極一部以外は捕まっておらず回転が効いている。"
+      "6月ボトムから200日移動平均線と断続的なゴールデンクロスを形成し着実に買われている点。",
+      "信用需給が改善しておりボラティリティの高い半導体株に比べて安定した底堅さを維持している。"
      ],
-     "timestamp": "10:11",
-     "confidence": "medium"
-    },
-    {
-     "name": "オリエンタルランド",
-     "name_en": "Oriental Land Co., Ltd.",
-     "ticker": "4661",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "信用売りが多く踏み上げで受給軽め",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "信用買いよりも信用売りの残高が多く踏み上げによる上昇となっており、捕まっている層が少なく受給が軽い。"
-     ],
-     "timestamp": "10:44",
-     "confidence": "medium"
-    },
-    {
-     "name": "キオクシアホールディングス",
-     "name_en": "Kioxia Holdings Corporation",
-     "ticker": "285A",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "膨大な信用買残により受給悪化が継続",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "信用買残が約2300万株と高水準で捕まっている投資家が多く、年末や期日の4月に向け売り圧力が続く恐れがある。"
-     ],
-     "timestamp": "12:45",
-     "confidence": "high"
-    },
-    {
-     "name": "アドバンテスト",
-     "name_en": "Advantest Corporation",
-     "ticker": "6857",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "12月頭のデッドクロス形成に警戒",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "12月頭に25日線と200日線のデッドクロス形成が予定されており、上昇しても25日移動平均線で頭を抑えられる展開に注意。"
-     ],
-     "timestamp": "39:03",
+     "timestamp": "42:25",
      "confidence": "medium"
     }
    ]
@@ -490,6 +479,142 @@
    ]
   },
   {
+   "video_id": "ofeGGZ2xlfI",
+   "title": "日経平均終値6万円回復　キオクシアHD連騰！今日の活況銘柄を見てみる！（キオクシア・フジクラ・古河電工・イビデン・太陽誘電・ソフトバンクグループ・アドバンテストなど）株式テクニカルチャート分析",
+   "published": "2026-11-30T07:24:17+00:00",
+   "description": "🔽「トレーダーTOMO」公式LINE\n僕の11月の成績を近々で配信予定。\n→https://s.lmes.jp/landing-qr/1657820518-NAQPjGEP?uLand=FaD59s\n\n🔽日本株オンラインサロンは日付回って12/1から新規募集開始！\nエンジョイプランはいつでも初月無料で参加できます★\n→　https://yoor.jp/door/tradertomo\n\n※ 参加プラン別のサービス内容はこちらの動画で解説しています。\n→https://youtu.be/AGZetFvA-Xk?si=Qy_ctky7kW1QSOHX\n\n株好きが集まる楽しいサロンを目指してます♪\n初心者歓迎です～ご参加お待ちしています！\n\n🔽サブチャンネルもやってます＾＾\nhttps://www.youtube.com/@TOMO-subtrader\n\n---------------------",
+   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
+   "channel_name": "トレーダーTOMO",
+   "channel_short": "TOMO",
+   "slot": 2,
+   "no_transcript": false,
+   "skip_reason": "",
+   "overview": "日経平均株価が6万円台を回復し地合いが好転する中、活況を呈している半導体・電線関連の個別銘柄についてテクニカルチャートと需給面から分析を行っています。イビデンの2兆円規模の大型投資報道や、キオクシアHD、フジクラ、古河電工といった主要銘柄の売買タイミングや意識される節目ライン、信用残の動向などを詳しく解説しています。",
+   "market_view": "日経平均は5万4000円付近からの反発により底固めを完了し、節目となる6万円台を回復して上昇トレンドへ向かう力強い動きを見せています。",
+   "market": "JP",
+   "picks": [
+    {
+     "name": "キオクシアホールディングス",
+     "name_en": "Kioxia Holdings Corporation",
+     "ticker": "285A",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "9500円付近の支持線と信用売り残から続伸期待",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "200円ごとの節目が効いており9500円付近で引け明日の支持線として狙いやすいため。",
+      "個人の売り残が増加傾向で株価上昇の燃料となりやすくJPモルガンも買い戻しているため。"
+     ],
+     "timestamp": "03:48",
+     "confidence": "high"
+    },
+    {
+     "name": "フジクラ",
+     "name_en": "Fujikura Ltd.",
+     "ticker": "5803",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "2400円固め完了と出来高増加で狙い目",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "2400円の節目固めが後場で完了し、3本連続の陽線で足型が非常に改善しているため。",
+      "出来高が7000万株と十分な水準についておりデイトレでも優先的に狙いやすいため。"
+     ],
+     "timestamp": "05:35",
+     "confidence": "high"
+    },
+    {
+     "name": "古河電気工業",
+     "name_en": "Furukawa Electric Co., Ltd.",
+     "ticker": "5801",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "2000円上抜けと好需給で続伸狙い",
+     "target_price": "",
+     "entry": "",
+     "stop": "2030円または2000円",
+     "reasons": [
+      "節目となる2000円を上抜けて2033円で引け、3本連続陽線で高値更新の形となったため。",
+      "出来高6000万株に対し個人の信用買い残が減少傾向で非常に良好な需給となっているため。"
+     ],
+     "timestamp": "06:31",
+     "confidence": "high"
+    },
+    {
+     "name": "イビデン",
+     "name_en": "IBIDEN CO., LTD.",
+     "ticker": "4062",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "大型投資報道と5600円突破で足型改善",
+     "target_price": "",
+     "entry": "5600円上部",
+     "stop": "",
+     "reasons": [
+      "AI半導体部品の生産体制強化に向けた2兆円規模の大型投資報道が好感を呼んでいるため。",
+      "5600円の節目を上抜け3本連続の陽線を形成しており明日以降本格的に狙えるため。"
+     ],
+     "timestamp": "07:58",
+     "confidence": "high"
+    },
+    {
+     "name": "太陽誘電",
+     "name_en": "Taiyo Yuden Co., Ltd.",
+     "ticker": "6976",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "7200円実体上抜けで売り圧弱まり期待",
+     "target_price": "",
+     "entry": "7200円上部",
+     "stop": "",
+     "reasons": [
+      "前回の高値7200円ラインを終値の実体部分で残せており売り圧力が弱まっているため。",
+      "チャートの足型が非常に良くなっており、節目7200円上部に絞って狙いやすいため。"
+     ],
+     "timestamp": "09:41",
+     "confidence": "high"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "name_en": "SoftBank Group Corp.",
+     "ticker": "9984",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "下値確認も上値重く出来高減少が懸念",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "ギャップアップ後に下髭を伸ばして下値を確認できたものの、上の推進力が弱いため。",
+      "出来高が減少傾向にあり、個人の信用買い残の量が多いため上値の重さが懸念されるため。"
+     ],
+     "timestamp": "10:48",
+     "confidence": "high"
+    },
+    {
+     "name": "アドバンテスト",
+     "name_en": "Advantest Corporation",
+     "ticker": "6857",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "2万8000円固めで上を目指せる展開",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "2万8000円の節目ラインをしっかり固めて下髭陽線で引ける力強い動きとなったため。",
+      "前回高値ラインを意識した動きだが個人の信用残が多くなく上を目指せる足型のため。"
+     ],
+     "timestamp": "11:31",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
    "video_id": "VhTdgMeBGqc",
    "title": "明日の注目銘柄を見ていく！（キオクシア・JX金属・太陽誘電・三菱重工業・アドバンテスト・古河電工など）株式テクニカルチャート分析",
    "published": "2026-11-29T03:00:22+00:00",
@@ -648,41 +773,6 @@
      ],
      "timestamp": "15:35",
      "confidence": "medium"
-    }
-   ]
-  },
-  {
-   "video_id": "rX5ynLK-cDE",
-   "title": "キオクシアHD（285A）　まだまだ上がるか？株式テクニカルチャート分析",
-   "published": "2026-11-28T09:00:02+00:00",
-   "description": "🔽日本株オンラインサロンやってます！波乱の相場を乗り切ろう🌊\nエンジョイプランはいつでも初月無料で参加できます★\n→　https://yoor.jp/door/tradertomo\n\n※ 参加プラン別のサービス内容はこちらの動画で解説しています。\n→https://youtu.be/AGZetFvA-Xk?si=Qy_ctky7kW1QSOHX\n\n株好きが集まる楽しいサロンを目指してます♪\n初心者歓迎です～ご参加お待ちしています！\n\n🔽サブチャンネルもやってます＾＾\nhttps://www.youtube.com/@TOMO-subtrader\n\n---------------------------------------------\n🔽公式LINEやってます！ともだち登録お願いします☆\n---------------------------------------------\n\n「うね",
-   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-   "channel_name": "トレーダーTOMO",
-   "channel_short": "TOMO",
-   "slot": 2,
-   "no_transcript": false,
-   "skip_reason": "",
-   "overview": "米国市場の回復や日経平均先物の上昇を受け、相場の回復局面が期待される中で先導株としてキオクシアHD(285A)のテクニカル・需給分析を行っています。TOPIX不動株比率引き上げに伴うパッシブ資金流入期待に加え、機関の空売り減少や信用取引におけるしこり玉の解消といった需給改善を指摘。上抜けた8000円ラインを維持できれば、1万円への節目到達を目指せると分析しています。",
-   "market_view": "米国相場の底堅さや日経平均先物のプラス圏推移により、週明けの日本相場は下落トレンドラインを上抜けて回復局面へ入るかの重要な局面を迎えています。",
-   "market": "MIX",
-   "picks": [
-    {
-     "name": "キオクシアホールディングス",
-     "name_en": "Kioxia Holdings",
-     "ticker": "285A",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "8000円維持で早期の1万円回復を目指す",
-     "target_price": "10000円",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "TOPIXの不動株比率引き上げによる資金流入期待や、機関投資家の空売り残高減少により需給の改善が進んでいる点。",
-      "信用売買データから買い手の入れ替わりによる新陳代謝が進み、含み損を抱えたしこり玉が減少したと考えられる点。",
-      "重たかった8000円のラインを上抜けできたため、同ラインを割り込まずに推移できれば1万円回復を狙える点。"
-     ],
-     "timestamp": "03:52",
-     "confidence": "high"
     }
    ]
   },
