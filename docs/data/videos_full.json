@@ -1,6 +1,57 @@
 {
  "videos": [
   {
+   "video_id": "Rotbu8YS_IE",
+   "title": "12/1【日本株空売り激減継続ヤバい‼日経平均爆上げの燃料枯渇。半導体株戻り高値は売りか⁉】キオクシア高値掴み助かる⁉ドル円159円。米国株、ナスダック、半導体株続伸。仮想通貨BTC弱い",
+   "published": "2026-12-01T09:15:01+00:00",
+   "description": "◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n◆爆益戦略\n①https://youtu.be/oYvsDRcrXdw\n②https://youtu.be/GIkbz__uwn0\n③https",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "no_transcript": false,
+   "skip_reason": "",
+   "overview": "日経平均株価は反発したものの、市場全体の信用売り残が8000億円を下回って上昇の燃料が枯渇しており、中央線までの戻り後は典型的な下落パターンに沿った再下落が警戒されています。個別では半導体株などで自律反発が見られるものの、依然として過去の高値で捕まった信用買い残が多く、年末に向けた損益通算などの投げ売り圧力が続くと分析されています。焦らず需給の良好な銘柄を見極める姿勢が示されています。",
+   "market_view": "日経平均は移動平均の中央線への戻りを試す局面ですが、空売り燃料の不足からショートカバーは短命に終わる可能性が高く、PER16倍水準の上値抵抗や二重底(ダブルボトム)形成への警戒が必要です。",
+   "market": "JP",
+   "picks": [
+    {
+     "name": "日経平均株価",
+     "name_en": "Nikkei 225",
+     "ticker": "N225",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "中央線戻り後の下落パターン継続を警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "移動平均線中央線までの軌道修正が入っているが、過去のパターンから戻り後に再下落へ転じるリスクが高いため。",
+      "市場の信用売り残が8000億円未満と空売り燃料が枯渇しており、ショートカバーによる持続的な上昇が期待できないため。"
+     ],
+     "timestamp": "01:06",
+     "confidence": "high"
+    },
+    {
+     "name": "キオクシアホールディングス",
+     "name_en": "Kioxia Holdings Corporation",
+     "ticker": "285A",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "信用買い残のしこりによる戻り売り警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "直近で信用買い残がわずかに減少したものの高値掴みのしこりが大きく、上値の重い展開が予想されるため。",
+      "年末の損益通算最終日に向けて高値期日到来に伴う投げ売り圧力が依然として残っているため。"
+     ],
+     "timestamp": "36:40",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
    "video_id": "BUM8RS-fPms",
    "title": "11/30【日本株、半導体株爆上げに油断するな‼空売り勢木端微塵】日経平均６万円回復→１２月急落か⁉キオクシア高値掴み助かる⁉️米国株、ナスダック、ハイテク株急騰。ドル円159円。仮想通貨BTC急落",
    "published": "2026-11-30T14:25:26+00:00",
@@ -202,92 +253,6 @@
      ],
      "timestamp": "59:40",
      "confidence": "low"
-    }
-   ]
-  },
-  {
-   "video_id": "imWkBTBRsJw",
-   "title": "11/30【日本株、半導体株爆上げに油断するな‼空売り勢木端微塵】日経平均６万円回復→１２月急落か⁉キオクシア高値掴み助かる⁉️米国株、ナスダック、ハイテク株急騰。ドル円159円。仮想通貨BTC急落",
-   "published": "2026-11-30T09:15:00+00:00",
-   "description": "◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n◆爆益戦略\n①https://youtu.be/oYvsDRcrXdw\n②https://youtu.be/GIkbz__uwn0\n③https",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "no_transcript": false,
-   "skip_reason": "",
-   "overview": "日経平均株価はAI半導体株の反発により大幅続進したものの、アナリストは信用買い残の高止まりや空売り燃料の不足を指摘し、現在の上昇を短命なショートカバーと分析しています。2018年相場の類似性から12月に向けた騙し上げや急落のリスクを警戒する姿勢を示しました。個別銘柄では、戻り売りの圧力が強い半導体関連株よりも、需給が軽く移動平均線がゴールデンクロスを形成しているバリュー株を評価しています。",
-   "market_view": "半導体株中心の反発は一時的なショートカバーによる騙し上げの可能性が高く、12月の損益通算売りや金利イベントを控えて急落を警戒すべき局面です。",
-   "market": "JP",
-   "picks": [
-    {
-     "name": "日経平均株価",
-     "name_en": "Nikkei 225",
-     "ticker": "",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "ショートカバー主導の反発は短命で12月の急落を警戒",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "空売り比率低下でメイン燃料が不足しておりショートカバーによる上昇は短命に終わる可能性が高い。",
-      "200日移動平均線と下位移動平均線のデッドクロス懸念があり2018年同様の騙し上げを警戒。",
-      "信用買残が5.6兆円規模で高止まりしており12月の損益通算による投げ売り圧力が強い。"
-     ],
-     "timestamp": "01:20",
-     "confidence": "high"
-    },
-    {
-     "name": "キオクシア",
-     "name_en": "Kioxia Holdings",
-     "ticker": "285A",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "自律反発に過ぎず高値掴みの投げ売り圧力を警戒",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "3日連続続伸で25日移動平均線への軌道修正が入っているが単なるテクニカルリバウンドに過ぎない。",
-      "高値圏で信用買いした投資家の含み損が多く12月の期日売りや損益通算による売りに押されやすい。"
-     ],
-     "timestamp": "35:14",
-     "confidence": "high"
-    },
-    {
-     "name": "オリエンタルランド",
-     "name_en": "Oriental Land",
-     "ticker": "4661",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "需給が軽く長期移動平均線のゴールデンクロスが強み",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "6月安値からの反転上昇が継続しており200日移動平均線と長期線がゴールデンクロスを形成。",
-      "信用需給が良好で売り圧力が軽いため年末に向けて右肩上がりのトレンドが持続しやすい形状。"
-     ],
-     "timestamp": "41:30",
-     "confidence": "medium"
-    },
-    {
-     "name": "ソニーグループ",
-     "name_en": "Sony Group",
-     "ticker": "6758",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "6月安値からのゴールデンクロス形成で好需給を維持",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "6月ボトムから200日移動平均線と断続的なゴールデンクロスを形成し着実に買われている点。",
-      "信用需給が改善しておりボラティリティの高い半導体株に比べて安定した底堅さを維持している。"
-     ],
-     "timestamp": "42:25",
-     "confidence": "medium"
     }
    ]
   },

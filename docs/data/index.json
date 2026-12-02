@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T05:59:49.549524+09:00",
+ "generated_at": "2026-12-03T07:25:17.991335+09:00",
  "channels": [
   {
    "id": "UCsaeHha7ai_NNX8or8Jyb-g",
@@ -23,7 +23,7 @@
    "short": "Sho",
    "slot": 3,
    "video_count": 2,
-   "latest": "2026-11-30T14:25:26+00:00"
+   "latest": "2026-12-01T09:15:01+00:00"
   },
   {
    "id": "UCt7qqCkTFFRfKjXzwqUXq4g",
@@ -45,11 +45,32 @@
  "stocks": [
   {
    "key": "JP:285A",
-   "name": "キオクシア",
+   "name": "キオクシアホールディングス",
    "name_en": "Kioxia Holdings Corporation",
    "ticker": "285A",
    "market": "JP",
    "mentions": [
+    {
+     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+     "channel_name": "Sho's投資情報局",
+     "channel_short": "Sho",
+     "slot": 3,
+     "video_id": "Rotbu8YS_IE",
+     "video_title": "12/1【日本株空売り激減継続ヤバい‼日経平均爆上げの燃料枯渇。半導体株戻り高値は売りか⁉】キオクシア高値掴み助かる⁉ドル円159円。米国株、ナスダック、半導体株続伸。仮想通貨BTC弱い",
+     "published": "2026-12-01T09:15:01+00:00",
+     "stance": "bearish",
+     "stance_note": "信用買い残のしこりによる戻り売り警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "直近で信用買い残がわずかに減少したものの高値掴みのしこりが大きく、上値の重い展開が予想されるため。",
+      "年末の損益通算最終日に向けて高値期日到来に伴う投げ売り圧力が依然として残っているため。"
+     ],
+     "timestamp": "36:40",
+     "seconds": 2200,
+     "confidence": "medium"
+    },
     {
      "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
      "channel_name": "Sho's投資情報局",
@@ -91,27 +112,6 @@
      ],
      "timestamp": "23:56",
      "seconds": 1436,
-     "confidence": "high"
-    },
-    {
-     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-     "channel_name": "Sho's投資情報局",
-     "channel_short": "Sho",
-     "slot": 3,
-     "video_id": "imWkBTBRsJw",
-     "video_title": "11/30【日本株、半導体株爆上げに油断するな‼空売り勢木端微塵】日経平均６万円回復→１２月急落か⁉キオクシア高値掴み助かる⁉️米国株、ナスダック、ハイテク株急騰。ドル円159円。仮想通貨BTC急落",
-     "published": "2026-11-30T09:15:00+00:00",
-     "stance": "bearish",
-     "stance_note": "自律反発に過ぎず高値掴みの投げ売り圧力を警戒",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "3日連続続伸で25日移動平均線への軌道修正が入っているが単なるテクニカルリバウンドに過ぎない。",
-      "高値圏で信用買いした投資家の含み損が多く12月の期日売りや損益通算による売りに押されやすい。"
-     ],
-     "timestamp": "35:14",
-     "seconds": 2114,
      "confidence": "high"
     },
     {
@@ -185,7 +185,7 @@
    },
    "voices": 3,
    "split": true,
-   "last_mentioned": "2026-11-30T14:25:26+00:00",
+   "last_mentioned": "2026-12-01T09:15:01+00:00",
    "channel_ids": [
     "UCK9Pl6bbWqMC_x7IDca2tIg",
     "UCdQdRRLoajrt-5TEaAxslxA",
@@ -253,7 +253,134 @@
     "market_open": false,
     "symbol": "285A.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-02T12:14:01.751872+00:00"
+    "fetched_at": "2026-12-02T22:25:18.127846+00:00"
+   }
+  },
+  {
+   "key": "IDX:^N225",
+   "name": "日経平均",
+   "name_en": "Nikkei 225",
+   "ticker": "N225",
+   "market": "JP",
+   "mentions": [
+    {
+     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+     "channel_name": "Sho's投資情報局",
+     "channel_short": "Sho",
+     "slot": 3,
+     "video_id": "Rotbu8YS_IE",
+     "video_title": "12/1【日本株空売り激減継続ヤバい‼日経平均爆上げの燃料枯渇。半導体株戻り高値は売りか⁉】キオクシア高値掴み助かる⁉ドル円159円。米国株、ナスダック、半導体株続伸。仮想通貨BTC弱い",
+     "published": "2026-12-01T09:15:01+00:00",
+     "stance": "bearish",
+     "stance_note": "中央線戻り後の下落パターン継続を警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "移動平均線中央線までの軌道修正が入っているが、過去のパターンから戻り後に再下落へ転じるリスクが高いため。",
+      "市場の信用売り残が8000億円未満と空売り燃料が枯渇しており、ショートカバーによる持続的な上昇が期待できないため。"
+     ],
+     "timestamp": "01:06",
+     "seconds": 66,
+     "confidence": "high"
+    },
+    {
+     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
+     "channel_name": "Trader's Lab",
+     "channel_short": "TL",
+     "slot": 1,
+     "video_id": "qIqyD80ircs",
+     "video_title": "【日経平均】自立反発の上昇 見るべきポイントは〇〇 NVIDIA・サンディスク・キオクシア・オンコリスバイオ",
+     "published": "2026-11-30T11:37:39+00:00",
+     "stance": "bearish",
+     "stance_note": "下落トレンド中の自律反発で戻り売り警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "6万円台を回復したものの対局では下落のN波動を形成しており、トレンド転換ではなく下落基調における一時的な自律反発に過ぎない。(63字)",
+      "下向きの25日移動平均線や過去のレジスタンスゾーンに接近しており、グランビルの法則による戻り売りが発生する可能性が高い。(59字)"
+     ],
+     "timestamp": "01:20",
+     "seconds": 80,
+     "confidence": "high"
+    }
+   ],
+   "consensus": {
+    "bullish": 0,
+    "bearish": 2,
+    "neutral": 0
+   },
+   "voices": 2,
+   "split": false,
+   "last_mentioned": "2026-12-01T09:15:01+00:00",
+   "channel_ids": [
+    "UCK9Pl6bbWqMC_x7IDca2tIg",
+    "UCsaeHha7ai_NNX8or8Jyb-g"
+   ],
+   "price": {
+    "date": "2026-12-01",
+    "close": 60355.85,
+    "change_pct": 0.47,
+    "live": null,
+    "live_change_pct": null,
+    "live_time": null,
+    "volume": 184700000,
+    "volume_ratio": 0.96,
+    "rsi14": 49.1,
+    "rsi_zone": "中立",
+    "ma25": 60372.44,
+    "ma75": 64239.64,
+    "trend": "下降基調",
+    "pos52": 49,
+    "spark": [
+     68309.46,
+     69946.86,
+     70683.98,
+     70035.71,
+     69042.11,
+     69030.92,
+     67777.52,
+     67744.29,
+     64425.95,
+     65324.29,
+     64916.7,
+     64075.42,
+     64621.24,
+     62907.84,
+     62693.16,
+     62189.65,
+     63268.37,
+     63954.19,
+     64659.47,
+     63290.11,
+     63081.86,
+     62188.63,
+     61077.9,
+     57434.77,
+     58775.5,
+     60459.58,
+     61248.59,
+     60819.36,
+     61142.35,
+     59662.02,
+     58860.43,
+     59024.28,
+     59444.21,
+     56436.65,
+     58644.63,
+     57011.62,
+     57499.16,
+     58711.11,
+     60070.75,
+     60355.85
+    ],
+    "currency": "JPY",
+    "exchange_name": "Osaka",
+    "market_open": false,
+    "symbol": "^N225",
+    "source": "yahoo",
+    "fetched_at": "2026-12-02T22:25:18.127846+00:00"
    }
   },
   {
@@ -282,27 +409,6 @@
      ],
      "timestamp": "35:52",
      "seconds": 2152,
-     "confidence": "medium"
-    },
-    {
-     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-     "channel_name": "Sho's投資情報局",
-     "channel_short": "Sho",
-     "slot": 3,
-     "video_id": "imWkBTBRsJw",
-     "video_title": "11/30【日本株、半導体株爆上げに油断するな‼空売り勢木端微塵】日経平均６万円回復→１２月急落か⁉キオクシア高値掴み助かる⁉️米国株、ナスダック、ハイテク株急騰。ドル円159円。仮想通貨BTC急落",
-     "published": "2026-11-30T09:15:00+00:00",
-     "stance": "bullish",
-     "stance_note": "6月安値からのゴールデンクロス形成で好需給を維持",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "6月ボトムから200日移動平均線と断続的なゴールデンクロスを形成し着実に買われている点。",
-      "信用需給が改善しておりボラティリティの高い半導体株に比べて安定した底堅さを維持している。"
-     ],
-     "timestamp": "42:25",
-     "seconds": 2545,
      "confidence": "medium"
     },
     {
@@ -400,135 +506,7 @@
     "market_open": false,
     "symbol": "6758.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-02T12:14:01.751872+00:00"
-   }
-  },
-  {
-   "key": "IDX:^N225",
-   "name": "日経平均",
-   "name_en": "Nikkei 225",
-   "ticker": "N225",
-   "market": "JP",
-   "mentions": [
-    {
-     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-     "channel_name": "Trader's Lab",
-     "channel_short": "TL",
-     "slot": 1,
-     "video_id": "qIqyD80ircs",
-     "video_title": "【日経平均】自立反発の上昇 見るべきポイントは〇〇 NVIDIA・サンディスク・キオクシア・オンコリスバイオ",
-     "published": "2026-11-30T11:37:39+00:00",
-     "stance": "bearish",
-     "stance_note": "下落トレンド中の自律反発で戻り売り警戒",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "6万円台を回復したものの対局では下落のN波動を形成しており、トレンド転換ではなく下落基調における一時的な自律反発に過ぎない。(63字)",
-      "下向きの25日移動平均線や過去のレジスタンスゾーンに接近しており、グランビルの法則による戻り売りが発生する可能性が高い。(59字)"
-     ],
-     "timestamp": "01:20",
-     "seconds": 80,
-     "confidence": "high"
-    },
-    {
-     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-     "channel_name": "Sho's投資情報局",
-     "channel_short": "Sho",
-     "slot": 3,
-     "video_id": "imWkBTBRsJw",
-     "video_title": "11/30【日本株、半導体株爆上げに油断するな‼空売り勢木端微塵】日経平均６万円回復→１２月急落か⁉キオクシア高値掴み助かる⁉️米国株、ナスダック、ハイテク株急騰。ドル円159円。仮想通貨BTC急落",
-     "published": "2026-11-30T09:15:00+00:00",
-     "stance": "bearish",
-     "stance_note": "ショートカバー主導の反発は短命で12月の急落を警戒",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "空売り比率低下でメイン燃料が不足しておりショートカバーによる上昇は短命に終わる可能性が高い。",
-      "200日移動平均線と下位移動平均線のデッドクロス懸念があり2018年同様の騙し上げを警戒。",
-      "信用買残が5.6兆円規模で高止まりしており12月の損益通算による投げ売り圧力が強い。"
-     ],
-     "timestamp": "01:20",
-     "seconds": 80,
-     "confidence": "high"
-    }
-   ],
-   "consensus": {
-    "bullish": 0,
-    "bearish": 2,
-    "neutral": 0
-   },
-   "voices": 2,
-   "split": false,
-   "last_mentioned": "2026-11-30T11:37:39+00:00",
-   "channel_ids": [
-    "UCK9Pl6bbWqMC_x7IDca2tIg",
-    "UCsaeHha7ai_NNX8or8Jyb-g"
-   ],
-   "price": {
-    "date": "2026-12-02",
-    "close": 60632.73,
-    "change_pct": 0.46,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
-    "volume": null,
-    "volume_ratio": null,
-    "rsi14": 50.1,
-    "rsi_zone": "中立",
-    "ma25": 60310.16,
-    "ma75": 64155.14,
-    "trend": "戻り歩調",
-    "pos52": 50,
-    "spark": [
-     69946.86,
-     70683.98,
-     70035.71,
-     69042.11,
-     69030.92,
-     67777.52,
-     67744.29,
-     64425.95,
-     65324.29,
-     64916.7,
-     64075.42,
-     64621.24,
-     62907.84,
-     62693.16,
-     62189.65,
-     63268.37,
-     63954.19,
-     64659.47,
-     63290.11,
-     63081.86,
-     62188.63,
-     61077.9,
-     57434.77,
-     58775.5,
-     60459.58,
-     61248.59,
-     60819.36,
-     61142.35,
-     59662.02,
-     58860.43,
-     59024.28,
-     59444.21,
-     56436.65,
-     58644.63,
-     57011.62,
-     57499.16,
-     58711.11,
-     60070.75,
-     60355.85,
-     60632.73
-    ],
-    "currency": "JPY",
-    "exchange_name": "Osaka",
-    "market_open": false,
-    "symbol": "^N225",
-    "source": "yahoo",
-    "fetched_at": "2026-12-02T12:14:01.751872+00:00"
+    "fetched_at": "2026-12-02T22:25:18.127846+00:00"
    }
   },
   {
@@ -614,22 +592,21 @@
     "UCt7qqCkTFFRfKjXzwqUXq4g"
    ],
    "price": {
-    "date": "2026-12-01",
-    "close": 156.67,
-    "change_pct": 2.7,
-    "live": 151.73,
-    "live_change_pct": -3.15,
-    "live_time": 1796245175,
-    "volume": 233019800,
-    "volume_ratio": 0.74,
-    "rsi14": 41.8,
+    "date": "2026-12-02",
+    "close": 151.72,
+    "change_pct": -3.16,
+    "live": null,
+    "live_change_pct": null,
+    "live_time": null,
+    "volume": 201561150,
+    "volume_ratio": 0.63,
+    "rsi14": 39.7,
     "rsi_zone": "中立",
-    "ma25": 173.7,
-    "ma75": 206.1,
+    "ma25": 171.05,
+    "ma75": 205.12,
     "trend": "下降基調",
-    "pos52": 27,
+    "pos52": 23,
     "spark": [
-     239.24,
      237.47,
      230.48,
      229.28,
@@ -668,14 +645,15 @@
      149.3,
      150.49,
      152.55,
-     156.67
+     156.67,
+     151.72
     ],
     "currency": "USD",
     "exchange_name": "NasdaqGS",
-    "market_open": true,
+    "market_open": false,
     "symbol": "NVDA",
     "source": "yahoo",
-    "fetched_at": "2026-12-02T20:59:49.554326+00:00"
+    "fetched_at": "2026-12-02T22:25:18.127846+00:00"
    }
   },
   {
@@ -780,7 +758,7 @@
     "market_open": false,
     "symbol": "7974.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-02T12:14:01.751872+00:00"
+    "fetched_at": "2026-12-02T22:25:18.127846+00:00"
    }
   },
   {
@@ -810,27 +788,6 @@
      ],
      "timestamp": "12:35",
      "seconds": 755,
-     "confidence": "medium"
-    },
-    {
-     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-     "channel_name": "Sho's投資情報局",
-     "channel_short": "Sho",
-     "slot": 3,
-     "video_id": "imWkBTBRsJw",
-     "video_title": "11/30【日本株、半導体株爆上げに油断するな‼空売り勢木端微塵】日経平均６万円回復→１２月急落か⁉キオクシア高値掴み助かる⁉️米国株、ナスダック、ハイテク株急騰。ドル円159円。仮想通貨BTC急落",
-     "published": "2026-11-30T09:15:00+00:00",
-     "stance": "bullish",
-     "stance_note": "需給が軽く長期移動平均線のゴールデンクロスが強み",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "6月安値からの反転上昇が継続しており200日移動平均線と長期線がゴールデンクロスを形成。",
-      "信用需給が良好で売り圧力が軽いため年末に向けて右肩上がりのトレンドが持続しやすい形状。"
-     ],
-     "timestamp": "41:30",
-     "seconds": 2490,
      "confidence": "medium"
     }
    ],
@@ -907,7 +864,7 @@
     "market_open": false,
     "symbol": "4661.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-02T12:14:01.751872+00:00"
+    "fetched_at": "2026-12-02T22:25:18.127846+00:00"
    }
   },
   {
@@ -1012,7 +969,7 @@
     "market_open": false,
     "symbol": "1911.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-02T12:14:01.751872+00:00"
+    "fetched_at": "2026-12-02T22:25:18.127846+00:00"
    }
   },
   {
@@ -1117,7 +1074,7 @@
     "market_open": false,
     "symbol": "3697.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-02T12:14:01.751872+00:00"
+    "fetched_at": "2026-12-02T22:25:18.127846+00:00"
    }
   },
   {
@@ -1222,7 +1179,7 @@
     "market_open": false,
     "symbol": "1803.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-02T12:14:01.751872+00:00"
+    "fetched_at": "2026-12-02T22:25:18.127846+00:00"
    }
   },
   {
@@ -1327,7 +1284,7 @@
     "market_open": false,
     "symbol": "7270.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-02T12:14:01.751872+00:00"
+    "fetched_at": "2026-12-02T22:25:18.127846+00:00"
    }
   },
   {
@@ -1432,7 +1389,7 @@
     "market_open": false,
     "symbol": "8058.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-02T12:14:01.751872+00:00"
+    "fetched_at": "2026-12-02T22:25:18.127846+00:00"
    }
   },
   {
@@ -1537,7 +1494,7 @@
     "market_open": false,
     "symbol": "1605.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-02T12:14:01.751872+00:00"
+    "fetched_at": "2026-12-02T22:25:18.127846+00:00"
    }
   },
   {
@@ -1641,7 +1598,7 @@
     "market_open": false,
     "symbol": "6254.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-02T12:14:01.751872+00:00"
+    "fetched_at": "2026-12-02T22:25:18.127846+00:00"
    }
   },
   {
@@ -1706,29 +1663,21 @@
     "UCsaeHha7ai_NNX8or8Jyb-g"
    ],
    "price": {
-    "date": "2026-11-19",
-    "close": 94.39,
-    "change_pct": -2.71,
-    "live": 89.92,
-    "live_change_pct": -4.74,
-    "live_time": 1796245176,
-    "volume": 119852712,
-    "volume_ratio": 1.23,
-    "rsi14": 29.4,
-    "rsi_zone": "売られすぎ",
-    "ma25": 134.62,
-    "ma75": 177.56,
+    "date": "2026-12-02",
+    "close": 90.07,
+    "change_pct": -4.05,
+    "live": null,
+    "live_change_pct": null,
+    "live_time": null,
+    "volume": 117051960,
+    "volume_ratio": 1.01,
+    "rsi14": 38.3,
+    "rsi_zone": "中立",
+    "ma25": 109.36,
+    "ma75": 167.79,
     "trend": "下降基調",
-    "pos52": 26,
+    "pos52": 25,
     "spark": [
-     222.23,
-     214.11,
-     216.22,
-     217.49,
-     223.46,
-     215.0,
-     213.02,
-     207.56,
      211.55,
      201.18,
      197.73,
@@ -1760,14 +1709,22 @@
      101.14,
      99.65,
      97.03,
-     94.39
+     94.39,
+     79.24,
+     87.71,
+     77.95,
+     73.61,
+     85.36,
+     89.83,
+     93.87,
+     90.07
     ],
     "currency": "USD",
     "exchange_name": "NasdaqGS",
-    "market_open": true,
+    "market_open": false,
     "symbol": "SNDK",
     "source": "yahoo",
-    "fetched_at": "2026-12-02T20:59:49.554326+00:00"
+    "fetched_at": "2026-12-02T22:25:18.127846+00:00"
    }
   },
   {
@@ -1893,7 +1850,7 @@
     "market_open": false,
     "symbol": "4588.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-02T12:14:01.751872+00:00"
+    "fetched_at": "2026-12-02T22:25:18.127846+00:00"
    }
   },
   {
@@ -1998,7 +1955,7 @@
     "market_open": false,
     "symbol": "5803.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-02T12:14:01.751872+00:00"
+    "fetched_at": "2026-12-02T22:25:18.127846+00:00"
    }
   },
   {
@@ -2123,7 +2080,7 @@
     "market_open": false,
     "symbol": "5801.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-02T12:14:01.751872+00:00"
+    "fetched_at": "2026-12-02T22:25:18.127846+00:00"
    }
   },
   {
@@ -2228,7 +2185,7 @@
     "market_open": false,
     "symbol": "4062.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-02T12:14:01.751872+00:00"
+    "fetched_at": "2026-12-02T22:25:18.127846+00:00"
    }
   },
   {
@@ -2353,7 +2310,7 @@
     "market_open": false,
     "symbol": "6976.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-02T12:14:01.751872+00:00"
+    "fetched_at": "2026-12-02T22:25:18.127846+00:00"
    }
   },
   {
@@ -2478,7 +2435,7 @@
     "market_open": false,
     "symbol": "9984.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-02T12:14:01.751872+00:00"
+    "fetched_at": "2026-12-02T22:25:18.127846+00:00"
    }
   },
   {
@@ -2603,7 +2560,7 @@
     "market_open": false,
     "symbol": "6857.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-02T12:14:01.751872+00:00"
+    "fetched_at": "2026-12-02T22:25:18.127846+00:00"
    }
   },
   {
@@ -2727,7 +2684,7 @@
     "market_open": false,
     "symbol": "4684.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-02T12:14:01.751872+00:00"
+    "fetched_at": "2026-12-02T22:25:18.127846+00:00"
    }
   },
   {
@@ -2832,7 +2789,7 @@
     "market_open": false,
     "symbol": "3774.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-02T12:14:01.751872+00:00"
+    "fetched_at": "2026-12-02T22:25:18.127846+00:00"
    }
   },
   {
@@ -2936,7 +2893,7 @@
     "market_open": false,
     "symbol": "5016.T",
     "source": "yahoo-search",
-    "fetched_at": "2026-12-02T12:14:01.751872+00:00"
+    "fetched_at": "2026-12-02T22:25:18.127846+00:00"
    }
   },
   {
@@ -3040,7 +2997,7 @@
     "market_open": false,
     "symbol": "7011.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-02T12:14:01.751872+00:00"
+    "fetched_at": "2026-12-02T22:25:18.127846+00:00"
    }
   },
   {
@@ -3083,13 +3040,13 @@
     "UCdQdRRLoajrt-5TEaAxslxA"
    ],
    "price": {
-    "date": "2026-11-30",
-    "close": 391.0,
-    "change_pct": 14.66,
+    "date": "2026-12-02",
+    "close": 380.0,
+    "change_pct": -5.71,
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 4693600,
+    "volume": 1232800,
     "volume_ratio": null,
     "rsi14": null,
     "rsi_zone": "",
@@ -3103,14 +3060,16 @@
      390.0,
      339.0,
      341.0,
-     391.0
+     391.0,
+     403.0,
+     380.0
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
     "market_open": false,
     "symbol": "657A.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-01T21:25:47.260989+00:00"
+    "fetched_at": "2026-12-02T22:25:18.127846+00:00"
    }
   },
   {
@@ -3214,7 +3173,7 @@
     "market_open": false,
     "symbol": "7550.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-02T12:14:01.751872+00:00"
+    "fetched_at": "2026-12-02T22:25:18.127846+00:00"
    }
   },
   {
