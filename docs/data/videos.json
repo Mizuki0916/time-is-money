@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T15:07:07.687258+09:00",
+ "generated_at": "2026-12-05T16:06:53.952009+09:00",
  "videos": [
   {
    "video_id": "pXcZHVgELL8",
@@ -156,106 +156,100 @@
    ]
   },
   {
-   "video_id": "qIqyD80ircs",
-   "title": "【日経平均】自立反発の上昇 見るべきポイントは〇〇 NVIDIA・サンディスク・キオクシア・オンコリスバイオ",
+   "video_id": "TpWn2jHSP60",
+   "title": "日経平均終値1665円安、6万円割れ・・・オープンAI苦戦で後場ナイアガラ・・・　キオクシア2.2兆円規模ウルトラ自社株買い発表！",
+   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
+   "channel_name": "トレーダーTOMO",
+   "channel_short": "TOMO",
+   "slot": 2,
+   "published": "2026-12-04T07:11:04+00:00",
+   "overview": "オープンAIの業績不振報道や米雇用統計前の警戒感を背景に、日経平均は1665円安の6万円割れと急落しました。前場強かったソフトバンクグループも報道を受けて崩れ、相場全体のセンチメントが悪化しました。一方で取引終了後、キオクシアが上限2.2兆円規模のウルトラ自社株買いを発表し、株価の更なる上昇期待が高まっています。",
+   "market_view": "半導体株だけでなくバリュー株やグロース株も含め幅広く売り込まれ、日経平均は6万円を割り込む厳しい展開となりました。",
+   "market": "JP",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "キオクシア",
+     "ticker": "285A",
+     "stance": "bullish",
+     "timestamp": "05:22"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "ticker": "9984",
+     "stance": "bearish",
+     "timestamp": "01:07"
+    },
+    {
+     "name": "トレンドマイクロ",
+     "ticker": "4704",
+     "stance": "bullish",
+     "timestamp": "04:54"
+    }
+   ]
+  },
+  {
+   "video_id": "7m-gS3sUTAg",
+   "title": "【日経平均】不穏な上昇 天井サイン点灯？ 戻り売り警戒 NVIDIA・サンディスク・キオクシア・アドバンテスト・古河電気・フジクラ・オンコリスバイオ",
    "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
    "channel_name": "Trader's Lab",
    "channel_short": "TL",
    "slot": 1,
-   "published": "2026-11-30T11:37:39+00:00",
-   "overview": "11月末の相場環境における日経平均株価や米主要指数のチャート分析と、個別銘柄の相場展望を解説した動画です。日経平均は自律反発により6万円台を回復したものの、依然として下落トレンド内の戻り局面に過ぎず、戻り売りに警戒が必要であると指摘しています。個別銘柄では半導体関連が自律反発にとどまる中、指数の影響を受けず連日上昇するオンコリスバイオの強さが強調されています。",
-   "market_view": "日経平均および米主要指数は下落トレンドにおける一時的な自律反発のフェーズであり、25日移動平均線や過去の押し安値付近での戻り売りに引き続き警戒が必要です。",
+   "published": "2026-12-02T11:51:22+00:00",
+   "overview": "日経平均株価や米株指数、および注目の個別銘柄に関するチャート分析を解説した動画です。日経平均は自律反発からの戻り売り局面に入っており、ローソク足に塔婆線が出現するなど天井感が強まっています。半導体株や電線株も寄り天や長い上髭陰線を形成してテクニカル的に悪化している一方、独自の材料を持つオンコリスバイオは上場来高値圏での強気な右肩上がりを継続しています。",
+   "market_view": "主要指数は25日移動平均線が下向きのまま自律反発しているいびつな状態であり、レジスタンスラインからの戻り売り圧力に警戒が必要です。",
    "market": "MIX",
    "no_transcript": false,
    "skip_reason": "",
    "picks": [
     {
      "name": "日経平均株価",
-     "ticker": "N225",
+     "ticker": "NI225",
      "stance": "bearish",
-     "timestamp": "01:20"
+     "timestamp": "08:04"
     },
     {
      "name": "NVIDIA",
      "ticker": "NVDA",
-     "stance": "bearish",
+     "stance": "neutral",
      "timestamp": "21:58"
     },
     {
      "name": "サンディスク",
-     "ticker": "SNDK",
+     "ticker": "WDC",
      "stance": "bearish",
-     "timestamp": "23:02"
+     "timestamp": "22:33"
     },
     {
-     "name": "キオクシア",
+     "name": "キオクシアホールディングス",
      "ticker": "285A",
-     "stance": "neutral",
-     "timestamp": "23:56"
+     "stance": "bearish",
+     "timestamp": "23:19"
+    },
+    {
+     "name": "アドバンテスト",
+     "ticker": "6857",
+     "stance": "bearish",
+     "timestamp": "25:22"
+    },
+    {
+     "name": "古河電気工業",
+     "ticker": "5801",
+     "stance": "bearish",
+     "timestamp": "25:58"
+    },
+    {
+     "name": "フジクラ",
+     "ticker": "5803",
+     "stance": "bearish",
+     "timestamp": "27:18"
     },
     {
      "name": "オンコリスバイオファーマ",
      "ticker": "4588",
      "stance": "bullish",
-     "timestamp": "25:56"
-    }
-   ]
-  },
-  {
-   "video_id": "ofeGGZ2xlfI",
-   "title": "日経平均終値6万円回復　キオクシアHD連騰！今日の活況銘柄を見てみる！（キオクシア・フジクラ・古河電工・イビデン・太陽誘電・ソフトバンクグループ・アドバンテストなど）株式テクニカルチャート分析",
-   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-   "channel_name": "トレーダーTOMO",
-   "channel_short": "TOMO",
-   "slot": 2,
-   "published": "2026-11-30T07:24:17+00:00",
-   "overview": "日経平均株価が6万円台を回復し地合いが好転する中、活況を呈している半導体・電線関連の個別銘柄についてテクニカルチャートと需給面から分析を行っています。イビデンの2兆円規模の大型投資報道や、キオクシアHD、フジクラ、古河電工といった主要銘柄の売買タイミングや意識される節目ライン、信用残の動向などを詳しく解説しています。",
-   "market_view": "日経平均は5万4000円付近からの反発により底固めを完了し、節目となる6万円台を回復して上昇トレンドへ向かう力強い動きを見せています。",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "キオクシアホールディングス",
-     "ticker": "285A",
-     "stance": "bullish",
-     "timestamp": "03:48"
-    },
-    {
-     "name": "フジクラ",
-     "ticker": "5803",
-     "stance": "bullish",
-     "timestamp": "05:35"
-    },
-    {
-     "name": "古河電気工業",
-     "ticker": "5801",
-     "stance": "bullish",
-     "timestamp": "06:31"
-    },
-    {
-     "name": "イビデン",
-     "ticker": "4062",
-     "stance": "bullish",
-     "timestamp": "07:58"
-    },
-    {
-     "name": "太陽誘電",
-     "ticker": "6976",
-     "stance": "bullish",
-     "timestamp": "09:41"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "ticker": "9984",
-     "stance": "neutral",
-     "timestamp": "10:48"
-    },
-    {
-     "name": "アドバンテスト",
-     "ticker": "6857",
-     "stance": "bullish",
-     "timestamp": "11:31"
+     "timestamp": "28:58"
     }
    ]
   },
