@@ -83,9 +83,9 @@
    ]
   },
   {
-   "video_id": "Rotbu8YS_IE",
-   "title": "12/1【日本株空売り激減継続ヤバい‼日経平均爆上げの燃料枯渇。半導体株戻り高値は売りか⁉】キオクシア高値掴み助かる⁉ドル円159円。米国株、ナスダック、半導体株続伸。仮想通貨BTC弱い",
-   "published": "2026-12-01T09:15:01+00:00",
+   "video_id": "fg946l6F4T0",
+   "title": "12/4【半導体株急落いきなりすぎる！！】日経平均急落やってんな‼海外勢売ってるで日本株。米国株、ナスダック、ハイテク株荒れか。仮想通貨BTC急落。ドル円１６１円",
+   "published": "2026-12-04T15:00:42+00:00",
    "description": "◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n◆爆益戦略\n①https://youtu.be/oYvsDRcrXdw\n②https://youtu.be/GIkbz__uwn0\n③https",
    "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
    "channel_name": "Sho's投資情報局",
@@ -93,43 +93,196 @@
    "slot": 3,
    "no_transcript": false,
    "skip_reason": "",
-   "overview": "日経平均株価は反発したものの、市場全体の信用売り残が8000億円を下回って上昇の燃料が枯渇しており、中央線までの戻り後は典型的な下落パターンに沿った再下落が警戒されています。個別では半導体株などで自律反発が見られるものの、依然として過去の高値で捕まった信用買い残が多く、年末に向けた損益通算などの投げ売り圧力が続くと分析されています。焦らず需給の良好な銘柄を見極める姿勢が示されています。",
-   "market_view": "日経平均は移動平均の中央線への戻りを試す局面ですが、空売り燃料の不足からショートカバーは短命に終わる可能性が高く、PER16倍水準の上値抵抗や二重底(ダブルボトム)形成への警戒が必要です。",
+   "overview": "本動画では、日経平均株価が1,600円超の大幅下落となった相場環境について解説されています。オープンAIに関する見通し懸念からソフトバンクグループが急落したほか、主力半導体・ハイテク株が激しく乱高下しました。一方で、米国上場に伴う自社株買いを発表したキオクシアのPTS急騰や、空売り比率高止まりによるショートカバーの発生・終了条件について検証し、年末に向けた投げ売り銘柄の拾い出し戦略を提示しています。",
+   "market_view": "日経平均はPER16倍のラインで反転下落し、半導体株を中心に登機的な乱高下が続いています。高水準な空売り比率による短期的なリバウンドに警戒しつつ、年末の損益通算等で投げ売られる銘柄の選定が重要視されています。",
    "market": "JP",
    "picks": [
     {
-     "name": "日経平均株価",
-     "name_en": "Nikkei 225",
-     "ticker": "N225",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "中央線戻り後の下落パターン継続を警戒",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "移動平均線中央線までの軌道修正が入っているが、過去のパターンから戻り後に再下落へ転じるリスクが高いため。",
-      "市場の信用売り残が8000億円未満と空売り燃料が枯渇しており、ショートカバーによる持続的な上昇が期待できないため。"
-     ],
-     "timestamp": "01:06",
-     "confidence": "high"
-    },
-    {
-     "name": "キオクシアホールディングス",
+     "name": "キオクシア",
      "name_en": "Kioxia Holdings Corporation",
      "ticker": "285A",
      "market": "JP",
-     "stance": "bearish",
-     "stance_note": "信用買い残のしこりによる戻り売り警戒",
+     "stance": "neutral",
+     "stance_note": "自社株買い発表も特殊事例で効果は未知数",
      "target_price": "",
      "entry": "",
      "stop": "",
      "reasons": [
-      "直近で信用買い残がわずかに減少したものの高値掴みのしこりが大きく、上値の重い展開が予想されるため。",
-      "年末の損益通算最終日に向けて高値期日到来に伴う投げ売り圧力が依然として残っているため。"
+      "米国上場に伴う2兆円規模の自社株買い情報を受けてPTS市場では急騰している。",
+      "株式消却を行わずスライドする特殊な自社株買いのため株価への実用効果は未知数である。"
      ],
-     "timestamp": "36:40",
+     "timestamp": "01:19",
+     "confidence": "high"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "name_en": "SoftBank Group Corp.",
+     "ticker": "9984",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "悪材料で急落し年末の投げ売り警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "オープンAIに関する見通しの弱さなどのニュースにより株価が13%高からマイナスへ急落した。",
+      "高値圏で捕まった個人投資家等の年末損益通算に向けた投げ売り圧力が懸念される。"
+     ],
+     "timestamp": "02:25",
+     "confidence": "high"
+    },
+    {
+     "name": "シフト",
+     "name_en": "SHIFT Inc.",
+     "ticker": "3697",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "ゲーム向けAI材料で急騰し更なる踏み上げ期待",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "ゲーム向けAIのリリースという好材料をきっかけに10%以上上昇し強い動きを見せた。",
+      "空売り残高が増加しており今後さらなるショートカバー(踏み上げ)が期待できる。"
+     ],
+     "timestamp": "24:54",
      "confidence": "medium"
+    },
+    {
+     "name": "イビデン",
+     "name_en": "Ibiden Co., Ltd.",
+     "ticker": "4062",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "日中乱高下で高値から急落",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "前場に6〜7%上昇した後に高値から15%急落するなど日中の値動きが荒れている。",
+      "受給面では信用買いが増加傾向にあり大きく改善が見られない状況である。"
+     ],
+     "timestamp": "19:17",
+     "confidence": "medium"
+    },
+    {
+     "name": "太陽誘電",
+     "name_en": "Taiyo Yuden Co., Ltd.",
+     "ticker": "6976",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "大幅急落で受給悪化に警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "ハイテク・半導体関連株の全般的な売りに押されて7%超の大幅下落となった。",
+      "信用買い残が増加しており下落局面での戻り売り圧力が意識される受給状況である。"
+     ],
+     "timestamp": "27:10",
+     "confidence": "low"
+    }
+   ]
+  },
+  {
+   "video_id": "3frFHm1Vo24",
+   "title": "【日経平均】オープンAI未達報道で急落 想定通りの値動き継続 NVIDIA・サンディスク・キオクシア・ソフトバンクグループ・オンコリスバイオ",
+   "published": "2026-12-04T11:00:45+00:00",
+   "description": "※動画の趣旨は個人的主観の予測であり、値動きを保証するものではありません。\n　投資の判断は自己責任でお願いします。\n\nトレンド分析マスターコース\n「無料オンライン講座(全5回)」＆豪華特典プレゼント！\n【完全無料】→ https://www.fpo.jp/suzuki/\n\n◉セミナーお申し込み\nhttps://www.sunward-t.co.jp/seminar/2026/12/19_2/index_k.html\n\n◉トレンド分析の基礎おすすめ動画\n【永久保存版】初心者でもわかるダウ理論の使い方【前編】\nhttps://youtu.be/re9XBR2qcBw\n【永久保存版】初心者でもわかるダウ理論の使い方【後編】\nhttps://youtu.be/Z21W4VFSs9g\n【知らなきゃ勝てない】移動平均線で相場を読む最強の方法\nhttps://youtu.be/FfSX8hcRR2I\n【",
+   "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
+   "channel_name": "Trader's Lab",
+   "channel_short": "TL",
+   "slot": 1,
+   "no_transcript": false,
+   "skip_reason": "",
+   "overview": "日経平均株価などの主要指数がオープンAIの売上見通し報道等をきっかけに大幅下落する中、動画内では相場全体の下げ基調と各種イベントを見据えた環境認識が語られています。個別銘柄では、NVIDIAやサンディスク、自社株買いを発表したキオクシア、急落したソフトバンクグループ、過熱感からの調整が警戒されるオンコリスバイオについて、テクニカル分析に基づいた売買戦略が解説されています。",
+   "market_view": "主要指数は依然として下げ基調が継続しており、一時的な上昇があっても戻り売りに押されやすいため、突発的な下落リスクに警戒が必要な局面としています。",
+   "market": "MIX",
+   "picks": [
+    {
+     "name": "エヌビディア",
+     "name_en": "NVIDIA Corporation",
+     "ticker": "NVDA",
+     "market": "US",
+     "stance": "bearish",
+     "stance_note": "根本的不安は未解消で調整継続の見立て",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "AIに対する根本的な不安が解消されておらず、直近の下落をカバーできるチャート形状になっていないため。",
+      "直近安値を下回るリスクが潜在しており、テクニカル的にも調整局面の長期化が警戒されるため。"
+     ],
+     "timestamp": "28:20",
+     "confidence": "medium"
+    },
+    {
+     "name": "サンディスク",
+     "name_en": "SanDisk",
+     "ticker": "SNDK",
+     "market": "US",
+     "stance": "bearish",
+     "stance_note": "25日線付近で戻り売り圧力が強い見立て",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "AI関連ニュースによる急落で25日移動平均線付近まで押し戻され、下げ基調が継続しているため。",
+      "11日の高値を超えない限り戻り売りが優勢な状態であり、下げ止まりの判断ができないため。"
+     ],
+     "timestamp": "29:46",
+     "confidence": "medium"
+    },
+    {
+     "name": "キオクシア",
+     "name_en": "Kioxia Holdings Corporation",
+     "ticker": "285A",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "自社株買い発表も戻り売りに注意",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "発行済み株式数の25%にあたる大規模な自社株買いを発表したものの、25日線は下向きのままなため。",
+      "10月23日の安値1万1380円が戻り売りのレジスタンスとして意識されやすい水準となっているため。"
+     ],
+     "timestamp": "30:50",
+     "confidence": "high"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "name_en": "SoftBank Group Corp.",
+     "ticker": "9984",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "押し安値割り込みによる下げ基調継続",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "オープンAI関連報道を売り材料に上髭の長い大陰線を形成し、25日移動平均線に頭を抑えられたため。",
+      "3月につけた重要押し安値3365円を既に割り込んでおり、戻り売り圧力が強まりやすい構造なため。"
+     ],
+     "timestamp": "35:08",
+     "confidence": "high"
+    },
+    {
+     "name": "オンコリスバイオ",
+     "name_en": "Oncolys BioPharma Inc.",
+     "ticker": "4588",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "過熱感からの調整と押し目買いの検討",
+     "target_price": "20000円手前",
+     "entry": "8700円付近",
+     "stop": "",
+     "reasons": [
+      "日足や週足で過熱感を示すサインが出ており、短期的には8700円付近までの調整下落が想定されるため。",
+      "新規エントリーはリスクが高く、押し目買いの水平ラインや25日線付近まで引きつける必要があるため。"
+     ],
+     "timestamp": "36:58",
+     "confidence": "high"
     }
    ]
   },
@@ -231,91 +384,6 @@
       "日足の25日移動平均線が上向きで推移しており、過熱感はあるもののトレンド重視で来月もプラス1シグマ上で推移する公算が大きい。(62字)"
      ],
      "timestamp": "25:56",
-     "confidence": "high"
-    }
-   ]
-  },
-  {
-   "video_id": "zCBbcvHynzw",
-   "title": "【日経平均】下げ基調変わらず 来週相場も荒々しい動きは続く   NVIDIA・サンディスク・キオクシア・オンコリスバイオ",
-   "published": "2026-11-27T11:35:22+00:00",
-   "description": "※動画の趣旨は個人的主観の予測であり、値動きを保証するものではありません。\n　投資の判断は自己責任でお願いします。\n\nトレンド分析マスターコース\n「無料オンライン講座(全5回)」＆豪華特典プレゼント！\n【完全無料】→ https://www.fpo.jp/suzuki/\n\n◉セミナーお申し込み\nhttps://www.sunward-t.co.jp/seminar/2026/12/19_2/index_k.html\n\n◉トレンド分析の基礎おすすめ動画\n【永久保存版】初心者でもわかるダウ理論の使い方【前編】\nhttps://youtu.be/re9XBR2qcBw\n【永久保存版】初心者でもわかるダウ理論の使い方【後編】\nhttps://youtu.be/Z21W4VFSs9g\n【知らなきゃ勝てない】移動平均線で相場を読む最強の方法\nhttps://youtu.be/FfSX8hcRR2I\n【",
-   "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-   "channel_name": "Trader's Lab",
-   "channel_short": "TL",
-   "slot": 1,
-   "no_transcript": false,
-   "skip_reason": "",
-   "overview": "全体相場として日経平均や主要な米株式指数は下げ基調が継続しており、戻り歩調を見せても自律反発の域を出ず来週相場も荒々しい値動きが続くと分析しています。個別銘柄ではNVIDIAやサンディスク、キオクシアといった半導体・メモリ関連株が戻り売りのリスクを抱える一方で、上場来高値を更新したオンコリスバイオファルマを強い上昇トレンドを維持する銘柄として取り上げています。",
-   "market_view": "対局として下落トレンドが継続しており、一時的な上昇も戻り売りの範囲内であるため、来週相場もしばらく神経質で難解な乱高下が続く見通しです。",
-   "market": "MIX",
-   "picks": [
-    {
-     "name": "NVIDIA",
-     "name_en": "NVIDIA Corporation",
-     "ticker": "NVDA",
-     "market": "US",
-     "stance": "bearish",
-     "stance_note": "下落基調継続で戻り売りのリスクが高い",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "週足がデッドクロスの形となっており、日足でも25日移動平均線に対しての下落トレンドが継続しているため。",
-      "直近安値を割り込んでおり、23日の高値を超える明確な値動きが出ない限り下げ止まりの判断は困難とされるため。"
-     ],
-     "timestamp": "26:39",
-     "confidence": "medium"
-    },
-    {
-     "name": "サンディスク",
-     "name_en": "SanDisk Corporation",
-     "ticker": "SNDK",
-     "market": "US",
-     "stance": "bearish",
-     "stance_note": "バンドウォークの下落が継続し警戒が必要",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "ずっと下げ基調が継続しており、マイナス1シグマを下回るバンドウォークの下落トレンドから抜け出せていないため。",
-      "メモリ半導体関連株全般が厳しい環境にあり、3月の押し安値64ドルを割り込むと下に大きく押す懸念があるため。"
-     ],
-     "timestamp": "28:18",
-     "confidence": "medium"
-    },
-    {
-     "name": "キオクシア",
-     "name_en": "Kioxia Holdings Corporation",
-     "ticker": "285A",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "材料で買われるも下げ基調下の自律反発の域を出ず",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "子会社からの配当受領やNVIDIA連携などの材料やリバランス買いで買われたが、直近の下落が酷く自律反発の域を出ないため。",
-      "11月12日につけた高値1万15円を超えない限り下げ基調は否定できず、25日移動平均線付近で戻り売りに押される可能性があるため。"
-     ],
-     "timestamp": "29:09",
-     "confidence": "high"
-    },
-    {
-     "name": "オンコリスバイオファルマ",
-     "name_en": "Oncolys BioPharma Inc.",
-     "ticker": "4588",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "高値更新が続き極めて強いトレンドを維持",
-     "target_price": "",
-     "entry": "",
-     "stop": "6520円",
-     "reasons": [
-      "地合いに関係なく上場来高値を更新しており、月足・週足ともにプラス1シグマを超えるきれいなバンドウォークを形成しているため。",
-      "日足でも25日線がサポートとなっており、約1ヶ月間の揉み合いで売りをこなしながら上昇する非常に強いチャート形状であるため。"
-     ],
-     "timestamp": "31:39",
      "confidence": "high"
     }
    ]

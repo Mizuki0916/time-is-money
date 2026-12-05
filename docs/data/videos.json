@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T14:20:43.658241+09:00",
+ "generated_at": "2026-12-05T15:07:07.687258+09:00",
  "videos": [
   {
    "video_id": "pXcZHVgELL8",
@@ -64,30 +64,94 @@
    ]
   },
   {
-   "video_id": "Rotbu8YS_IE",
-   "title": "12/1【日本株空売り激減継続ヤバい‼日経平均爆上げの燃料枯渇。半導体株戻り高値は売りか⁉】キオクシア高値掴み助かる⁉ドル円159円。米国株、ナスダック、半導体株続伸。仮想通貨BTC弱い",
+   "video_id": "fg946l6F4T0",
+   "title": "12/4【半導体株急落いきなりすぎる！！】日経平均急落やってんな‼海外勢売ってるで日本株。米国株、ナスダック、ハイテク株荒れか。仮想通貨BTC急落。ドル円１６１円",
    "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
    "channel_name": "Sho's投資情報局",
    "channel_short": "Sho",
    "slot": 3,
-   "published": "2026-12-01T09:15:01+00:00",
-   "overview": "日経平均株価は反発したものの、市場全体の信用売り残が8000億円を下回って上昇の燃料が枯渇しており、中央線までの戻り後は典型的な下落パターンに沿った再下落が警戒されています。個別では半導体株などで自律反発が見られるものの、依然として過去の高値で捕まった信用買い残が多く、年末に向けた損益通算などの投げ売り圧力が続くと分析されています。焦らず需給の良好な銘柄を見極める姿勢が示されています。",
-   "market_view": "日経平均は移動平均の中央線への戻りを試す局面ですが、空売り燃料の不足からショートカバーは短命に終わる可能性が高く、PER16倍水準の上値抵抗や二重底(ダブルボトム)形成への警戒が必要です。",
+   "published": "2026-12-04T15:00:42+00:00",
+   "overview": "本動画では、日経平均株価が1,600円超の大幅下落となった相場環境について解説されています。オープンAIに関する見通し懸念からソフトバンクグループが急落したほか、主力半導体・ハイテク株が激しく乱高下しました。一方で、米国上場に伴う自社株買いを発表したキオクシアのPTS急騰や、空売り比率高止まりによるショートカバーの発生・終了条件について検証し、年末に向けた投げ売り銘柄の拾い出し戦略を提示しています。",
+   "market_view": "日経平均はPER16倍のラインで反転下落し、半導体株を中心に登機的な乱高下が続いています。高水準な空売り比率による短期的なリバウンドに警戒しつつ、年末の損益通算等で投げ売られる銘柄の選定が重要視されています。",
    "market": "JP",
    "no_transcript": false,
    "skip_reason": "",
    "picks": [
     {
-     "name": "日経平均株価",
-     "ticker": "N225",
-     "stance": "bearish",
-     "timestamp": "01:06"
+     "name": "キオクシア",
+     "ticker": "285A",
+     "stance": "neutral",
+     "timestamp": "01:19"
     },
     {
-     "name": "キオクシアホールディングス",
-     "ticker": "285A",
+     "name": "ソフトバンクグループ",
+     "ticker": "9984",
      "stance": "bearish",
-     "timestamp": "36:40"
+     "timestamp": "02:25"
+    },
+    {
+     "name": "シフト",
+     "ticker": "3697",
+     "stance": "bullish",
+     "timestamp": "24:54"
+    },
+    {
+     "name": "イビデン",
+     "ticker": "4062",
+     "stance": "bearish",
+     "timestamp": "19:17"
+    },
+    {
+     "name": "太陽誘電",
+     "ticker": "6976",
+     "stance": "bearish",
+     "timestamp": "27:10"
+    }
+   ]
+  },
+  {
+   "video_id": "3frFHm1Vo24",
+   "title": "【日経平均】オープンAI未達報道で急落 想定通りの値動き継続 NVIDIA・サンディスク・キオクシア・ソフトバンクグループ・オンコリスバイオ",
+   "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
+   "channel_name": "Trader's Lab",
+   "channel_short": "TL",
+   "slot": 1,
+   "published": "2026-12-04T11:00:45+00:00",
+   "overview": "日経平均株価などの主要指数がオープンAIの売上見通し報道等をきっかけに大幅下落する中、動画内では相場全体の下げ基調と各種イベントを見据えた環境認識が語られています。個別銘柄では、NVIDIAやサンディスク、自社株買いを発表したキオクシア、急落したソフトバンクグループ、過熱感からの調整が警戒されるオンコリスバイオについて、テクニカル分析に基づいた売買戦略が解説されています。",
+   "market_view": "主要指数は依然として下げ基調が継続しており、一時的な上昇があっても戻り売りに押されやすいため、突発的な下落リスクに警戒が必要な局面としています。",
+   "market": "MIX",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "エヌビディア",
+     "ticker": "NVDA",
+     "stance": "bearish",
+     "timestamp": "28:20"
+    },
+    {
+     "name": "サンディスク",
+     "ticker": "SNDK",
+     "stance": "bearish",
+     "timestamp": "29:46"
+    },
+    {
+     "name": "キオクシア",
+     "ticker": "285A",
+     "stance": "neutral",
+     "timestamp": "30:50"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "ticker": "9984",
+     "stance": "bearish",
+     "timestamp": "35:08"
+    },
+    {
+     "name": "オンコリスバイオ",
+     "ticker": "4588",
+     "stance": "neutral",
+     "timestamp": "36:58"
     }
    ]
   },
@@ -220,46 +284,6 @@
      "ticker": "3774",
      "stance": "bullish",
      "timestamp": "02:56"
-    }
-   ]
-  },
-  {
-   "video_id": "zCBbcvHynzw",
-   "title": "【日経平均】下げ基調変わらず 来週相場も荒々しい動きは続く   NVIDIA・サンディスク・キオクシア・オンコリスバイオ",
-   "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-   "channel_name": "Trader's Lab",
-   "channel_short": "TL",
-   "slot": 1,
-   "published": "2026-11-27T11:35:22+00:00",
-   "overview": "全体相場として日経平均や主要な米株式指数は下げ基調が継続しており、戻り歩調を見せても自律反発の域を出ず来週相場も荒々しい値動きが続くと分析しています。個別銘柄ではNVIDIAやサンディスク、キオクシアといった半導体・メモリ関連株が戻り売りのリスクを抱える一方で、上場来高値を更新したオンコリスバイオファルマを強い上昇トレンドを維持する銘柄として取り上げています。",
-   "market_view": "対局として下落トレンドが継続しており、一時的な上昇も戻り売りの範囲内であるため、来週相場もしばらく神経質で難解な乱高下が続く見通しです。",
-   "market": "MIX",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "NVIDIA",
-     "ticker": "NVDA",
-     "stance": "bearish",
-     "timestamp": "26:39"
-    },
-    {
-     "name": "サンディスク",
-     "ticker": "SNDK",
-     "stance": "bearish",
-     "timestamp": "28:18"
-    },
-    {
-     "name": "キオクシア",
-     "ticker": "285A",
-     "stance": "neutral",
-     "timestamp": "29:09"
-    },
-    {
-     "name": "オンコリスバイオファルマ",
-     "ticker": "4588",
-     "stance": "bullish",
-     "timestamp": "31:39"
     }
    ]
   },
