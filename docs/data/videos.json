@@ -1,6 +1,68 @@
 {
- "generated_at": "2026-12-04T22:29:58.200892+09:00",
+ "generated_at": "2026-12-05T14:20:43.658241+09:00",
  "videos": [
+  {
+   "video_id": "pXcZHVgELL8",
+   "title": "キオクシアHD　2.2兆円の自社株買いは2度起きる？",
+   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
+   "channel_name": "トレーダーTOMO",
+   "channel_short": "TOMO",
+   "slot": 2,
+   "published": "2026-12-05T03:36:36+00:00",
+   "overview": "キオクシアが発表した2.2兆円の自社株買いの概要と、それが米国市場上場計画を見据えた資金循環スキームの一環であることを解説した動画。希薄化を相殺するための2度目の自社株買いの可能性や、米国上場に伴うパッシブ資金の獲得、競合比較でのバリュエーション向上といったメリットを詳しく分析し、今後の注視を呼びかけている。",
+   "market_view": "",
+   "market": "JP",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "キオクシア",
+     "ticker": "285A",
+     "stance": "bullish",
+     "timestamp": "00:03"
+    }
+   ]
+  },
+  {
+   "video_id": "u0bYno9woi4",
+   "title": "12/5【日本株危機的状況】半導体株暴落で日経平均1665円急落。キオクシア助かるか⁉️米国株、ナスダック、ハイテク株荒れ。仮想通貨BTC急落。ドル円160円",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "published": "2026-12-05T03:00:00+00:00",
+   "overview": "日経平均株価が1665円安と急落する中、PER16倍ラインが上値抵抗線として機能している仮説や2018年相場との類似性について解説しています。信用空売り燃料の枯渇や半導体株の急落、米国市場でのバリュー株へのセクターローテーションを踏まえ、年末に向けた信用投げ売りの警戒と押し目買いの準備について語られています。",
+   "market_view": "半導体株を中心とするハイテク株の急落により日本株は危機的状況にあるが、米国市場ではバリュー株へのセクターローテーションが起こっており全面安ではない。",
+   "market": "MIX",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "日経平均株価",
+     "ticker": "",
+     "stance": "bearish",
+     "timestamp": "00:05"
+    },
+    {
+     "name": "キオクシアホールディングス",
+     "ticker": "285A",
+     "stance": "neutral",
+     "timestamp": "35:18"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "ticker": "9984",
+     "stance": "bearish",
+     "timestamp": "35:34"
+    },
+    {
+     "name": "エヌビディア",
+     "ticker": "NVDA",
+     "stance": "bearish",
+     "timestamp": "44:16"
+    }
+   ]
+  },
   {
    "video_id": "Rotbu8YS_IE",
    "title": "12/1【日本株空売り激減継続ヤバい‼日経平均爆上げの燃料枯渇。半導体株戻り高値は売りか⁉】キオクシア高値掴み助かる⁉ドル円159円。米国株、ナスダック、半導体株続伸。仮想通貨BTC弱い",
@@ -26,88 +88,6 @@
      "ticker": "285A",
      "stance": "bearish",
      "timestamp": "36:40"
-    }
-   ]
-  },
-  {
-   "video_id": "BUM8RS-fPms",
-   "title": "11/30【日本株、半導体株爆上げに油断するな‼空売り勢木端微塵】日経平均６万円回復→１２月急落か⁉キオクシア高値掴み助かる⁉️米国株、ナスダック、ハイテク株急騰。ドル円159円。仮想通貨BTC急落",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "published": "2026-11-30T14:25:26+00:00",
-   "overview": "日経平均や半導体株の反発は、ボリンジャーバンド25日線への起動修正やショートカバーが主因と分析。2018年同様、12月上旬にかけて戻した後に半ばに向かって急落・投げ売りが発生するリスクを警戒しています。信用倍率が高止まりする環境では年末にかけて銘柄の二極化が進むため、安易な追撃買いは避け、損益通算売りの出切った銘柄を狙う戦略を解説しています。",
-   "market_view": "信用倍率の高止まりにより年末は二極化相場が想定され、12月上旬の戻り達成後は損益通算売り等による急落へ警戒が必要です。",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "キオクシア",
-     "ticker": "285A",
-     "stance": "bearish",
-     "timestamp": "05:34"
-    },
-    {
-     "name": "任天堂",
-     "ticker": "7974",
-     "stance": "bullish",
-     "timestamp": "10:04"
-    },
-    {
-     "name": "オリエンタルランド",
-     "ticker": "4661",
-     "stance": "neutral",
-     "timestamp": "12:35"
-    },
-    {
-     "name": "住友林業",
-     "ticker": "1911",
-     "stance": "neutral",
-     "timestamp": "19:01"
-    },
-    {
-     "name": "シフト",
-     "ticker": "3697",
-     "stance": "bullish",
-     "timestamp": "26:30"
-    },
-    {
-     "name": "ソニーグループ",
-     "ticker": "6758",
-     "stance": "bullish",
-     "timestamp": "35:52"
-    },
-    {
-     "name": "清水建設",
-     "ticker": "1803",
-     "stance": "neutral",
-     "timestamp": "44:18"
-    },
-    {
-     "name": "SUBARU",
-     "ticker": "7270",
-     "stance": "bullish",
-     "timestamp": "49:34"
-    },
-    {
-     "name": "三菱商事",
-     "ticker": "8058",
-     "stance": "bullish",
-     "timestamp": "51:36"
-    },
-    {
-     "name": "INPEX",
-     "ticker": "1605",
-     "stance": "bearish",
-     "timestamp": "55:23"
-    },
-    {
-     "name": "野村マイクロ・サイエンス",
-     "ticker": "6254",
-     "stance": "neutral",
-     "timestamp": "59:40"
     }
    ]
   },
@@ -240,76 +220,6 @@
      "ticker": "3774",
      "stance": "bullish",
      "timestamp": "02:56"
-    }
-   ]
-  },
-  {
-   "video_id": "VhTdgMeBGqc",
-   "title": "明日の注目銘柄を見ていく！（キオクシア・JX金属・太陽誘電・三菱重工業・アドバンテスト・古河電工など）株式テクニカルチャート分析",
-   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-   "channel_name": "トレーダーTOMO",
-   "channel_short": "TOMO",
-   "slot": 2,
-   "published": "2026-11-29T03:00:22+00:00",
-   "overview": "11月29日時点の株式市場ニュースと明日以降の注目銘柄についてのテクニカルチャート分析が解説されています。米銀行破綻の影響やデータセンター関連ニュースに触れつつ、日経平均がフラット寄りでスタートする想定のもとで売買戦略を提示しています。キオクシア、JX金属、太陽誘電、ソフトバンクグループ、古河電工など、明確な節目ラインを持つ銘柄を中心に狙い目が語られています。",
-   "market_view": "日経平均は続き足程度のスタートを想定。半導体株の上下動やイベント前に警戒しつつ、明確なサポートラインからのリバウンドや節目突破を狙う慎重な立ち回りが推奨されています。",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "アドバンテスト",
-     "ticker": "6857",
-     "stance": "neutral",
-     "timestamp": "05:57"
-    },
-    {
-     "name": "キオクシアホールディングス",
-     "ticker": "285A",
-     "stance": "bullish",
-     "timestamp": "06:55"
-    },
-    {
-     "name": "JX金属",
-     "ticker": "5024",
-     "stance": "bullish",
-     "timestamp": "08:51"
-    },
-    {
-     "name": "太陽誘電",
-     "ticker": "6976",
-     "stance": "bullish",
-     "timestamp": "10:43"
-    },
-    {
-     "name": "三菱重工業",
-     "ticker": "7011",
-     "stance": "neutral",
-     "timestamp": "11:46"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "ticker": "9984",
-     "stance": "bullish",
-     "timestamp": "13:04"
-    },
-    {
-     "name": "非常パートナーズ",
-     "ticker": "657A",
-     "stance": "bullish",
-     "timestamp": "13:49"
-    },
-    {
-     "name": "ソニーグループ",
-     "ticker": "6758",
-     "stance": "bullish",
-     "timestamp": "14:50"
-    },
-    {
-     "name": "古河電気工業",
-     "ticker": "5801",
-     "stance": "bullish",
-     "timestamp": "15:35"
     }
    ]
   },
