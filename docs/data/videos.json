@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T14:05:41.879372+09:00",
+ "generated_at": "2026-12-06T14:54:12.018274+09:00",
  "videos": [
   {
    "video_id": "-0vQHL0_Cmk",
@@ -8,13 +8,74 @@
    "channel_name": "トレーダーTOMO",
    "channel_short": "TOMO",
    "slot": 2,
-   "published": "2026-12-06T03:58:36+00:00",
-   "overview": "",
-   "market_view": "",
-   "market": "",
-   "no_transcript": true,
-   "skip_reason": "この動画には字幕がありません",
-   "picks": []
+   "published": "2026-12-06T05:26:14+00:00",
+   "overview": "本動画では、来週の株式相場に向けた日本株のチャート分析と個別銘柄のリクエスト解説が行われました。日経平均は直近の上昇を打ち消す下落を見せており、当面はレンジ相場を形成する可能性が示唆されています。半導体セクターはボラティリティが高いため資金管理を意識した分散買いが推奨される一方、業績堅調な内需・消費株やITサービス、底打ち感のある医薬品株などへ注目が分散しています。",
+   "market_view": "日経平均は直近の上昇分を打ち消す陰線が出現し、レンジ形成の可能性が高まっています。FOMCやメジャーSQを控え、急な上下動に注意が必要です。",
+   "market": "JP",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "ディスコ",
+     "ticker": "6146",
+     "stance": "bullish",
+     "timestamp": "02:14"
+    },
+    {
+     "name": "古河電気工業",
+     "ticker": "5801",
+     "stance": "bullish",
+     "timestamp": "05:40"
+    },
+    {
+     "name": "住友ファーマ",
+     "ticker": "4506",
+     "stance": "bullish",
+     "timestamp": "12:10"
+    },
+    {
+     "name": "リクルートホールディングス",
+     "ticker": "6098",
+     "stance": "bullish",
+     "timestamp": "25:35"
+    },
+    {
+     "name": "ソニーグループ",
+     "ticker": "6758",
+     "stance": "bullish",
+     "timestamp": "34:13"
+    },
+    {
+     "name": "ベイカレント",
+     "ticker": "6532",
+     "stance": "bullish",
+     "timestamp": "36:55"
+    },
+    {
+     "name": "ファーストリテイリング",
+     "ticker": "9983",
+     "stance": "bullish",
+     "timestamp": "41:27"
+    },
+    {
+     "name": "メイコー",
+     "ticker": "6615",
+     "stance": "bearish",
+     "timestamp": "46:17"
+    },
+    {
+     "name": "日本マイクロニクス",
+     "ticker": "6871",
+     "stance": "bullish",
+     "timestamp": "1:03:03"
+    },
+    {
+     "name": "SHIFT",
+     "ticker": "3697",
+     "stance": "bullish",
+     "timestamp": "1:05:46"
+    }
+   ]
   },
   {
    "video_id": "_vNm_vaLCbA",
