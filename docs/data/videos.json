@@ -1,6 +1,21 @@
 {
- "generated_at": "2026-12-06T12:46:27.224291+09:00",
+ "generated_at": "2026-12-06T13:05:42.620858+09:00",
  "videos": [
+  {
+   "video_id": "-0vQHL0_Cmk",
+   "title": "来週の相場に備えて！　日本株チャート分析LIVE　12/6　14時ごろまで",
+   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
+   "channel_name": "トレーダーTOMO",
+   "channel_short": "TOMO",
+   "slot": 2,
+   "published": "2026-12-06T03:58:36+00:00",
+   "overview": "",
+   "market_view": "",
+   "market": "",
+   "no_transcript": true,
+   "skip_reason": "この動画には字幕がありません",
+   "picks": []
+  },
   {
    "video_id": "_vNm_vaLCbA",
    "title": "明日の注目銘柄を見てみる！（キオクシア・JX金属・古河電工・サイバーセキュリティ関連・金属関連など）株式テクニカルチャート分析",
@@ -86,28 +101,6 @@
      "ticker": "9984",
      "stance": "neutral",
      "timestamp": "14:31"
-    }
-   ]
-  },
-  {
-   "video_id": "pXcZHVgELL8",
-   "title": "キオクシアHD　2.2兆円の自社株買いは2度起きる？",
-   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-   "channel_name": "トレーダーTOMO",
-   "channel_short": "TOMO",
-   "slot": 2,
-   "published": "2026-12-05T03:36:36+00:00",
-   "overview": "キオクシアが発表した2.2兆円の自社株買いの概要と、それが米国市場上場計画を見据えた資金循環スキームの一環であることを解説した動画。希薄化を相殺するための2度目の自社株買いの可能性や、米国上場に伴うパッシブ資金の獲得、競合比較でのバリュエーション向上といったメリットを詳しく分析し、今後の注視を呼びかけている。",
-   "market_view": "",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "キオクシア",
-     "ticker": "285A",
-     "stance": "bullish",
-     "timestamp": "00:03"
     }
    ]
   },

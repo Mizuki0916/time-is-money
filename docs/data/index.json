@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T12:46:23.437955+09:00",
+ "generated_at": "2026-12-06T13:05:38.485421+09:00",
  "channels": [
   {
    "id": "UCsaeHha7ai_NNX8or8Jyb-g",
@@ -15,7 +15,7 @@
    "short": "TOMO",
    "slot": 2,
    "video_count": 2,
-   "latest": "2026-12-06T02:14:52+00:00"
+   "latest": "2026-12-06T03:58:36+00:00"
   },
   {
    "id": "UCK9Pl6bbWqMC_x7IDca2tIg",
@@ -36,11 +36,11 @@
  ],
  "stats": {
   "stocks": 25,
-  "videos": 8,
-  "videos_this_week": 7,
+  "videos": 7,
+  "videos_this_week": 6,
   "bullish_lead": 6,
   "split": 0,
-  "skipped": 0
+  "skipped": 1
  },
  "stocks": [
   {
@@ -69,27 +69,6 @@
      ],
      "timestamp": "12:50",
      "seconds": 770,
-     "confidence": "high"
-    },
-    {
-     "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-     "channel_name": "トレーダーTOMO",
-     "channel_short": "TOMO",
-     "slot": 2,
-     "video_id": "pXcZHVgELL8",
-     "video_title": "キオクシアHD　2.2兆円の自社株買いは2度起きる？",
-     "published": "2026-12-05T03:36:36+00:00",
-     "stance": "bullish",
-     "stance_note": "米国上場と二度の自社株買いによる上昇期待",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "2.2兆円の自社株買い発表に加え米国上場の希薄化相殺で2度目の自社株買いが行われる可能性が高く強力な需給下支えとなること。",
-      "米国市場上場により指数連動のパッシブ資金獲得や競合他社並みのバリュエーション評価への引き上がりが期待できること。"
-     ],
-     "timestamp": "00:03",
-     "seconds": 3,
      "confidence": "high"
     },
     {
