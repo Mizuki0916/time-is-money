@@ -1,6 +1,21 @@
 {
- "generated_at": "2026-12-06T15:46:26.602468+09:00",
+ "generated_at": "2026-12-06T16:46:36.304679+09:00",
  "videos": [
+  {
+   "video_id": "zh-pRGwU83o",
+   "title": "12/6【日本株、半導体株暴落で日経平均1665円急落。キオクシア助かるか⁉️米国株、ナスダック、ハイテク株荒れ。仮想通貨BTC急落。ドル円160円",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "published": "2026-12-06T07:29:22+00:00",
+   "overview": "",
+   "market_view": "",
+   "market": "",
+   "no_transcript": true,
+   "skip_reason": "動画が非公開・削除・配信予定などで取得できません",
+   "picks": []
+  },
   {
    "video_id": "-0vQHL0_Cmk",
    "title": "来週の相場に備えて！　日本株チャート分析LIVE　12/6　14時ごろまで",
@@ -202,52 +217,6 @@
      "ticker": "NVDA",
      "stance": "bearish",
      "timestamp": "44:16"
-    }
-   ]
-  },
-  {
-   "video_id": "fg946l6F4T0",
-   "title": "12/4【半導体株急落いきなりすぎる！！】日経平均急落やってんな‼海外勢売ってるで日本株。米国株、ナスダック、ハイテク株荒れか。仮想通貨BTC急落。ドル円１６１円",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "published": "2026-12-04T15:00:42+00:00",
-   "overview": "本動画では、日経平均株価が1,600円超の大幅下落となった相場環境について解説されています。オープンAIに関する見通し懸念からソフトバンクグループが急落したほか、主力半導体・ハイテク株が激しく乱高下しました。一方で、米国上場に伴う自社株買いを発表したキオクシアのPTS急騰や、空売り比率高止まりによるショートカバーの発生・終了条件について検証し、年末に向けた投げ売り銘柄の拾い出し戦略を提示しています。",
-   "market_view": "日経平均はPER16倍のラインで反転下落し、半導体株を中心に登機的な乱高下が続いています。高水準な空売り比率による短期的なリバウンドに警戒しつつ、年末の損益通算等で投げ売られる銘柄の選定が重要視されています。",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "キオクシア",
-     "ticker": "285A",
-     "stance": "neutral",
-     "timestamp": "01:19"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "ticker": "9984",
-     "stance": "bearish",
-     "timestamp": "02:25"
-    },
-    {
-     "name": "シフト",
-     "ticker": "3697",
-     "stance": "bullish",
-     "timestamp": "24:54"
-    },
-    {
-     "name": "イビデン",
-     "ticker": "4062",
-     "stance": "bearish",
-     "timestamp": "19:17"
-    },
-    {
-     "name": "太陽誘電",
-     "ticker": "6976",
-     "stance": "bearish",
-     "timestamp": "27:10"
     }
    ]
   },

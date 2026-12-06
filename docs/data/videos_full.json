@@ -1,6 +1,23 @@
 {
  "videos": [
   {
+   "video_id": "zh-pRGwU83o",
+   "title": "12/6【日本株、半導体株暴落で日経平均1665円急落。キオクシア助かるか⁉️米国株、ナスダック、ハイテク株荒れ。仮想通貨BTC急落。ドル円160円",
+   "published": "2026-12-06T07:29:22+00:00",
+   "description": "◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n◆爆益戦略\n①https://youtu.be/oYvsDRcrXdw\n②https://youtu.be/GIkbz__uwn0\n③https",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "no_transcript": true,
+   "skip_reason": "動画が非公開・削除・配信予定などで取得できません",
+   "attempts": 1,
+   "overview": "",
+   "market_view": "",
+   "market": "",
+   "picks": []
+  },
+  {
    "video_id": "u0bYno9woi4",
    "title": "12/5【日本株危機的状況】半導体株暴落で日経平均1665円急落。キオクシア助かるか⁉️米国株、ナスダック、ハイテク株荒れ。仮想通貨BTC急落。ドル円160円",
    "published": "2026-12-05T03:00:00+00:00",
@@ -79,108 +96,6 @@
      ],
      "timestamp": "44:16",
      "confidence": "medium"
-    }
-   ]
-  },
-  {
-   "video_id": "fg946l6F4T0",
-   "title": "12/4【半導体株急落いきなりすぎる！！】日経平均急落やってんな‼海外勢売ってるで日本株。米国株、ナスダック、ハイテク株荒れか。仮想通貨BTC急落。ドル円１６１円",
-   "published": "2026-12-04T15:00:42+00:00",
-   "description": "◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n◆爆益戦略\n①https://youtu.be/oYvsDRcrXdw\n②https://youtu.be/GIkbz__uwn0\n③https",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "no_transcript": false,
-   "skip_reason": "",
-   "overview": "本動画では、日経平均株価が1,600円超の大幅下落となった相場環境について解説されています。オープンAIに関する見通し懸念からソフトバンクグループが急落したほか、主力半導体・ハイテク株が激しく乱高下しました。一方で、米国上場に伴う自社株買いを発表したキオクシアのPTS急騰や、空売り比率高止まりによるショートカバーの発生・終了条件について検証し、年末に向けた投げ売り銘柄の拾い出し戦略を提示しています。",
-   "market_view": "日経平均はPER16倍のラインで反転下落し、半導体株を中心に登機的な乱高下が続いています。高水準な空売り比率による短期的なリバウンドに警戒しつつ、年末の損益通算等で投げ売られる銘柄の選定が重要視されています。",
-   "market": "JP",
-   "picks": [
-    {
-     "name": "キオクシア",
-     "name_en": "Kioxia Holdings Corporation",
-     "ticker": "285A",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "自社株買い発表も特殊事例で効果は未知数",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "米国上場に伴う2兆円規模の自社株買い情報を受けてPTS市場では急騰している。",
-      "株式消却を行わずスライドする特殊な自社株買いのため株価への実用効果は未知数である。"
-     ],
-     "timestamp": "01:19",
-     "confidence": "high"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "name_en": "SoftBank Group Corp.",
-     "ticker": "9984",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "悪材料で急落し年末の投げ売り警戒",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "オープンAIに関する見通しの弱さなどのニュースにより株価が13%高からマイナスへ急落した。",
-      "高値圏で捕まった個人投資家等の年末損益通算に向けた投げ売り圧力が懸念される。"
-     ],
-     "timestamp": "02:25",
-     "confidence": "high"
-    },
-    {
-     "name": "シフト",
-     "name_en": "SHIFT Inc.",
-     "ticker": "3697",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "ゲーム向けAI材料で急騰し更なる踏み上げ期待",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "ゲーム向けAIのリリースという好材料をきっかけに10%以上上昇し強い動きを見せた。",
-      "空売り残高が増加しており今後さらなるショートカバー(踏み上げ)が期待できる。"
-     ],
-     "timestamp": "24:54",
-     "confidence": "medium"
-    },
-    {
-     "name": "イビデン",
-     "name_en": "Ibiden Co., Ltd.",
-     "ticker": "4062",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "日中乱高下で高値から急落",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "前場に6〜7%上昇した後に高値から15%急落するなど日中の値動きが荒れている。",
-      "受給面では信用買いが増加傾向にあり大きく改善が見られない状況である。"
-     ],
-     "timestamp": "19:17",
-     "confidence": "medium"
-    },
-    {
-     "name": "太陽誘電",
-     "name_en": "Taiyo Yuden Co., Ltd.",
-     "ticker": "6976",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "大幅急落で受給悪化に警戒",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "ハイテク・半導体関連株の全般的な売りに押されて7%超の大幅下落となった。",
-      "信用買い残が増加しており下落局面での戻り売り圧力が意識される受給状況である。"
-     ],
-     "timestamp": "27:10",
-     "confidence": "low"
     }
    ]
   },
