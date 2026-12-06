@@ -1,6 +1,40 @@
 {
- "generated_at": "2026-12-06T19:46:34.467465+09:00",
+ "generated_at": "2026-12-06T20:52:10.066918+09:00",
  "videos": [
+  {
+   "video_id": "cKIf0B2OtPY",
+   "title": "今週（12/7〜）専業が自信を持って買う1銘柄",
+   "channel_id": "UCt7qqCkTFFRfKjXzwqUXq4g",
+   "channel_name": "ぺこ株",
+   "channel_short": "ぺこ",
+   "slot": 4,
+   "published": "2026-12-06T11:00:39+00:00",
+   "overview": "専業投資家のペコ氏が、今週以降の上昇期待銘柄としてヤマダホールディングスを詳細に解説する動画です。主力の家電や住宅事業の好調、エディオンとの経営統合材料、業績情報修正などのファンダメンタルズとテクニカル面を評価しています。また、NVIDIAの不祥事や米FOMCなどの市況ニュース、前回推奨したIIJの振り返りも行われています。",
+   "market_view": "FOMCでの利上げ観測やメジャーSQが控える中、日経平均が6万円の大台を維持できるかが今後の焦点となっています。",
+   "market": "JP",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "ヤマダホールディングス",
+     "ticker": "9831",
+     "stance": "bullish",
+     "timestamp": "06:12"
+    },
+    {
+     "name": "インターネットイニシアティブ",
+     "ticker": "3774",
+     "stance": "bullish",
+     "timestamp": "05:07"
+    },
+    {
+     "name": "エヌビディア",
+     "ticker": "NVDA",
+     "stance": "bearish",
+     "timestamp": "01:20"
+    }
+   ]
+  },
   {
    "video_id": "zh-pRGwU83o",
    "title": "12/6【日本株、半導体株暴落で日経平均1665円急落。キオクシア助かるか⁉️米国株、ナスダック、ハイテク株荒れ。仮想通貨BTC急落。ドル円160円",
@@ -355,46 +389,6 @@
      "ticker": "3774",
      "stance": "bullish",
      "timestamp": "02:56"
-    }
-   ]
-  },
-  {
-   "video_id": "t8lJC9CMKC8",
-   "title": "今週（11/24〜）現状報告と展望を語る回",
-   "channel_id": "UCt7qqCkTFFRfKjXzwqUXq4g",
-   "channel_name": "ぺこ株",
-   "channel_short": "ぺこ",
-   "slot": 4,
-   "published": "2026-11-23T11:00:28+00:00",
-   "overview": "米国市場におけるアンソロピックIPO後の失速やNVIDIAのSEC調査報道による暴落、トランプ氏のデータセンター規制発言、FRB利上げ観測など悪材料が重なり、ハイテク株を中心に厳しい地合いが続いています。国内市場も二番底を試す展開と見ており、自身の保有銘柄であるオービックの根固めを観察しつつ、全体として押し目待ち・様子見姿勢を継続しています。",
-   "market_view": "米国株の急落や利上げ懸念から全体相場は悪化しており、日本市場も二番底を探る展開を予想。セリングクライマックス通過後の反転に期待しつつも警戒感を持った様子見姿勢です。",
-   "market": "MIX",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "NVIDIA",
-     "ticker": "NVDA",
-     "stance": "bearish",
-     "timestamp": "01:23"
-    },
-    {
-     "name": "ゼンショーホールディングス",
-     "ticker": "7550",
-     "stance": "neutral",
-     "timestamp": "04:23"
-    },
-    {
-     "name": "オービック",
-     "ticker": "4684",
-     "stance": "bullish",
-     "timestamp": "04:38"
-    },
-    {
-     "name": "トキルム",
-     "ticker": "",
-     "stance": "neutral",
-     "timestamp": "05:42"
     }
    ]
   }
