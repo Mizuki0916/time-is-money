@@ -435,6 +435,227 @@
    ]
   },
   {
+   "video_id": "_vNm_vaLCbA",
+   "title": "明日の注目銘柄を見てみる！（キオクシア・JX金属・古河電工・サイバーセキュリティ関連・金属関連など）株式テクニカルチャート分析",
+   "published": "2026-12-06T02:14:52+00:00",
+   "description": "🔽12月度日本株オンラインサロン参加募集中！\nエンジョイプランはいつでも初月無料★\n→　https://yoor.jp/door/tradertomo\n\n※ 参加プラン別のサービス内容はこちらの動画で解説しています。\n→https://youtu.be/AGZetFvA-Xk?si=Qy_ctky7kW1QSOHX\n\n株好きが集まる楽しいサロンを目指してます♪\n初心者歓迎です～ご参加お待ちしています！\n\n🔽７つの参加特典\n\n参加特典1 しこり玉　基礎編\n\n参加特典2 重要ローソク足パターン\n\n参加特典3 超重要チャートパターン\n\n参加特典4 期待値プラスでも破産する理由（資金管理の重要性）\n\n参加特典5 デイトレ・スイング銘柄の判断基準\n\n参加特典6 長期保有銘柄紹介（26年11月更新）\n\n参加特典7 ゼロから知る日本の半導体セクター\n\n\n🔽サブチャンネルもやってます＾＾\nhttps://",
+   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
+   "channel_name": "トレーダーTOMO",
+   "channel_short": "TOMO",
+   "slot": 2,
+   "no_transcript": false,
+   "skip_reason": "",
+   "overview": "米株安やSOX指数の下落、ビットコイン急落といった世界的なリスクオフの地合いを受け、半導体株からセキュリティ関連銘柄や貴金属関連、ゲームなどのIP関連銘柄へ資金がシフトする可能性を解説しています。セキュリティ関連株の物色や、銅・貴金属高に伴う資源・電線株、半導体の指標としてのキオクシアの動きに注目した短期的な立ち回りを提唱しています。",
+   "market_view": "米株安や雇用統計悪化、FOMC利上げ観測等の影響で日経平均もギャップダウンの懸念があり、半導体・AI株を中心に軟調な相場が続く可能性があるため慎重な対応が必要です。",
+   "market": "JP",
+   "picks": [
+    {
+     "name": "トレンドマイクロ",
+     "name_en": "Trend Micro Incorporated",
+     "ticker": "4704",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "8200円を意識し高値更新狙い",
+     "target_price": "",
+     "entry": "",
+     "stop": "8200円",
+     "reasons": [
+      "米国市場でセキュリティ関連への関心が高まる中、金曜日に出来高急増とともに高値を更新した。",
+      "下値で保有している投資家が多く含み益状態であるため需給的にも上値を狙いやすい状況。"
+     ],
+     "timestamp": "06:35",
+     "confidence": "medium"
+    },
+    {
+     "name": "サイバートラスト",
+     "name_en": "Cybertrust Japan Co., Ltd.",
+     "ticker": "4498",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "短期での高値突破狙いも急落警戒",
+     "target_price": "2400円",
+     "entry": "2190円",
+     "stop": "",
+     "reasons": [
+      "金曜日にギャップアップ後に売りをこなしストップ高となり上値が軽くなった可能性がある。",
+      "個人の空売りが急増しており踏み上げによる上昇を期待できる反面、連売りの崩落リスクもある。"
+     ],
+     "timestamp": "07:07",
+     "confidence": "medium"
+    },
+    {
+     "name": "アズジェント",
+     "name_en": "AsGent, Inc.",
+     "ticker": "4288",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "500円を撤退ラインに上値指向",
+     "target_price": "",
+     "entry": "",
+     "stop": "500円",
+     "reasons": [
+      "安値を切り上げる陽線主導の展開が続いており金曜日もストップ高を記録して好調を維持。",
+      "過去に意識された500円ラインを撤退基準とし出来高の増加を伴って上値追いが狙える。"
+     ],
+     "timestamp": "08:26",
+     "confidence": "medium"
+    },
+    {
+     "name": "全武テック",
+     "name_en": "",
+     "ticker": "",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "4300円支持線での揉み合い観察",
+     "target_price": "",
+     "entry": "4300円",
+     "stop": "",
+     "reasons": [
+      "前日はギャップアップが大きすぎたが過去に出来高を固めた4300円ラインが下値支持となる。",
+      "上値の4800円付近にはしこりが残るため、しっかりと支持線を定めてからの対応が望ましい。"
+     ],
+     "timestamp": "09:05",
+     "confidence": "low"
+    },
+    {
+     "name": "住友金属鉱山",
+     "name_en": "Sumitomo Metal Mining Co., Ltd.",
+     "ticker": "5713",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "6000円〜6200円での押し目買い検討",
+     "target_price": "",
+     "entry": "6000円",
+     "stop": "",
+     "reasons": [
+      "銅やゴールドなど貴金属価格の持ち直し傾向が今後の株価反転の支えとなる可能性がある。",
+      "チャート形状自体は悪いものの6000円から6200円の支持線を見極めたエントリーが検討できる。"
+     ],
+     "timestamp": "10:04",
+     "confidence": "medium"
+    },
+    {
+     "name": "JX金属",
+     "name_en": "JX Advanced Metals Corporation",
+     "ticker": "5016",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "2000円ラインの攻防と需給改善を注視",
+     "target_price": "",
+     "entry": "2000円",
+     "stop": "",
+     "reasons": [
+      "株価急落後も下方に控える2000円の大台ラインが重要なサポートとして意識されている。",
+      "融資残が減少傾向にあり需給は改善しつつあるがスイングではなくデイトレ視点が安全。"
+     ],
+     "timestamp": "10:20",
+     "confidence": "medium"
+    },
+    {
+     "name": "古河電気工業",
+     "name_en": "Furukawa Electric Co., Ltd.",
+     "ticker": "5801",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "2100円を維持できるかの確認が必要",
+     "target_price": "",
+     "entry": "2100円",
+     "stop": "",
+     "reasons": [
+      "銅価格への連動性があり直近で意識されている2100円のラインが支持線として機能するか注目。",
+      "ギャップダウンが大きすぎる場合や2100円を維持できない場合は深追いせず見送りが無難。"
+     ],
+     "timestamp": "11:24",
+     "confidence": "medium"
+    },
+    {
+     "name": "バンダイナムコホールディングス",
+     "name_en": "Bandai Namco Holdings Inc.",
+     "ticker": "7832",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "半導体安の局面で7000円支持狙い",
+     "target_price": "",
+     "entry": "7000円",
+     "stop": "",
+     "reasons": [
+      "半導体関連が軟調な局面で資金の避難先となりやすく金曜日は下髭陽線で力強さを見せた。",
+      "過去の取引から7000円付近が下値支持として機能しやすく堅調な展開が期待される。"
+     ],
+     "timestamp": "12:00",
+     "confidence": "medium"
+    },
+    {
+     "name": "任天堂",
+     "name_en": "Nintendo Co., Ltd.",
+     "ticker": "7974",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "出来高伴う反発で対半導体の資金避難先",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "IP・ゲームセクター内で圧倒的な出来高を維持しており金曜日に久々の反発陽線を形成した。",
+      "半導体株が手放される局面において代替の資金流入先として浮上しやすい地合いにある。"
+     ],
+     "timestamp": "12:33",
+     "confidence": "medium"
+    },
+    {
+     "name": "キオクシアホールディングス",
+     "name_en": "Kioxia Holdings Corporation",
+     "ticker": "285A",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "地合い悪化による大陰線リスクを警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "PTSでは11000円付近を保つものの全体の相場地合い悪化に伴う大陰線形成の警戒が必要。",
+      "材料出尽くしと判断された場合は他の半導体株へも売りが波及するため全体の指標となる。"
+     ],
+     "timestamp": "12:50",
+     "confidence": "high"
+    },
+    {
+     "name": "太陽誘電",
+     "name_en": "Taiyo Yuden Co., Ltd.",
+     "ticker": "6976",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "7500円付近の下限線での揉み合い待ち",
+     "target_price": "",
+     "entry": "7500円",
+     "stop": "",
+     "reasons": [
+      "7500円付近に価格の揃いが見られるものの直近の急落幅が大きく戻しには時間を要する。",
+      "キオクシアの強さなど相場全体の温かみが戻らない限りは無理なエントリーを避けるべき。"
+     ],
+     "timestamp": "13:50",
+     "confidence": "medium"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "name_en": "SoftBank Group Corp.",
+     "ticker": "9984",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "3000円底値確認後の後場判断",
+     "target_price": "",
+     "entry": "3000円",
+     "stop": "",
+     "reasons": [
+      "3000円ラインで底打ちの兆候が見られるものの下値での持ち合い確認が不十分な状態。",
+      "急激なリバウンドを狙うより前場は見送って後場からの動向で判断する方が安全とされる。"
+     ],
+     "timestamp": "14:31",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
    "video_id": "pXcZHVgELL8",
    "title": "キオクシアHD　2.2兆円の自社株買いは2度起きる？",
    "published": "2026-12-05T03:36:36+00:00",
@@ -465,72 +686,6 @@
      ],
      "timestamp": "00:03",
      "confidence": "high"
-    }
-   ]
-  },
-  {
-   "video_id": "TpWn2jHSP60",
-   "title": "日経平均終値1665円安、6万円割れ・・・オープンAI苦戦で後場ナイアガラ・・・　キオクシア2.2兆円規模ウルトラ自社株買い発表！",
-   "published": "2026-12-04T07:11:04+00:00",
-   "description": "🔽12月度日本株オンラインサロン参加募集中！\nエンジョイプランはいつでも初月無料★\n→　https://yoor.jp/door/tradertomo\n\n※ 参加プラン別のサービス内容はこちらの動画で解説しています。\n→https://youtu.be/AGZetFvA-Xk?si=Qy_ctky7kW1QSOHX\n\n株好きが集まる楽しいサロンを目指してます♪\n初心者歓迎です～ご参加お待ちしています！\n\n🔽７つの参加特典\n\n参加特典1 しこり玉　基礎編\n\n参加特典2 重要ローソク足パターン\n\n参加特典3 超重要チャートパターン\n\n参加特典4 期待値プラスでも破産する理由（資金管理の重要性）\n\n参加特典5 デイトレ・スイング銘柄の判断基準\n\n参加特典6 長期保有銘柄紹介（26年11月更新）\n\n参加特典7 ゼロから知る日本の半導体セクター\n\n\n🔽サブチャンネルもやってます＾＾\nhttps://",
-   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-   "channel_name": "トレーダーTOMO",
-   "channel_short": "TOMO",
-   "slot": 2,
-   "no_transcript": false,
-   "skip_reason": "",
-   "overview": "オープンAIの業績不振報道や米雇用統計前の警戒感を背景に、日経平均は1665円安の6万円割れと急落しました。前場強かったソフトバンクグループも報道を受けて崩れ、相場全体のセンチメントが悪化しました。一方で取引終了後、キオクシアが上限2.2兆円規模のウルトラ自社株買いを発表し、株価の更なる上昇期待が高まっています。",
-   "market_view": "半導体株だけでなくバリュー株やグロース株も含め幅広く売り込まれ、日経平均は6万円を割り込む厳しい展開となりました。",
-   "market": "JP",
-   "picks": [
-    {
-     "name": "キオクシア",
-     "name_en": "Kioxia Holdings Corporation",
-     "ticker": "285A",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "2.2兆円自社株買い発表で上昇狙える",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "連結子会社からの配当金を原資に臨時決算を行い、上限2.2兆円・4億株規模のウルトラ自社株買いを発表したため。",
-      "高株価水準において配当よりも全額を自社株買いに充当したことで、今後の株価の更なるアップサイドが狙えると評価。"
-     ],
-     "timestamp": "05:22",
-     "confidence": "high"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "name_en": "SoftBank Group Corp.",
-     "ticker": "9984",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "オープンAI報道受け高値から急落",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "オープンAIの売上高目標下回りの報道を受けて買いから一転して売りに回り、安値引けの急落となったため。"
-     ],
-     "timestamp": "01:07",
-     "confidence": "medium"
-    },
-    {
-     "name": "トレンドマイクロ",
-     "name_en": "Trend Micro Incorporated",
-     "ticker": "4704",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "暗号解読懸念でセキュリティ株に資金流入",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "NSAによるAI解読懸念で暗号資産が下落する中、セキュリティ関連銘柄として資金が戻り上昇寄与したため。"
-     ],
-     "timestamp": "04:54",
-     "confidence": "low"
     }
    ]
   },
