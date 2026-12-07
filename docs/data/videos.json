@@ -1,6 +1,116 @@
 {
- "generated_at": "2026-12-07T15:06:13.850450+09:00",
+ "generated_at": "2026-12-08T07:22:44.476926+09:00",
  "videos": [
+  {
+   "video_id": "elti8nMuj9Y",
+   "title": "12/7【半導体株爆下げで日経平均木端微塵か⁉】日本株二極化つづく？キオクシアもたった4％高。ドル円160円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC暴落",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "published": "2026-12-07T14:50:51+00:00",
+   "overview": "米国半導体株の急落やSOX指数のデッドクロス懸念を受け、日経平均先物が下落する中、年末に向けた二極化相場の見通しを解説する動画です。ハイテク株や信用需給が悪化した銘柄には投げ売り圧力が続く一方、需給改善銘柄や一部バリュー株には堅調さが見られます。年末の損益通算売りが終わるタイミングでのバーゲンセール狙いなど、冷静な戦略を提示しています。",
+   "market_view": "米国ハイテク株安と信用受給の悪化により半導体関連株は厳しい下落圧力を受けるが、年末にかけて買われる銘柄と売られる銘柄の二極化が進む見込み。",
+   "market": "MIX",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "キオクシアホールディングス",
+     "ticker": "285A",
+     "stance": "neutral",
+     "timestamp": "06:03"
+    },
+    {
+     "name": "藤倉コンポジット / フジクラ",
+     "ticker": "5803",
+     "stance": "bearish",
+     "timestamp": "09:41"
+    },
+    {
+     "name": "SUBARU",
+     "ticker": "7270",
+     "stance": "bullish",
+     "timestamp": "31:51"
+    },
+    {
+     "name": "住友不動産",
+     "ticker": "8830",
+     "stance": "bullish",
+     "timestamp": "41:17"
+    },
+    {
+     "name": "東京電力ホールディングス",
+     "ticker": "9501",
+     "stance": "bearish",
+     "timestamp": "46:45"
+    },
+    {
+     "name": "エヌビディア",
+     "ticker": "NVDA",
+     "stance": "bearish",
+     "timestamp": "04:22"
+    }
+   ]
+  },
+  {
+   "video_id": "zGQ4crFl8G8",
+   "title": "【日経平均】朝の上昇失速 戻り売りの流れも継続 意識するのは〇〇 NVIDIA・サンディスク・キオクシア・アドバンテスト・東京エレクトロン・イビデン・ソフトバンクグループ",
+   "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
+   "channel_name": "Trader's Lab",
+   "channel_short": "TL",
+   "slot": 1,
+   "published": "2026-12-07T11:00:20+00:00",
+   "overview": "日経平均や主要指数は朝方の上昇から失速し、戻り売りの流れと下げ基調が継続しています。今週はFOMCやCPIといった重要イベントを控える中、25日移動平均線が下向きで推移しており、テクニカル的にも下値を探る展開が警戒されます。NVIDIAや国内の主要半導体・ハイテク銘柄も足形が悪化しており、短期的な売り圧力に注意が必要な相場環境です。",
+   "market_view": "日経平均や米株主要指数は下落トレンド(下げ基調)を否定できておらず、イベント前後での下振れや戻り売りに警戒が必要です。",
+   "market": "MIX",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "NVIDIA",
+     "ticker": "NVDA",
+     "stance": "bearish",
+     "timestamp": "21:39"
+    },
+    {
+     "name": "サンディスク",
+     "ticker": "",
+     "stance": "bearish",
+     "timestamp": "23:42"
+    },
+    {
+     "name": "キオクシア",
+     "ticker": "285A",
+     "stance": "neutral",
+     "timestamp": "24:15"
+    },
+    {
+     "name": "アドバンテスト",
+     "ticker": "6857",
+     "stance": "bearish",
+     "timestamp": "26:18"
+    },
+    {
+     "name": "東京エレクトロン",
+     "ticker": "8035",
+     "stance": "bearish",
+     "timestamp": "27:31"
+    },
+    {
+     "name": "イビデン",
+     "ticker": "4062",
+     "stance": "bearish",
+     "timestamp": "28:33"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "ticker": "9984",
+     "stance": "bearish",
+     "timestamp": "29:32"
+    }
+   ]
+  },
   {
    "video_id": "zh-pRGwU83o",
    "title": "12/6【日本株、半導体株暴落で日経平均1665円急落。キオクシア助かるか⁉️米国株、ナスダック、ハイテク株荒れ。仮想通貨BTC急落。ドル円160円",
@@ -215,46 +325,6 @@
    ]
   },
   {
-   "video_id": "u0bYno9woi4",
-   "title": "12/5【日本株危機的状況】半導体株暴落で日経平均1665円急落。キオクシア助かるか⁉️米国株、ナスダック、ハイテク株荒れ。仮想通貨BTC急落。ドル円160円",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "published": "2026-12-05T03:00:00+00:00",
-   "overview": "日経平均株価が1665円安と急落する中、PER16倍ラインが上値抵抗線として機能している仮説や2018年相場との類似性について解説しています。信用空売り燃料の枯渇や半導体株の急落、米国市場でのバリュー株へのセクターローテーションを踏まえ、年末に向けた信用投げ売りの警戒と押し目買いの準備について語られています。",
-   "market_view": "半導体株を中心とするハイテク株の急落により日本株は危機的状況にあるが、米国市場ではバリュー株へのセクターローテーションが起こっており全面安ではない。",
-   "market": "MIX",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "日経平均株価",
-     "ticker": "",
-     "stance": "bearish",
-     "timestamp": "00:05"
-    },
-    {
-     "name": "キオクシアホールディングス",
-     "ticker": "285A",
-     "stance": "neutral",
-     "timestamp": "35:18"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "ticker": "9984",
-     "stance": "bearish",
-     "timestamp": "35:34"
-    },
-    {
-     "name": "エヌビディア",
-     "ticker": "NVDA",
-     "stance": "bearish",
-     "timestamp": "44:16"
-    }
-   ]
-  },
-  {
    "video_id": "3frFHm1Vo24",
    "title": "【日経平均】オープンAI未達報道で急落 想定通りの値動き継続 NVIDIA・サンディスク・キオクシア・ソフトバンクグループ・オンコリスバイオ",
    "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
@@ -297,70 +367,6 @@
      "ticker": "4588",
      "stance": "neutral",
      "timestamp": "36:58"
-    }
-   ]
-  },
-  {
-   "video_id": "7m-gS3sUTAg",
-   "title": "【日経平均】不穏な上昇 天井サイン点灯？ 戻り売り警戒 NVIDIA・サンディスク・キオクシア・アドバンテスト・古河電気・フジクラ・オンコリスバイオ",
-   "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-   "channel_name": "Trader's Lab",
-   "channel_short": "TL",
-   "slot": 1,
-   "published": "2026-12-02T11:51:22+00:00",
-   "overview": "日経平均株価や米株指数、および注目の個別銘柄に関するチャート分析を解説した動画です。日経平均は自律反発からの戻り売り局面に入っており、ローソク足に塔婆線が出現するなど天井感が強まっています。半導体株や電線株も寄り天や長い上髭陰線を形成してテクニカル的に悪化している一方、独自の材料を持つオンコリスバイオは上場来高値圏での強気な右肩上がりを継続しています。",
-   "market_view": "主要指数は25日移動平均線が下向きのまま自律反発しているいびつな状態であり、レジスタンスラインからの戻り売り圧力に警戒が必要です。",
-   "market": "MIX",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "日経平均株価",
-     "ticker": "NI225",
-     "stance": "bearish",
-     "timestamp": "08:04"
-    },
-    {
-     "name": "NVIDIA",
-     "ticker": "NVDA",
-     "stance": "neutral",
-     "timestamp": "21:58"
-    },
-    {
-     "name": "サンディスク",
-     "ticker": "WDC",
-     "stance": "bearish",
-     "timestamp": "22:33"
-    },
-    {
-     "name": "キオクシアホールディングス",
-     "ticker": "285A",
-     "stance": "bearish",
-     "timestamp": "23:19"
-    },
-    {
-     "name": "アドバンテスト",
-     "ticker": "6857",
-     "stance": "bearish",
-     "timestamp": "25:22"
-    },
-    {
-     "name": "古河電気工業",
-     "ticker": "5801",
-     "stance": "bearish",
-     "timestamp": "25:58"
-    },
-    {
-     "name": "フジクラ",
-     "ticker": "5803",
-     "stance": "bearish",
-     "timestamp": "27:18"
-    },
-    {
-     "name": "オンコリスバイオファーマ",
-     "ticker": "4588",
-     "stance": "bullish",
-     "timestamp": "28:58"
     }
    ]
   },

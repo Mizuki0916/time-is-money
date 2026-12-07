@@ -1,6 +1,125 @@
 {
  "videos": [
   {
+   "video_id": "elti8nMuj9Y",
+   "title": "12/7【半導体株爆下げで日経平均木端微塵か⁉】日本株二極化つづく？キオクシアもたった4％高。ドル円160円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC暴落",
+   "published": "2026-12-07T14:50:51+00:00",
+   "description": "◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n◆爆益戦略\n①https://youtu.be/oYvsDRcrXdw\n②https://youtu.be/GIkbz__uwn0\n③https",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "no_transcript": false,
+   "skip_reason": "",
+   "overview": "米国半導体株の急落やSOX指数のデッドクロス懸念を受け、日経平均先物が下落する中、年末に向けた二極化相場の見通しを解説する動画です。ハイテク株や信用需給が悪化した銘柄には投げ売り圧力が続く一方、需給改善銘柄や一部バリュー株には堅調さが見られます。年末の損益通算売りが終わるタイミングでのバーゲンセール狙いなど、冷静な戦略を提示しています。",
+   "market_view": "米国ハイテク株安と信用受給の悪化により半導体関連株は厳しい下落圧力を受けるが、年末にかけて買われる銘柄と売られる銘柄の二極化が進む見込み。",
+   "market": "MIX",
+   "picks": [
+    {
+     "name": "キオクシアホールディングス",
+     "name_en": "Kioxia Holdings",
+     "ticker": "285A",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "2兆円自社株買いも戻り売りで上値重い",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "2兆円規模の自社株買いが発表されるも、戻り売りの圧力に押されてストップ高気配から株価が失速した点。",
+      "信用買い残が増加傾向にあり、時間外取引(PTS)でも下落するなど上値の重い展開が続いている点。"
+     ],
+     "timestamp": "06:03",
+     "confidence": "high"
+    },
+    {
+     "name": "藤倉コンポジット / フジクラ",
+     "name_en": "Fujikura",
+     "ticker": "5803",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "信用買増・空売り減で受給悪化し5%安",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "米国ハイテク安などの影響で5%を超える大幅下落となり、直近安値までさらに下落するリスクがある点。",
+      "信用買いが増加する一方で空売りが減少しており、需給悪化によって捕まった買い方の投げ売りが懸念される点。"
+     ],
+     "timestamp": "09:41",
+     "confidence": "medium"
+    },
+    {
+     "name": "SUBARU",
+     "name_en": "SUBARU CORPORATION",
+     "ticker": "7270",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "受給改善と200日線超えでジリ高傾向",
+     "target_price": "",
+     "entry": "3271円付近(フィボナッチレッドゾーン)",
+     "stop": "",
+     "reasons": [
+      "信用買い残がピーク時の約4分の1まで大幅減少し、需給面での重たさが着実に解消されつつある点。",
+      "200日移動平均線との断続的なゴールデンクロスを形成し、25日線をサポートに緩やかな上昇基調にある点。"
+     ],
+     "timestamp": "31:51",
+     "confidence": "high"
+    },
+    {
+     "name": "住友不動産",
+     "name_en": "Sumitomo Realty & Development",
+     "ticker": "8830",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "逆ダイバージエンスとフィボナッチ下限",
+     "target_price": "",
+     "entry": "フィボナッチレッドゾーン加減近辺",
+     "stop": "",
+     "reasons": [
+      "株価が安値を切り下げる一方でRSIやMACDの下値ラインが切り上がる逆ダイバージエンスが発動している点。",
+      "フィボナッチのレッドゾーン下限付近で反発の兆候を見せており、ボリンジャー中央線突破からの上昇が期待できる点。"
+     ],
+     "timestamp": "41:17",
+     "confidence": "high"
+    },
+    {
+     "name": "東京電力ホールディングス",
+     "name_en": "Tokyo Electric Power Company Holdings",
+     "ticker": "9501",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "倍率29.8倍と受給極悪、無配で厳しい",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "信用倍率が29.87倍と非常に高く、直近でも信用買いが増加して需給悪化が一段と進んでいる点。",
+      "無配銘柄であり年末の損益通算売りの対象になりやすく、テクニカル面でも反転の形状が整っていない点。"
+     ],
+     "timestamp": "46:45",
+     "confidence": "medium"
+    },
+    {
+     "name": "エヌビディア",
+     "name_en": "NVIDIA",
+     "ticker": "NVDA",
+     "market": "US",
+     "stance": "bearish",
+     "stance_note": "デッドクロス示唆と時間外急落で重い",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "時間外取引で5%〜7%を超える急落となっており、半導体株全般へネガティブな影響を与えている点。",
+      "チャート上で高値からのデッドクロス形成が警戒され、下落圧力が継続しやすい形状となっている点。"
+     ],
+     "timestamp": "04:22",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
    "video_id": "zh-pRGwU83o",
    "title": "12/6【日本株、半導体株暴落で日経平均1665円急落。キオクシア助かるか⁉️米国株、ナスダック、ハイテク株荒れ。仮想通貨BTC急落。ドル円160円",
    "published": "2026-12-06T14:35:44+00:00",
@@ -18,84 +137,138 @@
    "picks": []
   },
   {
-   "video_id": "u0bYno9woi4",
-   "title": "12/5【日本株危機的状況】半導体株暴落で日経平均1665円急落。キオクシア助かるか⁉️米国株、ナスダック、ハイテク株荒れ。仮想通貨BTC急落。ドル円160円",
-   "published": "2026-12-05T03:00:00+00:00",
-   "description": "◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n◆爆益戦略\n①https://youtu.be/oYvsDRcrXdw\n②https://youtu.be/GIkbz__uwn0\n③https",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
+   "video_id": "zGQ4crFl8G8",
+   "title": "【日経平均】朝の上昇失速 戻り売りの流れも継続 意識するのは〇〇 NVIDIA・サンディスク・キオクシア・アドバンテスト・東京エレクトロン・イビデン・ソフトバンクグループ",
+   "published": "2026-12-07T11:00:20+00:00",
+   "description": "※動画の趣旨は個人的主観の予測であり、値動きを保証するものではありません。\n　投資の判断は自己責任でお願いします。\n\nセミナーお申し込み\nhttps://www.sunward-t.co.jp/seminar/2026/12/19_2/index_k.html\n\nトレンド分析マスターコース\n「無料オンライン講座(全5回)」＆豪華特典プレゼント！\n【完全無料】→ https://www.fpo.jp/suzuki/\n\n◉トレンド分析の基礎おすすめ動画\n【永久保存版】初心者でもわかるダウ理論の使い方【前編】\nhttps://youtu.be/re9XBR2qcBw\n【永久保存版】初心者でもわかるダウ理論の使い方【後編】\nhttps://youtu.be/Z21W4VFSs9g\n【知らなきゃ勝てない】移動平均線で相場を読む最強の方法\nhttps://youtu.be/FfSX8hcRR2I\n【一",
+   "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
+   "channel_name": "Trader's Lab",
+   "channel_short": "TL",
+   "slot": 1,
    "no_transcript": false,
    "skip_reason": "",
-   "overview": "日経平均株価が1665円安と急落する中、PER16倍ラインが上値抵抗線として機能している仮説や2018年相場との類似性について解説しています。信用空売り燃料の枯渇や半導体株の急落、米国市場でのバリュー株へのセクターローテーションを踏まえ、年末に向けた信用投げ売りの警戒と押し目買いの準備について語られています。",
-   "market_view": "半導体株を中心とするハイテク株の急落により日本株は危機的状況にあるが、米国市場ではバリュー株へのセクターローテーションが起こっており全面安ではない。",
+   "overview": "日経平均や主要指数は朝方の上昇から失速し、戻り売りの流れと下げ基調が継続しています。今週はFOMCやCPIといった重要イベントを控える中、25日移動平均線が下向きで推移しており、テクニカル的にも下値を探る展開が警戒されます。NVIDIAや国内の主要半導体・ハイテク銘柄も足形が悪化しており、短期的な売り圧力に注意が必要な相場環境です。",
+   "market_view": "日経平均や米株主要指数は下落トレンド(下げ基調)を否定できておらず、イベント前後での下振れや戻り売りに警戒が必要です。",
    "market": "MIX",
    "picks": [
     {
-     "name": "日経平均株価",
-     "name_en": "Nikkei 225",
-     "ticker": "",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "PER16倍が抵抗となり下値模索警戒",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "PER16倍のラインが抵抗線となり、信用空売り燃料の不足から上値を追えず急落するリスクが高いこと。",
-      "12月中旬にかけて主要移動平均線のデッドクロスが形成され、年末の投げ売り等で下値模索が続く可能性があること。"
-     ],
-     "timestamp": "00:05",
-     "confidence": "high"
-    },
-    {
-     "name": "キオクシアホールディングス",
-     "name_en": "Kioxia Holdings Corporation",
-     "ticker": "285A",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "自社株買いで反発も信用期日売りに注意",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "自社株買いの発表でPTSは上昇したものの、高値で捕まっている大量の信用買い残が年末にかけて戻り売り圧力になること。"
-     ],
-     "timestamp": "35:18",
-     "confidence": "medium"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "name_en": "SoftBank Group Corp.",
-     "ticker": "9984",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "悪材料による乱高下と時間外での下落",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "Open AIやエヌビディアの悪材料を受けて日中乱高下の末に急落し、時間外やADRでも下落が継続していること。"
-     ],
-     "timestamp": "35:34",
-     "confidence": "high"
-    },
-    {
-     "name": "エヌビディア",
-     "name_en": "NVIDIA Corporation",
+     "name": "NVIDIA",
+     "name_en": "NVIDIA",
      "ticker": "NVDA",
      "market": "US",
      "stance": "bearish",
-     "stance_note": "決算遅延報道等で大幅安",
+     "stance_note": "決算報告延期報道などで急落し下げ基調継続",
      "target_price": "",
      "entry": "",
      "stop": "",
      "reasons": [
-      "決算関連資料の提出遅延報道など悪材料が相次ぎ、昨晩株価が7.8%急落して半導体株全体の重しとなっていること。"
+      "四半期報告書の提出延期報道やAI半導体の失速懸念から警戒感が強まり株価が急落しているため。",
+      "25日移動平均線ががっつり下向きで、ボリンジャーバンドのマイナス1シグマを下回る強い下落傾向にあるため。"
      ],
-     "timestamp": "44:16",
+     "timestamp": "21:39",
+     "confidence": "high"
+    },
+    {
+     "name": "サンディスク",
+     "name_en": "SanDisk",
+     "ticker": "",
+     "market": "US",
+     "stance": "bearish",
+     "stance_note": "25日線に到達し戻り売りが意識される局面",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "株価が下向きの25日移動平均線にぴったり接触しており、戻り売りが出やすいテクニカル形状のため。",
+      "直近高値を超えられておらず、全般的な下げ基調の中での一時的な戻りの域を出ていないため。"
+     ],
+     "timestamp": "23:42",
      "confidence": "medium"
+    },
+    {
+     "name": "キオクシア",
+     "name_en": "Kioxia Holdings",
+     "ticker": "285A",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "自社株買いで反発も上値重くデイトレ向け",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "自社株買い発表の好材料で上昇したものの、下向きの25日線やプラス1シグマが抵抗となり上値が重いため。",
+      "安値を割り込む勢いはないものの、明確な上昇転換ではなく短期的なレンジ相場の性質が強いため。"
+     ],
+     "timestamp": "24:15",
+     "confidence": "medium"
+    },
+    {
+     "name": "アドバンテスト",
+     "name_en": "Advantest",
+     "ticker": "6857",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "チャート悪化により窓埋め下落を警戒する局面",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "25日移動平均線が下向きで200日移動平均線も下回っており、テクニカル的に上値の重い形状なため。",
+      "直近安値を一時割り込んでおり、地合い悪化に伴い11月25日の窓埋め(2万6000円台)を目指すリスクがあるため。"
+     ],
+     "timestamp": "26:18",
+     "confidence": "high"
+    },
+    {
+     "name": "東京エレクトロン",
+     "name_en": "Tokyo Electron",
+     "ticker": "8035",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "連続陰線で25日線下向き、下げ基調が継続",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "窓埋め完了後も陰線が続いており、依然として売り圧力が強いチャート形状となっているため。",
+      "25日移動平均線が下向きのままであり、直近安値を下抜けると下げ基調の継続が確定してしまうため。"
+     ],
+     "timestamp": "27:31",
+     "confidence": "high"
+    },
+    {
+     "name": "イビデン",
+     "name_en": "Ibiden",
+     "ticker": "4062",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "2日連続大陰線で主要移動平均線を下回り軟調",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "2日連続の大陰線で安値引けし、5日線や25日移動平均線を下回る悪形状となっているため。",
+      "日経平均などの地合いが悪化した場合、25日につけた安値を目指して売り直される懸念があるため。"
+     ],
+     "timestamp": "28:33",
+     "confidence": "high"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "name_en": "SoftBank Group",
+     "ticker": "9984",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "長上髭大陰線を形成し下落トレンド継続",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "AI関連報道後の急変動で長い上髭を伴う大陰線を形成し、足形が大幅に悪化しているため。",
+      "25日移動平均線が下向きで推移しており、戻り売りが効いて直近安値を割れ込む可能性が高いため。"
+     ],
+     "timestamp": "29:32",
+     "confidence": "high"
     }
    ]
   },
@@ -197,154 +370,6 @@
       "新規エントリーはリスクが高く、押し目買いの水平ラインや25日線付近まで引きつける必要があるため。"
      ],
      "timestamp": "36:58",
-     "confidence": "high"
-    }
-   ]
-  },
-  {
-   "video_id": "7m-gS3sUTAg",
-   "title": "【日経平均】不穏な上昇 天井サイン点灯？ 戻り売り警戒 NVIDIA・サンディスク・キオクシア・アドバンテスト・古河電気・フジクラ・オンコリスバイオ",
-   "published": "2026-12-02T11:51:22+00:00",
-   "description": "※動画の趣旨は個人的主観の予測であり、値動きを保証するものではありません。\n　投資の判断は自己責任でお願いします。\n\nトレンド分析マスターコース\n「無料オンライン講座(全5回)」＆豪華特典プレゼント！\n【完全無料】→ https://www.fpo.jp/suzuki/\n\n◉セミナーお申し込み\nhttps://www.sunward-t.co.jp/seminar/2026/12/19_2/index_k.html\n\n◉トレンド分析の基礎おすすめ動画\n【永久保存版】初心者でもわかるダウ理論の使い方【前編】\nhttps://youtu.be/re9XBR2qcBw\n【永久保存版】初心者でもわかるダウ理論の使い方【後編】\nhttps://youtu.be/Z21W4VFSs9g\n【知らなきゃ勝てない】移動平均線で相場を読む最強の方法\nhttps://youtu.be/FfSX8hcRR2I\n【",
-   "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-   "channel_name": "Trader's Lab",
-   "channel_short": "TL",
-   "slot": 1,
-   "no_transcript": false,
-   "skip_reason": "",
-   "overview": "日経平均株価や米株指数、および注目の個別銘柄に関するチャート分析を解説した動画です。日経平均は自律反発からの戻り売り局面に入っており、ローソク足に塔婆線が出現するなど天井感が強まっています。半導体株や電線株も寄り天や長い上髭陰線を形成してテクニカル的に悪化している一方、独自の材料を持つオンコリスバイオは上場来高値圏での強気な右肩上がりを継続しています。",
-   "market_view": "主要指数は25日移動平均線が下向きのまま自律反発しているいびつな状態であり、レジスタンスラインからの戻り売り圧力に警戒が必要です。",
-   "market": "MIX",
-   "picks": [
-    {
-     "name": "日経平均株価",
-     "name_en": "Nikkei 225",
-     "ticker": "NI225",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "自律反発からの戻り売り警戒で天井感",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "直近の上昇は本質的ではなく自律反発の域を出ず、上髭の長い塔婆線のようなローソク足を形成し売り圧力が強い。",
-      "25日移動平均線が下向きの中で株価が上位置にあるいびつさがあり、戻り売りからの再下落リスクが高い状態。"
-     ],
-     "timestamp": "08:04",
-     "confidence": "high"
-    },
-    {
-     "name": "NVIDIA",
-     "name_en": "NVIDIA Corporation",
-     "ticker": "NVDA",
-     "market": "US",
-     "stance": "neutral",
-     "stance_note": "直近レンジ相場で上値が重い展開",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "直近高値安値のどちらも抜けておらず完全にレンジ色の強い動きとなっており、25日移動平均線も下がり続けている。"
-     ],
-     "timestamp": "21:58",
-     "confidence": "medium"
-    },
-    {
-     "name": "サンディスク",
-     "name_en": "Western Digital Corporation",
-     "ticker": "WDC",
-     "market": "US",
-     "stance": "bearish",
-     "stance_note": "25日線が下向きで下落基調が継続",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "7月の安値を割れ高値安値を切り下げる完全な下落基調であり、25日移動平均線もがっつり下向きでジリ高反発に留まる。"
-     ],
-     "timestamp": "22:33",
-     "confidence": "medium"
-    },
-    {
-     "name": "キオクシアホールディングス",
-     "name_en": "Kioxia Holdings Corporation",
-     "ticker": "285A",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "上髭陰線で戻り売り警戒、空売り機関の売り",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "直近戻り高値付近で上髭を伴う陰線を形成し形が悪く、25日移動平均線も下向きで戻り売りで下落する可能性がある。",
-      "JPモルガンなどの空売り機関に狙われており、指数の下落局面に巻き込まれて再下落するリスクが懸念される。"
-     ],
-     "timestamp": "23:19",
-     "confidence": "high"
-    },
-    {
-     "name": "アドバンテスト",
-     "name_en": "Advantest Corporation",
-     "ticker": "6857",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "3万円到達後に急落し寄り天で形悪化",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "3万円台に乗せる場面があったものの後場にかけて寄り天の展開となり終値ベースで大きく売られ短期売買化している。"
-     ],
-     "timestamp": "25:22",
-     "confidence": "medium"
-    },
-    {
-     "name": "古河電気工業",
-     "name_en": "Furukawa Electric Co., Ltd.",
-     "ticker": "5801",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "出来高伴う上髭陰線でダブルトップ懸念",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "4日連続陽線の後に出来高を伴う長い上髭陰線を形成し、25日移動平均線も下向きのままでダブルトップ下落が懸念される。"
-     ],
-     "timestamp": "25:58",
-     "confidence": "high"
-    },
-    {
-     "name": "フジクラ",
-     "name_en": "Fujikura Ltd.",
-     "ticker": "5803",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "過去の押し安値水準が抵抗となり下落",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "過去の押し安値水準である2622円付近がレジサポ転換の抵抗線として機能し売られており、下落波動を否定できていない。"
-     ],
-     "timestamp": "27:18",
-     "confidence": "high"
-    },
-    {
-     "name": "オンコリスバイオファーマ",
-     "name_en": "Oncolys BioPharma Inc.",
-     "ticker": "4588",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "好IR背景に上場来高値圏で上昇継続",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "地合いが不安定な中でも右肩上がりの上昇トレンドを継続し、主要開発品の好IR発表も追い風となり高値圏で推移。",
-      "月足で4ヶ月連続のバンドウォークを形成しており、モメンタムが強く目先は強気姿勢を維持できるチャート形状。"
-     ],
-     "timestamp": "28:58",
      "confidence": "high"
     }
    ]
