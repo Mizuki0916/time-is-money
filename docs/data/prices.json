@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T01:05:08.237061+00:00",
+ "updated_at": "2026-12-07T02:05:08.686968+00:00",
  "symbols": {
   "JP:1111": {
    "date": "2026-08-17",
@@ -389,9 +389,9 @@
    "date": "2026-12-04",
    "close": 9743.0,
    "change_pct": -6.05,
-   "live": 10275.0,
-   "live_change_pct": 5.46,
-   "live_time": 1796604600,
+   "live": 10210.0,
+   "live_change_pct": 4.79,
+   "live_time": 1796608208,
    "volume": 209515700,
    "volume_ratio": 1.42,
    "rsi14": 48.2,
@@ -447,15 +447,15 @@
    "market_open": true,
    "symbol": "285A.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-07T01:05:08.237061+00:00"
+   "fetched_at": "2026-12-07T02:05:08.686968+00:00"
   },
   "JP:6976": {
    "date": "2026-12-04",
    "close": 7506.0,
    "change_pct": -7.02,
-   "live": 7342.0,
-   "live_change_pct": -2.18,
-   "live_time": 1796604658,
+   "live": 7199.0,
+   "live_change_pct": -4.09,
+   "live_time": 1796608258,
    "volume": 28026700,
    "volume_ratio": 1.09,
    "rsi14": 50.6,
@@ -511,7 +511,7 @@
    "market_open": true,
    "symbol": "6976.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-07T01:05:08.237061+00:00"
+   "fetched_at": "2026-12-07T02:05:08.686968+00:00"
   },
   "JP:6981": {
    "date": "2026-11-20",
@@ -645,9 +645,9 @@
    "date": "2026-12-04",
    "close": 2468.0,
    "change_pct": -4.99,
-   "live": 2344.0,
-   "live_change_pct": -5.02,
-   "live_time": 1796604665,
+   "live": 2304.0,
+   "live_change_pct": -6.65,
+   "live_time": 1796608265,
    "volume": 105711400,
    "volume_ratio": 1.83,
    "rsi14": 37.4,
@@ -703,15 +703,15 @@
    "market_open": true,
    "symbol": "5803.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-07T01:05:08.237061+00:00"
+   "fetched_at": "2026-12-07T02:05:08.686968+00:00"
   },
   "JP:7974": {
    "date": "2026-12-04",
    "close": 8641.0,
    "change_pct": 1.14,
-   "live": 8612.0,
-   "live_change_pct": -0.34,
-   "live_time": 1796604648,
+   "live": 8623.0,
+   "live_change_pct": -0.21,
+   "live_time": 1796608256,
    "volume": 13984600,
    "volume_ratio": 1.35,
    "rsi14": 48.9,
@@ -767,7 +767,7 @@
    "market_open": true,
    "symbol": "7974.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-07T01:05:08.237061+00:00"
+   "fetched_at": "2026-12-07T02:05:08.686968+00:00"
   },
   "JP:7203": {
    "date": "2026-11-13",
@@ -901,9 +901,9 @@
    "date": "2026-12-04",
    "close": 27950.0,
    "change_pct": -5.83,
-   "live": 27835.0,
-   "live_change_pct": -0.41,
-   "live_time": 1796604663,
+   "live": 27690.0,
+   "live_change_pct": -0.93,
+   "live_time": 1796608264,
    "volume": 26831400,
    "volume_ratio": 1.13,
    "rsi14": 46.9,
@@ -959,15 +959,15 @@
    "market_open": true,
    "symbol": "6857.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-07T01:05:08.237061+00:00"
+   "fetched_at": "2026-12-07T02:05:08.686968+00:00"
   },
   "JP:6758": {
    "date": "2026-12-04",
    "close": 4247.0,
    "change_pct": -2.12,
-   "live": 4248.0,
-   "live_change_pct": 0.02,
-   "live_time": 1796604628,
+   "live": 4267.0,
+   "live_change_pct": 0.47,
+   "live_time": 1796608227,
    "volume": 19570600,
    "volume_ratio": 0.96,
    "rsi14": 50.2,
@@ -1023,7 +1023,7 @@
    "market_open": true,
    "symbol": "6758.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-07T01:05:08.237061+00:00"
+   "fetched_at": "2026-12-07T02:05:08.686968+00:00"
   },
   "JP:9432": {
    "date": "2026-11-02",
@@ -1349,9 +1349,9 @@
    "date": "2026-12-04",
    "close": 3169.0,
    "change_pct": -7.04,
-   "live": 3128.0,
-   "live_change_pct": -1.29,
-   "live_time": 1796604609,
+   "live": 3092.0,
+   "live_change_pct": -2.43,
+   "live_time": 1796608210,
    "volume": 217015400,
    "volume_ratio": 2.8,
    "rsi14": 41.1,
@@ -1407,15 +1407,15 @@
    "market_open": true,
    "symbol": "9984.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-07T01:05:08.237061+00:00"
+   "fetched_at": "2026-12-07T02:05:08.686968+00:00"
   },
   "JP:5801": {
    "date": "2026-12-04",
    "close": 2107.5,
    "change_pct": -7.3,
-   "live": 1993.5,
-   "live_change_pct": -5.41,
-   "live_time": 1796604606,
+   "live": 1979.5,
+   "live_change_pct": -6.07,
+   "live_time": 1796608213,
    "volume": 76810100,
    "volume_ratio": 1.68,
    "rsi14": 45.6,
@@ -1471,7 +1471,7 @@
    "market_open": true,
    "symbol": "5801.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-07T01:05:08.237061+00:00"
+   "fetched_at": "2026-12-07T02:05:08.686968+00:00"
   },
   "JP:3436": {
    "date": "2026-10-27",
@@ -1797,9 +1797,9 @@
    "date": "2026-12-04",
    "close": 45760.0,
    "change_pct": -6.42,
-   "live": 45270.0,
-   "live_change_pct": -1.07,
-   "live_time": 1796604621,
+   "live": 44890.0,
+   "live_change_pct": -1.9,
+   "live_time": 1796608218,
    "volume": 2783500,
    "volume_ratio": 1.2,
    "rsi14": 48.3,
@@ -1855,7 +1855,7 @@
    "market_open": true,
    "symbol": "6146.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-07T01:05:08.237061+00:00"
+   "fetched_at": "2026-12-07T02:05:08.686968+00:00"
   },
   "JP:3905": {
    "date": "2026-11-18",
@@ -2181,9 +2181,9 @@
    "date": "2026-12-04",
    "close": 59944.73,
    "change_pct": -2.7,
-   "live": 59897.92,
-   "live_change_pct": -0.08,
-   "live_time": 1796604610,
+   "live": 59684.73,
+   "live_change_pct": -0.43,
+   "live_time": 1796608210,
    "volume": 243300000,
    "volume_ratio": 1.22,
    "rsi14": 47.5,
@@ -2239,7 +2239,7 @@
    "market_open": true,
    "symbol": "^N225",
    "source": "yahoo",
-   "fetched_at": "2026-12-07T01:05:08.237061+00:00"
+   "fetched_at": "2026-12-07T02:05:08.686968+00:00"
   },
   "JP:5802": {
    "date": "2026-11-05",
@@ -2629,9 +2629,9 @@
    "date": "2026-12-04",
    "close": 78890.0,
    "change_pct": -0.14,
-   "live": 79560.0,
-   "live_change_pct": 0.85,
-   "live_time": 1796604624,
+   "live": 79680.0,
+   "live_change_pct": 1.0,
+   "live_time": 1796608213,
    "volume": 1745800,
    "volume_ratio": 1.22,
    "rsi14": 44.1,
@@ -2687,7 +2687,7 @@
    "market_open": true,
    "symbol": "9983.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-07T01:05:08.237061+00:00"
+   "fetched_at": "2026-12-07T02:05:08.686968+00:00"
   },
   "US:MRK": {
    "date": "2026-08-24",
@@ -2821,9 +2821,9 @@
    "date": "2026-12-04",
    "close": 6273.0,
    "change_pct": -5.27,
-   "live": 6376.0,
-   "live_change_pct": 1.64,
-   "live_time": 1796604640,
+   "live": 6252.0,
+   "live_change_pct": -0.33,
+   "live_time": 1796608250,
    "volume": 3391100,
    "volume_ratio": 0.92,
    "rsi14": 40.4,
@@ -2879,15 +2879,15 @@
    "market_open": true,
    "symbol": "5713.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-07T01:05:08.237061+00:00"
+   "fetched_at": "2026-12-07T02:05:08.686968+00:00"
   },
   "JP:4588": {
    "date": "2026-12-04",
    "close": 10040.0,
    "change_pct": -6.6,
-   "live": 10010.0,
-   "live_change_pct": -0.3,
-   "live_time": 1796604655,
+   "live": 9930.0,
+   "live_change_pct": -1.1,
+   "live_time": 1796608245,
    "volume": 2057500,
    "volume_ratio": 1.11,
    "rsi14": 67.3,
@@ -2943,7 +2943,7 @@
    "market_open": true,
    "symbol": "4588.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-07T01:05:08.237061+00:00"
+   "fetched_at": "2026-12-07T02:05:08.686968+00:00"
   },
   "NAME:GO": {
    "date": "2026-10-08",
@@ -3077,9 +3077,9 @@
    "date": "2026-12-04",
    "close": 1272.0,
    "change_pct": 7.61,
-   "live": 1277.5,
-   "live_change_pct": 0.43,
-   "live_time": 1796604637,
+   "live": 1270.0,
+   "live_change_pct": -0.16,
+   "live_time": 1796608235,
    "volume": 11201800,
    "volume_ratio": 2.53,
    "rsi14": 67.8,
@@ -3135,7 +3135,7 @@
    "market_open": true,
    "symbol": "3697.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-07T01:05:08.237061+00:00"
+   "fetched_at": "2026-12-07T02:05:08.686968+00:00"
   },
   "JP:6702": {
    "date": "2026-10-30",
@@ -3205,9 +3205,9 @@
    "date": "2026-12-04",
    "close": 8238.0,
    "change_pct": 2.96,
-   "live": 8399.0,
-   "live_change_pct": 1.95,
-   "live_time": 1796604627,
+   "live": 8565.0,
+   "live_change_pct": 3.97,
+   "live_time": 1796608230,
    "volume": 2632600,
    "volume_ratio": 1.84,
    "rsi14": 71.3,
@@ -3263,7 +3263,7 @@
    "market_open": true,
    "symbol": "4704.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-07T01:05:08.237061+00:00"
+   "fetched_at": "2026-12-07T02:05:08.686968+00:00"
   },
   "JP:9843": {
    "date": "2026-11-24",
@@ -5567,9 +5567,9 @@
    "date": "2026-12-04",
    "close": 1965.5,
    "change_pct": -2.17,
-   "live": 1987.0,
-   "live_change_pct": 1.09,
-   "live_time": 1796604617,
+   "live": 2015.0,
+   "live_change_pct": 2.52,
+   "live_time": 1796608223,
    "volume": 2647000,
    "volume_ratio": 0.7,
    "rsi14": 53.3,
@@ -5625,7 +5625,7 @@
    "market_open": true,
    "symbol": "4506.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-07T01:05:08.237061+00:00"
+   "fetched_at": "2026-12-07T02:05:08.686968+00:00"
   },
   "JP:7267": {
    "date": "2026-11-02",
@@ -8575,9 +8575,9 @@
    "date": "2026-12-04",
    "close": 2033.0,
    "change_pct": -8.55,
-   "live": 2027.0,
-   "live_change_pct": -0.3,
-   "live_time": 1796604652,
+   "live": 1987.5,
+   "live_change_pct": -2.24,
+   "live_time": 1796608250,
    "volume": 29132400,
    "volume_ratio": 1.31,
    "rsi14": 39.1,
@@ -8633,7 +8633,7 @@
    "market_open": true,
    "symbol": "5016.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-07T01:05:08.237061+00:00"
+   "fetched_at": "2026-12-07T02:05:08.686968+00:00"
   },
   "JP:3003": {
    "date": "2026-09-14",
@@ -8831,9 +8831,9 @@
    "date": "2026-12-04",
    "close": 7135.0,
    "change_pct": -1.29,
-   "live": 7227.0,
-   "live_change_pct": 1.29,
-   "live_time": 1796604642,
+   "live": 7249.0,
+   "live_change_pct": 1.6,
+   "live_time": 1796608254,
    "volume": 4078800,
    "volume_ratio": 1.3,
    "rsi14": 57.3,
@@ -8889,7 +8889,7 @@
    "market_open": true,
    "symbol": "7832.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-07T01:05:08.237061+00:00"
+   "fetched_at": "2026-12-07T02:05:08.686968+00:00"
   },
   "JP:7711": {
    "date": "2026-09-17",
@@ -10175,9 +10175,9 @@
    "date": "2026-12-04",
    "close": 10405.0,
    "change_pct": -7.84,
-   "live": 10165.0,
-   "live_change_pct": -2.31,
-   "live_time": 1796604637,
+   "live": 9896.0,
+   "live_change_pct": -4.89,
+   "live_time": 1796608234,
    "volume": 2245400,
    "volume_ratio": 1.12,
    "rsi14": 49.4,
@@ -10233,7 +10233,7 @@
    "market_open": true,
    "symbol": "6871.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-07T01:05:08.237061+00:00"
+   "fetched_at": "2026-12-07T02:05:08.686968+00:00"
   },
   "US:ARM": {
    "date": "2026-09-21",
@@ -10687,9 +10687,9 @@
    "date": "2026-12-04",
    "close": 16980.0,
    "change_pct": -1.74,
-   "live": 17215.0,
-   "live_change_pct": 1.38,
-   "live_time": 1796604619,
+   "live": 17000.0,
+   "live_change_pct": 0.12,
+   "live_time": 1796608221,
    "volume": 4302600,
    "volume_ratio": 0.84,
    "rsi14": 45.9,
@@ -10745,7 +10745,7 @@
    "market_open": true,
    "symbol": "6098.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-07T01:05:08.237061+00:00"
+   "fetched_at": "2026-12-07T02:05:08.686968+00:00"
   },
   "US:MSFT": {
    "date": "2026-09-25",
@@ -13170,9 +13170,9 @@
    "date": "2026-12-04",
    "close": 14765.0,
    "change_pct": 1.41,
-   "live": 15050.0,
-   "live_change_pct": 1.93,
-   "live_time": 1796604623,
+   "live": 15035.0,
+   "live_change_pct": 1.83,
+   "live_time": 1796608230,
    "volume": 2913200,
    "volume_ratio": 1.6,
    "rsi14": 78.2,
@@ -13228,7 +13228,7 @@
    "market_open": true,
    "symbol": "6532.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-07T01:05:08.237061+00:00"
+   "fetched_at": "2026-12-07T02:05:08.686968+00:00"
   },
   "NAME:コアウィーブ": {
    "date": "2026-11-20",
@@ -14706,9 +14706,9 @@
    "date": "2026-12-04",
    "close": 2190.0,
    "change_pct": 22.35,
-   "live": 2329.0,
-   "live_change_pct": 6.35,
-   "live_time": 1796604640,
+   "live": 2450.0,
+   "live_change_pct": 11.87,
+   "live_time": 1796608244,
    "volume": 7208700,
    "volume_ratio": 3.33,
    "rsi14": 65.3,
@@ -14764,7 +14764,7 @@
    "market_open": true,
    "symbol": "4498.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-07T01:05:08.237061+00:00"
+   "fetched_at": "2026-12-07T02:05:08.686968+00:00"
   },
   "JP:4814": {
    "date": "2026-10-27",
@@ -15410,9 +15410,9 @@
    "date": "2026-12-04",
    "close": 6648.0,
    "change_pct": 1.28,
-   "live": 6830.0,
-   "live_change_pct": 2.74,
-   "live_time": 1796604659,
+   "live": 6882.0,
+   "live_change_pct": 3.52,
+   "live_time": 1796608265,
    "volume": 1721500,
    "volume_ratio": 0.85,
    "rsi14": 69.6,
@@ -15468,7 +15468,7 @@
    "market_open": true,
    "symbol": "4684.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-07T01:05:08.237061+00:00"
+   "fetched_at": "2026-12-07T02:05:08.686968+00:00"
   },
   "JP:4005": {
    "date": "2026-11-20",
@@ -16083,9 +16083,9 @@
    "date": "2026-12-04",
    "close": 4157.0,
    "change_pct": 5.27,
-   "live": 4258.0,
-   "live_change_pct": 2.43,
-   "live_time": 1796604615,
+   "live": 4282.0,
+   "live_change_pct": 3.01,
+   "live_time": 1796608216,
    "volume": 1265300,
    "volume_ratio": 1.33,
    "rsi14": 63.5,
@@ -16141,7 +16141,7 @@
    "market_open": true,
    "symbol": "3774.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-07T01:05:08.237061+00:00"
+   "fetched_at": "2026-12-07T02:05:08.686968+00:00"
   },
   "JP:7550": {
    "date": "2026-12-04",
@@ -17422,9 +17422,9 @@
    "date": "2026-12-04",
    "close": 534.0,
    "change_pct": 17.62,
-   "live": 593.0,
-   "live_change_pct": 11.05,
-   "live_time": 1796604643,
+   "live": 584.0,
+   "live_change_pct": 9.36,
+   "live_time": 1796608244,
    "volume": 401100,
    "volume_ratio": 1.58,
    "rsi14": 57.1,
@@ -17480,15 +17480,15 @@
    "market_open": true,
    "symbol": "4288.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-07T01:05:08.237061+00:00"
+   "fetched_at": "2026-12-07T02:05:08.686968+00:00"
   },
   "JP:6615": {
    "date": "2026-12-04",
    "close": 190.0,
    "change_pct": -1.55,
-   "live": 189.0,
-   "live_change_pct": -0.53,
-   "live_time": 1796603811,
+   "live": 186.0,
+   "live_change_pct": -2.11,
+   "live_time": 1796607566,
    "volume": 23900,
    "volume_ratio": 0.34,
    "rsi14": 42.9,
@@ -17544,15 +17544,15 @@
    "market_open": true,
    "symbol": "6615.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-07T01:05:08.237061+00:00"
+   "fetched_at": "2026-12-07T02:05:08.686968+00:00"
   },
   "JP:9831": {
    "date": "2026-12-04",
    "close": 871.6,
    "change_pct": 5.16,
-   "live": 872.1,
-   "live_change_pct": 0.06,
-   "live_time": 1796604613,
+   "live": 870.5,
+   "live_change_pct": -0.13,
+   "live_time": 1796608213,
    "volume": 6582900,
    "volume_ratio": 1.44,
    "rsi14": 76.8,
@@ -17608,7 +17608,7 @@
    "market_open": true,
    "symbol": "9831.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-07T01:05:08.237061+00:00"
+   "fetched_at": "2026-12-07T02:05:08.686968+00:00"
   }
  }
 }
