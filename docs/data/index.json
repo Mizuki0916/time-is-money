@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T19:31:42.711776+09:00",
+ "generated_at": "2026-12-09T08:31:36.591362+09:00",
  "channels": [
   {
    "id": "UCsaeHha7ai_NNX8or8Jyb-g",
@@ -23,7 +23,7 @@
    "short": "Sho",
    "slot": 3,
    "video_count": 2,
-   "latest": "2026-12-07T14:50:51+00:00"
+   "latest": "2026-12-08T14:21:00+00:00"
   },
   {
    "id": "UCt7qqCkTFFRfKjXzwqUXq4g",
@@ -38,15 +38,15 @@
   "stocks": 31,
   "videos": 8,
   "videos_this_week": 7,
-  "bullish_lead": 17,
+  "bullish_lead": 15,
   "split": 0,
   "skipped": 0
  },
  "stocks": [
   {
    "key": "JP:285A",
-   "name": "キオクシアホールディングス",
-   "name_en": "Kioxia Holdings",
+   "name": "キオクシア",
+   "name_en": "Kioxia Holdings Corporation",
    "ticker": "285A",
    "market": "JP",
    "mentions": [
@@ -55,21 +55,42 @@
      "channel_name": "Sho's投資情報局",
      "channel_short": "Sho",
      "slot": 3,
-     "video_id": "elti8nMuj9Y",
-     "video_title": "12/7【半導体株爆下げで日経平均木端微塵か⁉】日本株二極化つづく？キオクシアもたった4％高。ドル円160円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC暴落",
-     "published": "2026-12-07T14:50:51+00:00",
-     "stance": "neutral",
-     "stance_note": "2兆円自社株買いも戻り売りで上値重い",
+     "video_id": "0MrxwL_phxE",
+     "video_title": "12/8【日本株空売り爆増足りない‼半導体株急落助かった⁉】日経平均後場急伸、AI関連踏み上げ。キオクシア弱すぎる。ドル円160円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC暴落",
+     "published": "2026-12-08T14:21:00+00:00",
+     "stance": "bearish",
+     "stance_note": "信用買い増加と高値掴みで上値重い",
      "target_price": "",
      "entry": "",
      "stop": "",
      "reasons": [
-      "2兆円規模の自社株買いが発表されるも、戻り売りの圧力に押されてストップ高気配から株価が失速した点。",
-      "信用買い残が増加傾向にあり、時間外取引(PTS)でも下落するなど上値の重い展開が続いている点。"
+      "前日に信用買いが106万株増加し高値掴みが多発したため上値が重い展開となっている。",
+      "半導体関連株が後場に浮上する中でもマイナス推移となり需給面の悪さが色濃く影響している。"
      ],
-     "timestamp": "06:03",
-     "seconds": 363,
+     "timestamp": "08:33",
+     "seconds": 513,
      "confidence": "high"
+    },
+    {
+     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+     "channel_name": "Sho's投資情報局",
+     "channel_short": "Sho",
+     "slot": 3,
+     "video_id": "3HbWkJI_DKk",
+     "video_title": "12/8【日本株空売り爆増足りない‼半導体株急落助かった⁉】日経平均後場急伸、AI関連踏み上げ。キオクシア弱すぎる。ドル円160円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC暴落",
+     "published": "2026-12-08T09:15:01+00:00",
+     "stance": "bearish",
+     "stance_note": "自社株買い発表も米株安影響で下落",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "自社株買いの発表があったものの、前晩の米国市場でサンディスクなどのメモリー関連株が急落した影響を受けて1.95%下落したため。",
+      "半導体株全般で高値掴みの信用買い残が大量に残っており、需給悪化による戻り売りの圧力が依然として非常に強いため。"
+     ],
+     "timestamp": "25:48",
+     "seconds": 1548,
+     "confidence": "medium"
     },
     {
      "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
@@ -90,27 +111,6 @@
      ],
      "timestamp": "24:15",
      "seconds": 1455,
-     "confidence": "medium"
-    },
-    {
-     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-     "channel_name": "Sho's投資情報局",
-     "channel_short": "Sho",
-     "slot": 3,
-     "video_id": "dEQrT28ZyJs",
-     "video_title": "12/7【日本株、半導体株投げ売り警戒‼️】日経平均弱すぎる‼キオクシアもたった4％高。ドル円160円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC暴落",
-     "published": "2026-12-07T09:15:01+00:00",
-     "stance": "neutral",
-     "stance_note": "好材料も戻り売りに押され上昇限定的",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "自社株買いなどの好材料で寄り付き高くスタートしたものの、強烈な戻り売りに押されて失速したため。",
-      "好材料が出てもたった4%高にとどまっており、半導体株全体に広がる戻り売りの圧力の強さを示しているため。"
-     ],
-     "timestamp": "00:16",
-     "seconds": 16,
      "confidence": "medium"
     },
     {
@@ -158,12 +158,12 @@
    ],
    "consensus": {
     "bullish": 0,
-    "bearish": 0,
-    "neutral": 3
+    "bearish": 1,
+    "neutral": 2
    },
    "voices": 3,
    "split": false,
-   "last_mentioned": "2026-12-07T14:50:51+00:00",
+   "last_mentioned": "2026-12-08T14:21:00+00:00",
    "channel_ids": [
     "UCK9Pl6bbWqMC_x7IDca2tIg",
     "UCdQdRRLoajrt-5TEaAxslxA",
@@ -231,36 +231,35 @@
     "market_open": false,
     "symbol": "285A.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-08T10:31:42.718394+00:00"
+    "fetched_at": "2026-12-08T23:31:36.742623+00:00"
    }
   },
   {
-   "key": "US:NVDA",
-   "name": "エヌビディア",
-   "name_en": "NVIDIA",
-   "ticker": "NVDA",
-   "market": "US",
+   "key": "JP:9984",
+   "name": "ソフトバンクグループ",
+   "name_en": "SoftBank Group",
+   "ticker": "9984",
+   "market": "JP",
    "mentions": [
     {
      "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
      "channel_name": "Sho's投資情報局",
      "channel_short": "Sho",
      "slot": 3,
-     "video_id": "elti8nMuj9Y",
-     "video_title": "12/7【半導体株爆下げで日経平均木端微塵か⁉】日本株二極化つづく？キオクシアもたった4％高。ドル円160円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC暴落",
-     "published": "2026-12-07T14:50:51+00:00",
-     "stance": "bearish",
-     "stance_note": "デッドクロス示唆と時間外急落で重い",
+     "video_id": "3HbWkJI_DKk",
+     "video_title": "12/8【日本株空売り爆増足りない‼半導体株急落助かった⁉】日経平均後場急伸、AI関連踏み上げ。キオクシア弱すぎる。ドル円160円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC暴落",
+     "published": "2026-12-08T09:15:01+00:00",
+     "stance": "neutral",
+     "stance_note": "ショートカバー主導での急騰に警戒",
      "target_price": "",
      "entry": "",
      "stop": "",
      "reasons": [
-      "時間外取引で5%〜7%を超える急落となっており、半導体株全般へネガティブな影響を与えている点。",
-      "チャート上で高値からのデッドクロス形成が警戒され、下落圧力が継続しやすい形状となっている点。"
+      "直近で信用売りの残高が増加していたため、NVIDIAのニュースをきっかけとした買い戻し(ショートカバー)により株価が急騰したため。"
      ],
-     "timestamp": "04:22",
-     "seconds": 262,
-     "confidence": "high"
+     "timestamp": "25:05",
+     "seconds": 1505,
+     "confidence": "medium"
     },
     {
      "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
@@ -271,37 +270,17 @@
      "video_title": "【日経平均】朝の上昇失速 戻り売りの流れも継続 意識するのは〇〇 NVIDIA・サンディスク・キオクシア・アドバンテスト・東京エレクトロン・イビデン・ソフトバンクグループ",
      "published": "2026-12-07T11:00:20+00:00",
      "stance": "bearish",
-     "stance_note": "決算報告延期報道などで急落し下げ基調継続",
+     "stance_note": "長上髭大陰線を形成し下落トレンド継続",
      "target_price": "",
      "entry": "",
      "stop": "",
      "reasons": [
-      "四半期報告書の提出延期報道やAI半導体の失速懸念から警戒感が強まり株価が急落しているため。",
-      "25日移動平均線ががっつり下向きで、ボリンジャーバンドのマイナス1シグマを下回る強い下落傾向にあるため。"
+      "AI関連報道後の急変動で長い上髭を伴う大陰線を形成し、足形が大幅に悪化しているため。",
+      "25日移動平均線が下向きで推移しており、戻り売りが効いて直近安値を割れ込む可能性が高いため。"
      ],
-     "timestamp": "21:39",
-     "seconds": 1299,
+     "timestamp": "29:32",
+     "seconds": 1772,
      "confidence": "high"
-    },
-    {
-     "channel_id": "UCt7qqCkTFFRfKjXzwqUXq4g",
-     "channel_name": "ぺこ株",
-     "channel_short": "ぺこ",
-     "slot": 4,
-     "video_id": "cKIf0B2OtPY",
-     "video_title": "今週（12/7〜）専業が自信を持って買う1銘柄",
-     "published": "2026-12-06T11:00:39+00:00",
-     "stance": "bearish",
-     "stance_note": "ガバナンス問題と決算延期で下落警戒",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "ファンCEOや幹部の不倫調査および輸出管理違反疑惑に加え、決算発表延期などガバナンス重大欠陥が浮彫りとなり株価が8%近く大きく下落したため。"
-     ],
-     "timestamp": "01:20",
-     "seconds": 80,
-     "confidence": "low"
     },
     {
      "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
@@ -312,100 +291,99 @@
      "video_title": "【日経平均】オープンAI未達報道で急落 想定通りの値動き継続 NVIDIA・サンディスク・キオクシア・ソフトバンクグループ・オンコリスバイオ",
      "published": "2026-12-04T11:00:45+00:00",
      "stance": "bearish",
-     "stance_note": "根本的不安は未解消で調整継続の見立て",
+     "stance_note": "押し安値割り込みによる下げ基調継続",
      "target_price": "",
      "entry": "",
      "stop": "",
      "reasons": [
-      "AIに対する根本的な不安が解消されておらず、直近の下落をカバーできるチャート形状になっていないため。",
-      "直近安値を下回るリスクが潜在しており、テクニカル的にも調整局面の長期化が警戒されるため。"
+      "オープンAI関連報道を売り材料に上髭の長い大陰線を形成し、25日移動平均線に頭を抑えられたため。",
+      "3月につけた重要押し安値3365円を既に割り込んでおり、戻り売り圧力が強まりやすい構造なため。"
      ],
-     "timestamp": "28:20",
-     "seconds": 1700,
-     "confidence": "medium"
+     "timestamp": "35:08",
+     "seconds": 2108,
+     "confidence": "high"
     }
    ],
    "consensus": {
     "bullish": 0,
-    "bearish": 3,
-    "neutral": 0
+    "bearish": 1,
+    "neutral": 1
    },
-   "voices": 3,
+   "voices": 2,
    "split": false,
-   "last_mentioned": "2026-12-07T14:50:51+00:00",
+   "last_mentioned": "2026-12-08T09:15:01+00:00",
    "channel_ids": [
     "UCK9Pl6bbWqMC_x7IDca2tIg",
-    "UCsaeHha7ai_NNX8or8Jyb-g",
-    "UCt7qqCkTFFRfKjXzwqUXq4g"
+    "UCsaeHha7ai_NNX8or8Jyb-g"
    ],
    "price": {
-    "date": "2026-12-07",
-    "close": 130.87,
-    "change_pct": -5.72,
+    "date": "2026-12-08",
+    "close": 3362.0,
+    "change_pct": 7.52,
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 328936700,
-    "volume_ratio": 0.95,
-    "rsi14": 31.8,
+    "volume": 112863600,
+    "volume_ratio": 1.4,
+    "rsi14": 45.6,
     "rsi_zone": "中立",
-    "ma25": 162.52,
-    "ma75": 202.0,
+    "ma25": 3421.16,
+    "ma75": 4846.37,
     "trend": "下降基調",
-    "pos52": 5,
+    "pos52": 11,
     "spark": [
-     226.32,
-     228.52,
-     221.3,
-     217.23,
-     214.13,
-     217.09,
-     216.47,
-     221.97,
-     212.21,
-     210.96,
-     216.0,
-     217.94,
-     215.38,
-     213.66,
-     204.64,
-     202.06,
-     206.69,
-     200.13,
-     181.6,
-     186.64,
-     178.67,
-     168.89,
-     173.73,
-     166.19,
-     162.85,
-     156.14,
-     155.46,
-     150.96,
-     145.98,
-     125.53,
-     165.05,
-     155.38,
-     149.3,
-     150.49,
-     152.55,
-     156.67,
-     151.72,
-     150.57,
-     138.81,
-     130.87
+     5803.0,
+     5310.0,
+     5351.0,
+     4852.0,
+     4944.0,
+     4845.0,
+     4554.0,
+     4622.0,
+     4305.0,
+     4276.0,
+     4263.0,
+     4474.0,
+     4682.0,
+     4765.0,
+     4481.0,
+     4410.0,
+     4269.0,
+     3980.0,
+     3549.0,
+     3400.0,
+     3872.0,
+     3855.0,
+     3738.0,
+     3547.0,
+     3416.0,
+     3281.0,
+     3383.0,
+     3537.0,
+     3025.0,
+     3166.0,
+     2696.5,
+     2894.0,
+     2984.5,
+     3089.0,
+     3235.0,
+     3135.0,
+     3409.0,
+     3169.0,
+     3127.0,
+     3362.0
     ],
-    "currency": "USD",
-    "exchange_name": "NasdaqGS",
+    "currency": "JPY",
+    "exchange_name": "Tokyo",
     "market_open": false,
-    "symbol": "NVDA",
+    "symbol": "9984.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-08T10:31:42.718394+00:00"
+    "fetched_at": "2026-12-08T23:31:36.742623+00:00"
    }
   },
   {
    "key": "JP:5803",
-   "name": "藤倉コンポジット / フジクラ",
+   "name": "フジクラ",
    "name_en": "Fujikura",
    "ticker": "5803",
    "market": "JP",
@@ -415,42 +393,20 @@
      "channel_name": "Sho's投資情報局",
      "channel_short": "Sho",
      "slot": 3,
-     "video_id": "elti8nMuj9Y",
-     "video_title": "12/7【半導体株爆下げで日経平均木端微塵か⁉】日本株二極化つづく？キオクシアもたった4％高。ドル円160円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC暴落",
-     "published": "2026-12-07T14:50:51+00:00",
+     "video_id": "3HbWkJI_DKk",
+     "video_title": "12/8【日本株空売り爆増足りない‼半導体株急落助かった⁉】日経平均後場急伸、AI関連踏み上げ。キオクシア弱すぎる。ドル円160円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC暴落",
+     "published": "2026-12-08T09:15:01+00:00",
      "stance": "bearish",
-     "stance_note": "信用買増・空売り減で受給悪化し5%安",
+     "stance_note": "上昇するも高値掴みの含み損が滞留",
      "target_price": "",
      "entry": "",
      "stop": "",
      "reasons": [
-      "米国ハイテク安などの影響で5%を超える大幅下落となり、直近安値までさらに下落するリスクがある点。",
-      "信用買いが増加する一方で空売りが減少しており、需給悪化によって捕まった買い方の投げ売りが懸念される点。"
+      "株価自体は上昇したものの、10月の高値水準やそれ以上の価格帯で買った投資家の多くが含み損を抱えている状況であるため。"
      ],
-     "timestamp": "09:41",
-     "seconds": 581,
-     "confidence": "medium"
-    },
-    {
-     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-     "channel_name": "Sho's投資情報局",
-     "channel_short": "Sho",
-     "slot": 3,
-     "video_id": "dEQrT28ZyJs",
-     "video_title": "12/7【日本株、半導体株投げ売り警戒‼️】日経平均弱すぎる‼キオクシアもたった4％高。ドル円160円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC暴落",
-     "published": "2026-12-07T09:15:01+00:00",
-     "stance": "bearish",
-     "stance_note": "年末にかけてダブルボトム試しを警戒",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "バンド終了サイン点灯後に移動平均線が急角度で切り下がっており、戻り高値から再度頭を抑えられやすいため。",
-      "年末に向かって税制上の損切増や信用の投げ売りが出やすく、再びダブルボトムを試しに行く可能性が高いため。"
-     ],
-     "timestamp": "33:36",
-     "seconds": 2016,
-     "confidence": "high"
+     "timestamp": "27:13",
+     "seconds": 1633,
+     "confidence": "low"
     },
     {
      "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
@@ -481,7 +437,7 @@
    },
    "voices": 2,
    "split": false,
-   "last_mentioned": "2026-12-07T14:50:51+00:00",
+   "last_mentioned": "2026-12-08T09:15:01+00:00",
    "channel_ids": [
     "UCK9Pl6bbWqMC_x7IDca2tIg",
     "UCdQdRRLoajrt-5TEaAxslxA"
@@ -548,7 +504,154 @@
     "market_open": false,
     "symbol": "5803.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-08T10:31:42.718394+00:00"
+    "fetched_at": "2026-12-08T23:31:36.742623+00:00"
+   }
+  },
+  {
+   "key": "US:NVDA",
+   "name": "NVIDIA",
+   "name_en": "NVIDIA",
+   "ticker": "NVDA",
+   "market": "US",
+   "mentions": [
+    {
+     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
+     "channel_name": "Trader's Lab",
+     "channel_short": "TL",
+     "slot": 1,
+     "video_id": "zGQ4crFl8G8",
+     "video_title": "【日経平均】朝の上昇失速 戻り売りの流れも継続 意識するのは〇〇 NVIDIA・サンディスク・キオクシア・アドバンテスト・東京エレクトロン・イビデン・ソフトバンクグループ",
+     "published": "2026-12-07T11:00:20+00:00",
+     "stance": "bearish",
+     "stance_note": "決算報告延期報道などで急落し下げ基調継続",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "四半期報告書の提出延期報道やAI半導体の失速懸念から警戒感が強まり株価が急落しているため。",
+      "25日移動平均線ががっつり下向きで、ボリンジャーバンドのマイナス1シグマを下回る強い下落傾向にあるため。"
+     ],
+     "timestamp": "21:39",
+     "seconds": 1299,
+     "confidence": "high"
+    },
+    {
+     "channel_id": "UCt7qqCkTFFRfKjXzwqUXq4g",
+     "channel_name": "ぺこ株",
+     "channel_short": "ぺこ",
+     "slot": 4,
+     "video_id": "cKIf0B2OtPY",
+     "video_title": "今週（12/7〜）専業が自信を持って買う1銘柄",
+     "published": "2026-12-06T11:00:39+00:00",
+     "stance": "bearish",
+     "stance_note": "ガバナンス問題と決算延期で下落警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "ファンCEOや幹部の不倫調査および輸出管理違反疑惑に加え、決算発表延期などガバナンス重大欠陥が浮彫りとなり株価が8%近く大きく下落したため。"
+     ],
+     "timestamp": "01:20",
+     "seconds": 80,
+     "confidence": "low"
+    },
+    {
+     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
+     "channel_name": "Trader's Lab",
+     "channel_short": "TL",
+     "slot": 1,
+     "video_id": "3frFHm1Vo24",
+     "video_title": "【日経平均】オープンAI未達報道で急落 想定通りの値動き継続 NVIDIA・サンディスク・キオクシア・ソフトバンクグループ・オンコリスバイオ",
+     "published": "2026-12-04T11:00:45+00:00",
+     "stance": "bearish",
+     "stance_note": "根本的不安は未解消で調整継続の見立て",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "AIに対する根本的な不安が解消されておらず、直近の下落をカバーできるチャート形状になっていないため。",
+      "直近安値を下回るリスクが潜在しており、テクニカル的にも調整局面の長期化が警戒されるため。"
+     ],
+     "timestamp": "28:20",
+     "seconds": 1700,
+     "confidence": "medium"
+    }
+   ],
+   "consensus": {
+    "bullish": 0,
+    "bearish": 2,
+    "neutral": 0
+   },
+   "voices": 2,
+   "split": false,
+   "last_mentioned": "2026-12-07T11:00:20+00:00",
+   "channel_ids": [
+    "UCsaeHha7ai_NNX8or8Jyb-g",
+    "UCt7qqCkTFFRfKjXzwqUXq4g"
+   ],
+   "price": {
+    "date": "2026-12-08",
+    "close": 129.86,
+    "change_pct": -0.77,
+    "live": null,
+    "live_change_pct": null,
+    "live_time": null,
+    "volume": 229869305,
+    "volume_ratio": 0.66,
+    "rsi14": 31.5,
+    "rsi_zone": "中立",
+    "ma25": 159.63,
+    "ma75": 200.87,
+    "trend": "下降基調",
+    "pos52": 4,
+    "spark": [
+     228.52,
+     221.3,
+     217.23,
+     214.13,
+     217.09,
+     216.47,
+     221.97,
+     212.21,
+     210.96,
+     216.0,
+     217.94,
+     215.38,
+     213.66,
+     204.64,
+     202.06,
+     206.69,
+     200.13,
+     181.6,
+     186.64,
+     178.67,
+     168.89,
+     173.73,
+     166.19,
+     162.85,
+     156.14,
+     155.46,
+     150.96,
+     145.98,
+     125.53,
+     165.05,
+     155.38,
+     149.3,
+     150.49,
+     152.55,
+     156.67,
+     151.72,
+     150.57,
+     138.81,
+     130.87,
+     129.86
+    ],
+    "currency": "USD",
+    "exchange_name": "NasdaqGS",
+    "market_open": false,
+    "symbol": "NVDA",
+    "source": "yahoo",
+    "fetched_at": "2026-12-08T23:31:36.742623+00:00"
    }
   },
   {
@@ -675,14 +778,14 @@
     "market_open": false,
     "symbol": "4062.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-08T10:31:42.718394+00:00"
+    "fetched_at": "2026-12-08T23:31:36.742623+00:00"
    }
   },
   {
-   "key": "JP:7270",
-   "name": "SUBARU",
-   "name_en": "SUBARU CORPORATION",
-   "ticker": "7270",
+   "key": "JP:7453",
+   "name": "良品計画",
+   "name_en": "Ryohin Keikaku Co., Ltd.",
+   "ticker": "7453",
    "market": "JP",
    "mentions": [
     {
@@ -690,231 +793,21 @@
      "channel_name": "Sho's投資情報局",
      "channel_short": "Sho",
      "slot": 3,
-     "video_id": "elti8nMuj9Y",
-     "video_title": "12/7【半導体株爆下げで日経平均木端微塵か⁉】日本株二極化つづく？キオクシアもたった4％高。ドル円160円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC暴落",
-     "published": "2026-12-07T14:50:51+00:00",
-     "stance": "bullish",
-     "stance_note": "受給改善と200日線超えでジリ高傾向",
-     "target_price": "",
-     "entry": "3271円付近(フィボナッチレッドゾーン)",
-     "stop": "",
-     "reasons": [
-      "信用買い残がピーク時の約4分の1まで大幅減少し、需給面での重たさが着実に解消されつつある点。",
-      "200日移動平均線との断続的なゴールデンクロスを形成し、25日線をサポートに緩やかな上昇基調にある点。"
-     ],
-     "timestamp": "31:51",
-     "seconds": 1911,
-     "confidence": "high"
-    }
-   ],
-   "consensus": {
-    "bullish": 1,
-    "bearish": 0,
-    "neutral": 0
-   },
-   "voices": 1,
-   "split": false,
-   "last_mentioned": "2026-12-07T14:50:51+00:00",
-   "channel_ids": [
-    "UCK9Pl6bbWqMC_x7IDca2tIg"
-   ],
-   "price": {
-    "date": "2026-12-08",
-    "close": 2763.5,
-    "change_pct": -2.85,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
-    "volume": 4445000,
-    "volume_ratio": 1.06,
-    "rsi14": 51.5,
-    "rsi_zone": "中立",
-    "ma25": 2767.6,
-    "ma75": 2662.69,
-    "trend": "調整中",
-    "pos52": 36,
-    "spark": [
-     2539.5,
-     2590.5,
-     2588.0,
-     2604.0,
-     2643.0,
-     2648.0,
-     2648.0,
-     2635.0,
-     2646.0,
-     2665.0,
-     2652.5,
-     2622.5,
-     2579.5,
-     2618.5,
-     2663.0,
-     2646.0,
-     2644.0,
-     2883.0,
-     2718.0,
-     2789.5,
-     2821.5,
-     2736.0,
-     2800.5,
-     2792.5,
-     2814.0,
-     2802.0,
-     2776.5,
-     2775.0,
-     2697.5,
-     2694.5,
-     2740.5,
-     2714.5,
-     2759.5,
-     2787.5,
-     2805.0,
-     2787.0,
-     2798.5,
-     2799.0,
-     2844.5,
-     2763.5
-    ],
-    "currency": "JPY",
-    "exchange_name": "Tokyo",
-    "market_open": false,
-    "symbol": "7270.T",
-    "source": "yahoo",
-    "fetched_at": "2026-12-08T07:25:06.174064+00:00"
-   }
-  },
-  {
-   "key": "JP:8830",
-   "name": "住友不動産",
-   "name_en": "Sumitomo Realty & Development",
-   "ticker": "8830",
-   "market": "JP",
-   "mentions": [
-    {
-     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-     "channel_name": "Sho's投資情報局",
-     "channel_short": "Sho",
-     "slot": 3,
-     "video_id": "elti8nMuj9Y",
-     "video_title": "12/7【半導体株爆下げで日経平均木端微塵か⁉】日本株二極化つづく？キオクシアもたった4％高。ドル円160円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC暴落",
-     "published": "2026-12-07T14:50:51+00:00",
-     "stance": "bullish",
-     "stance_note": "逆ダイバージエンスとフィボナッチ下限",
-     "target_price": "",
-     "entry": "フィボナッチレッドゾーン加減近辺",
-     "stop": "",
-     "reasons": [
-      "株価が安値を切り下げる一方でRSIやMACDの下値ラインが切り上がる逆ダイバージエンスが発動している点。",
-      "フィボナッチのレッドゾーン下限付近で反発の兆候を見せており、ボリンジャー中央線突破からの上昇が期待できる点。"
-     ],
-     "timestamp": "41:17",
-     "seconds": 2477,
-     "confidence": "high"
-    }
-   ],
-   "consensus": {
-    "bullish": 1,
-    "bearish": 0,
-    "neutral": 0
-   },
-   "voices": 1,
-   "split": false,
-   "last_mentioned": "2026-12-07T14:50:51+00:00",
-   "channel_ids": [
-    "UCK9Pl6bbWqMC_x7IDca2tIg"
-   ],
-   "price": {
-    "date": "2026-12-08",
-    "close": 3471.0,
-    "change_pct": -0.83,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
-    "volume": 2461500,
-    "volume_ratio": 0.62,
-    "rsi14": 52.5,
-    "rsi_zone": "中立",
-    "ma25": 3448.4,
-    "ma75": 3305.92,
-    "trend": "上昇基調",
-    "pos52": 18,
-    "spark": [
-     3077.0,
-     3119.0,
-     3060.0,
-     3142.0,
-     3247.0,
-     3246.0,
-     3217.0,
-     3267.0,
-     3245.0,
-     3331.0,
-     3395.0,
-     3266.0,
-     3195.0,
-     3222.0,
-     3251.0,
-     3235.0,
-     3286.0,
-     3567.0,
-     3212.0,
-     3319.0,
-     3294.0,
-     3447.0,
-     3545.0,
-     3591.0,
-     3606.0,
-     3488.0,
-     3445.0,
-     3484.0,
-     3338.0,
-     3398.0,
-     3524.0,
-     3496.0,
-     3516.0,
-     3517.0,
-     3476.0,
-     3466.0,
-     3534.0,
-     3455.0,
-     3500.0,
-     3471.0
-    ],
-    "currency": "JPY",
-    "exchange_name": "Tokyo",
-    "market_open": false,
-    "symbol": "8830.T",
-    "source": "yahoo",
-    "fetched_at": "2026-12-08T10:31:42.718394+00:00"
-   }
-  },
-  {
-   "key": "JP:9501",
-   "name": "東京電力ホールディングス",
-   "name_en": "Tokyo Electric Power Company Holdings",
-   "ticker": "9501",
-   "market": "JP",
-   "mentions": [
-    {
-     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-     "channel_name": "Sho's投資情報局",
-     "channel_short": "Sho",
-     "slot": 3,
-     "video_id": "elti8nMuj9Y",
-     "video_title": "12/7【半導体株爆下げで日経平均木端微塵か⁉】日本株二極化つづく？キオクシアもたった4％高。ドル円160円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC暴落",
-     "published": "2026-12-07T14:50:51+00:00",
+     "video_id": "0MrxwL_phxE",
+     "video_title": "12/8【日本株空売り爆増足りない‼半導体株急落助かった⁉】日経平均後場急伸、AI関連踏み上げ。キオクシア弱すぎる。ドル円160円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC暴落",
+     "published": "2026-12-08T14:21:00+00:00",
      "stance": "bearish",
-     "stance_note": "倍率29.8倍と受給極悪、無配で厳しい",
+     "stance_note": "受給ボーナス終了とダイバージェンスで下落警戒",
      "target_price": "",
      "entry": "",
      "stop": "",
      "reasons": [
-      "信用倍率が29.87倍と非常に高く、直近でも信用買いが増加して需給悪化が一段と進んでいる点。",
-      "無配銘柄であり年末の損益通算売りの対象になりやすく、テクニカル面でも反転の形状が整っていない点。"
+      "信用売りより買いが多くなり需給的なサポート効果(受給ボーナス)が終了している。",
+      "株価上昇に対してRSIが切り下がるダイバージェンスやMACDデッドクロスが確認される。"
      ],
-     "timestamp": "46:45",
-     "seconds": 2805,
-     "confidence": "medium"
+     "timestamp": "48:05",
+     "seconds": 2885,
+     "confidence": "high"
     }
    ],
    "consensus": {
@@ -924,73 +817,389 @@
    },
    "voices": 1,
    "split": false,
-   "last_mentioned": "2026-12-07T14:50:51+00:00",
+   "last_mentioned": "2026-12-08T14:21:00+00:00",
    "channel_ids": [
     "UCK9Pl6bbWqMC_x7IDca2tIg"
    ],
    "price": {
     "date": "2026-12-08",
-    "close": 413.9,
-    "change_pct": -0.31,
+    "close": 4620.0,
+    "change_pct": -0.56,
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 25701600,
-    "volume_ratio": 0.88,
-    "rsi14": 37.7,
+    "volume": 2845400,
+    "volume_ratio": 0.83,
+    "rsi14": 41.7,
     "rsi_zone": "中立",
-    "ma25": 432.68,
-    "ma75": 495.1,
-    "trend": "下降基調",
-    "pos52": 1,
+    "ma25": 4870.04,
+    "ma75": 4512.73,
+    "trend": "調整中",
+    "pos52": 79,
     "spark": [
-     520.8,
-     520.9,
-     517.6,
-     498.0,
-     500.5,
-     510.3,
-     504.4,
-     509.9,
-     498.1,
-     500.0,
-     505.5,
-     496.9,
-     487.2,
-     495.1,
-     460.6,
-     453.0,
-     442.5,
-     446.2,
-     410.1,
-     427.4,
-     446.4,
-     448.3,
-     456.1,
-     451.7,
-     442.7,
-     424.5,
-     425.9,
-     418.2,
-     415.5,
-     415.3,
-     415.2,
-     422.2,
-     433.9,
-     434.3,
-     443.0,
-     440.3,
-     453.5,
-     421.8,
-     415.2,
-     413.9
+     4422.0,
+     4446.0,
+     4387.0,
+     4804.0,
+     4709.0,
+     4719.0,
+     4743.0,
+     4740.0,
+     4597.0,
+     4715.0,
+     4770.0,
+     4814.0,
+     4730.0,
+     4771.0,
+     4836.0,
+     4729.0,
+     4811.0,
+     5106.0,
+     4730.0,
+     4969.0,
+     4811.0,
+     4874.0,
+     4770.0,
+     4844.0,
+     4961.0,
+     4979.0,
+     4888.0,
+     4915.0,
+     4822.0,
+     4926.0,
+     5094.0,
+     5099.0,
+     5010.0,
+     4999.0,
+     4855.0,
+     4882.0,
+     4712.0,
+     4699.0,
+     4646.0,
+     4620.0
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
     "market_open": false,
-    "symbol": "9501.T",
+    "symbol": "7453.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-08T10:31:42.718394+00:00"
+    "fetched_at": "2026-12-08T23:31:36.742623+00:00"
+   }
+  },
+  {
+   "key": "JP:7013",
+   "name": "IHI",
+   "name_en": "IHI Corporation",
+   "ticker": "7013",
+   "market": "JP",
+   "mentions": [
+    {
+     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+     "channel_name": "Sho's投資情報局",
+     "channel_short": "Sho",
+     "slot": 3,
+     "video_id": "0MrxwL_phxE",
+     "video_title": "12/8【日本株空売り爆増足りない‼半導体株急落助かった⁉】日経平均後場急伸、AI関連踏み上げ。キオクシア弱すぎる。ドル円160円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC暴落",
+     "published": "2026-12-08T14:21:00+00:00",
+     "stance": "bullish",
+     "stance_note": "テクニカル指標の好転により上放れ期待",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "信用買い残が減少傾向となっており、需給バランスの改善が着実に進んでいる点が好材料。",
+      "RSIの上抜けやMACDのゴールデンクロスが同時発生し明確な上昇トレンドが発生している。"
+     ],
+     "timestamp": "39:03",
+     "seconds": 2343,
+     "confidence": "medium"
+    }
+   ],
+   "consensus": {
+    "bullish": 1,
+    "bearish": 0,
+    "neutral": 0
+   },
+   "voices": 1,
+   "split": false,
+   "last_mentioned": "2026-12-08T14:21:00+00:00",
+   "channel_ids": [
+    "UCK9Pl6bbWqMC_x7IDca2tIg"
+   ],
+   "price": {
+    "date": "2026-12-08",
+    "close": 2609.5,
+    "change_pct": 2.13,
+    "live": null,
+    "live_change_pct": null,
+    "live_time": null,
+    "volume": 7382400,
+    "volume_ratio": 0.59,
+    "rsi14": 60.8,
+    "rsi_zone": "中立",
+    "ma25": 2389.94,
+    "ma75": 2560.53,
+    "trend": "戻り歩調",
+    "pos52": 18,
+    "spark": [
+     2625.5,
+     2571.5,
+     2537.0,
+     2406.0,
+     2526.5,
+     2578.5,
+     2472.5,
+     2505.0,
+     2451.5,
+     2450.0,
+     2392.5,
+     2401.5,
+     2384.5,
+     2336.5,
+     2330.5,
+     2306.0,
+     2394.0,
+     2428.5,
+     2292.0,
+     2396.5,
+     2449.5,
+     2471.0,
+     2474.5,
+     2322.5,
+     2305.5,
+     2300.0,
+     2300.0,
+     2313.0,
+     2181.0,
+     2275.5,
+     2200.0,
+     2225.0,
+     2391.0,
+     2485.0,
+     2441.5,
+     2461.5,
+     2609.5,
+     2561.0,
+     2555.0,
+     2609.5
+    ],
+    "currency": "JPY",
+    "exchange_name": "Tokyo",
+    "market_open": false,
+    "symbol": "7013.T",
+    "source": "yahoo",
+    "fetched_at": "2026-12-08T23:31:36.742623+00:00"
+   }
+  },
+  {
+   "key": "JP:6920",
+   "name": "レーザーテック",
+   "name_en": "Lasertec Corporation",
+   "ticker": "6920",
+   "market": "JP",
+   "mentions": [
+    {
+     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+     "channel_name": "Sho's投資情報局",
+     "channel_short": "Sho",
+     "slot": 3,
+     "video_id": "0MrxwL_phxE",
+     "video_title": "12/8【日本株空売り爆増足りない‼半導体株急落助かった⁉】日経平均後場急伸、AI関連踏み上げ。キオクシア弱すぎる。ドル円160円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC暴落",
+     "published": "2026-12-08T14:21:00+00:00",
+     "stance": "neutral",
+     "stance_note": "ゴールデンクロス形成の可能性を注視",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "移動平均線において5日と75日、50日と75日のゴールデンクロス形成が近づいている。",
+      "断続的なゴールデンクロスが入って上に抜けていけるかが今後の大きなポイントとなる。"
+     ],
+     "timestamp": "11:05",
+     "seconds": 665,
+     "confidence": "medium"
+    }
+   ],
+   "consensus": {
+    "bullish": 0,
+    "bearish": 0,
+    "neutral": 1
+   },
+   "voices": 1,
+   "split": false,
+   "last_mentioned": "2026-12-08T14:21:00+00:00",
+   "channel_ids": [
+    "UCK9Pl6bbWqMC_x7IDca2tIg"
+   ],
+   "price": {
+    "date": "2026-12-08",
+    "close": 38050.0,
+    "change_pct": 3.79,
+    "live": null,
+    "live_change_pct": null,
+    "live_time": null,
+    "volume": 6472500,
+    "volume_ratio": 1.14,
+    "rsi14": 55.0,
+    "rsi_zone": "中立",
+    "ma25": 34585.8,
+    "ma75": 37288.73,
+    "trend": "戻り歩調",
+    "pos52": 34,
+    "spark": [
+     48560.0,
+     46090.0,
+     45370.0,
+     39220.0,
+     41200.0,
+     39590.0,
+     39190.0,
+     39770.0,
+     37250.0,
+     38040.0,
+     37580.0,
+     39420.0,
+     41590.0,
+     41340.0,
+     37700.0,
+     40720.0,
+     39130.0,
+     33570.0,
+     32040.0,
+     32480.0,
+     34990.0,
+     37200.0,
+     36380.0,
+     36130.0,
+     31490.0,
+     31050.0,
+     32590.0,
+     33320.0,
+     30250.0,
+     33200.0,
+     29325.0,
+     30550.0,
+     33600.0,
+     34850.0,
+     34590.0,
+     36450.0,
+     39090.0,
+     36940.0,
+     36660.0,
+     38050.0
+    ],
+    "currency": "JPY",
+    "exchange_name": "Tokyo",
+    "market_open": false,
+    "symbol": "6920.T",
+    "source": "yahoo",
+    "fetched_at": "2026-12-08T23:31:36.742623+00:00"
+   }
+  },
+  {
+   "key": "IDX:^N225",
+   "name": "日経平均",
+   "name_en": "Nikkei 225",
+   "ticker": "N225",
+   "market": "JP",
+   "mentions": [
+    {
+     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+     "channel_name": "Sho's投資情報局",
+     "channel_short": "Sho",
+     "slot": 3,
+     "video_id": "3HbWkJI_DKk",
+     "video_title": "12/8【日本株空売り爆増足りない‼半導体株急落助かった⁉】日経平均後場急伸、AI関連踏み上げ。キオクシア弱すぎる。ドル円160円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC暴落",
+     "published": "2026-12-08T09:15:01+00:00",
+     "stance": "bearish",
+     "stance_note": "PER16倍が上値抵抗で年末投げ売り警戒",
+     "target_price": "62189円",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "NVIDIA関連のニュースを受けて後場に急騰したものの、主に空売りの買い戻し(ショートカバー)によるものと推測されるため。",
+      "西条合計の売り山が7948億円と8000億円の転換点を下回っており、上昇の持続性に乏しくPER16倍(62,189円)が上値抵抗となるため。",
+      "年末にかけて信用取引で含み損を抱えた投資家からの損益通算や投売りが出やすく、上値が重い展開が予想されるため。"
+     ],
+     "timestamp": "00:00",
+     "seconds": 0,
+     "confidence": "high"
+    }
+   ],
+   "consensus": {
+    "bullish": 0,
+    "bearish": 1,
+    "neutral": 0
+   },
+   "voices": 1,
+   "split": false,
+   "last_mentioned": "2026-12-08T09:15:01+00:00",
+   "channel_ids": [
+    "UCK9Pl6bbWqMC_x7IDca2tIg"
+   ],
+   "price": {
+    "date": "2026-12-07",
+    "close": 59623.36,
+    "change_pct": -0.54,
+    "live": null,
+    "live_change_pct": null,
+    "live_time": null,
+    "volume": 181400000,
+    "volume_ratio": 0.93,
+    "rsi14": 46.5,
+    "rsi_zone": "中立",
+    "ma25": 59882.0,
+    "ma75": 63843.56,
+    "trend": "下降基調",
+    "pos52": 45,
+    "spark": [
+     69042.11,
+     69030.92,
+     67777.52,
+     67744.29,
+     64425.95,
+     65324.29,
+     64916.7,
+     64075.42,
+     64621.24,
+     62907.84,
+     62693.16,
+     62189.65,
+     63268.37,
+     63954.19,
+     64659.47,
+     63290.11,
+     63081.86,
+     62188.63,
+     61077.9,
+     57434.77,
+     58775.5,
+     60459.58,
+     61248.59,
+     60819.36,
+     61142.35,
+     59662.02,
+     58860.43,
+     59024.28,
+     59444.21,
+     56436.65,
+     58644.63,
+     57011.62,
+     57499.16,
+     58711.11,
+     60070.75,
+     60355.85,
+     60632.73,
+     61609.9,
+     59944.73,
+     59623.36
+    ],
+    "currency": "JPY",
+    "exchange_name": "Osaka",
+    "market_open": false,
+    "symbol": "^N225",
+    "source": "yahoo",
+    "fetched_at": "2026-12-08T23:31:36.742623+00:00"
    }
   },
   {
@@ -1055,22 +1264,21 @@
     "UCsaeHha7ai_NNX8or8Jyb-g"
    ],
    "price": {
-    "date": "2026-12-07",
-    "close": 90.83,
-    "change_pct": -11.35,
+    "date": "2026-12-08",
+    "close": 89.6,
+    "change_pct": -1.35,
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 117175200,
-    "volume_ratio": 0.97,
-    "rsi14": 40.4,
+    "volume": 89598231,
+    "volume_ratio": 0.74,
+    "rsi14": 39.9,
     "rsi_zone": "中立",
-    "ma25": 101.71,
-    "ma75": 163.73,
+    "ma25": 99.92,
+    "ma75": 162.26,
     "trend": "下降基調",
-    "pos52": 25,
+    "pos52": 24,
     "spark": [
-     185.92,
      185.29,
      175.42,
      174.35,
@@ -1109,14 +1317,15 @@
      90.07,
      101.12,
      102.46,
-     90.83
+     90.83,
+     89.6
     ],
     "currency": "USD",
     "exchange_name": "NasdaqGS",
     "market_open": false,
     "symbol": "SNDK",
     "source": "yahoo",
-    "fetched_at": "2026-12-08T10:31:42.718394+00:00"
+    "fetched_at": "2026-12-08T23:31:36.742623+00:00"
    }
   },
   {
@@ -1221,7 +1430,7 @@
     "market_open": false,
     "symbol": "6857.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-08T10:31:42.718394+00:00"
+    "fetched_at": "2026-12-08T23:31:36.742623+00:00"
    }
   },
   {
@@ -1326,238 +1535,7 @@
     "market_open": false,
     "symbol": "8035.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-08T10:31:42.718394+00:00"
-   }
-  },
-  {
-   "key": "JP:9984",
-   "name": "ソフトバンクグループ",
-   "name_en": "SoftBank Group",
-   "ticker": "9984",
-   "market": "JP",
-   "mentions": [
-    {
-     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-     "channel_name": "Trader's Lab",
-     "channel_short": "TL",
-     "slot": 1,
-     "video_id": "zGQ4crFl8G8",
-     "video_title": "【日経平均】朝の上昇失速 戻り売りの流れも継続 意識するのは〇〇 NVIDIA・サンディスク・キオクシア・アドバンテスト・東京エレクトロン・イビデン・ソフトバンクグループ",
-     "published": "2026-12-07T11:00:20+00:00",
-     "stance": "bearish",
-     "stance_note": "長上髭大陰線を形成し下落トレンド継続",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "AI関連報道後の急変動で長い上髭を伴う大陰線を形成し、足形が大幅に悪化しているため。",
-      "25日移動平均線が下向きで推移しており、戻り売りが効いて直近安値を割れ込む可能性が高いため。"
-     ],
-     "timestamp": "29:32",
-     "seconds": 1772,
-     "confidence": "high"
-    },
-    {
-     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-     "channel_name": "Trader's Lab",
-     "channel_short": "TL",
-     "slot": 1,
-     "video_id": "3frFHm1Vo24",
-     "video_title": "【日経平均】オープンAI未達報道で急落 想定通りの値動き継続 NVIDIA・サンディスク・キオクシア・ソフトバンクグループ・オンコリスバイオ",
-     "published": "2026-12-04T11:00:45+00:00",
-     "stance": "bearish",
-     "stance_note": "押し安値割り込みによる下げ基調継続",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "オープンAI関連報道を売り材料に上髭の長い大陰線を形成し、25日移動平均線に頭を抑えられたため。",
-      "3月につけた重要押し安値3365円を既に割り込んでおり、戻り売り圧力が強まりやすい構造なため。"
-     ],
-     "timestamp": "35:08",
-     "seconds": 2108,
-     "confidence": "high"
-    }
-   ],
-   "consensus": {
-    "bullish": 0,
-    "bearish": 1,
-    "neutral": 0
-   },
-   "voices": 1,
-   "split": false,
-   "last_mentioned": "2026-12-07T11:00:20+00:00",
-   "channel_ids": [
-    "UCsaeHha7ai_NNX8or8Jyb-g"
-   ],
-   "price": {
-    "date": "2026-12-08",
-    "close": 3362.0,
-    "change_pct": 7.52,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
-    "volume": 112863600,
-    "volume_ratio": 1.4,
-    "rsi14": 45.6,
-    "rsi_zone": "中立",
-    "ma25": 3421.16,
-    "ma75": 4846.37,
-    "trend": "下降基調",
-    "pos52": 11,
-    "spark": [
-     5803.0,
-     5310.0,
-     5351.0,
-     4852.0,
-     4944.0,
-     4845.0,
-     4554.0,
-     4622.0,
-     4305.0,
-     4276.0,
-     4263.0,
-     4474.0,
-     4682.0,
-     4765.0,
-     4481.0,
-     4410.0,
-     4269.0,
-     3980.0,
-     3549.0,
-     3400.0,
-     3872.0,
-     3855.0,
-     3738.0,
-     3547.0,
-     3416.0,
-     3281.0,
-     3383.0,
-     3537.0,
-     3025.0,
-     3166.0,
-     2696.5,
-     2894.0,
-     2984.5,
-     3089.0,
-     3235.0,
-     3135.0,
-     3409.0,
-     3169.0,
-     3127.0,
-     3362.0
-    ],
-    "currency": "JPY",
-    "exchange_name": "Tokyo",
-    "market_open": false,
-    "symbol": "9984.T",
-    "source": "yahoo",
-    "fetched_at": "2026-12-08T10:31:42.718394+00:00"
-   }
-  },
-  {
-   "key": "JP:4661",
-   "name": "オリエンタルランド",
-   "name_en": "Oriental Land Co., Ltd.",
-   "ticker": "4661",
-   "market": "JP",
-   "mentions": [
-    {
-     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-     "channel_name": "Sho's投資情報局",
-     "channel_short": "Sho",
-     "slot": 3,
-     "video_id": "dEQrT28ZyJs",
-     "video_title": "12/7【日本株、半導体株投げ売り警戒‼️】日経平均弱すぎる‼キオクシアもたった4％高。ドル円160円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC暴落",
-     "published": "2026-12-07T09:15:01+00:00",
-     "stance": "bullish",
-     "stance_note": "ゴールデンクロス形成し年末へ上昇基調",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "200日移動平均線と各移動平均線が相次いでゴールデンクロスを形成し、受給が良いバリュー株であるため。",
-      "ハイテク株からバリュー株への資金ローテーションの流れに乗り、年末に向けて底堅い上昇トレンドが続いているため。"
-     ],
-     "timestamp": "37:52",
-     "seconds": 2272,
-     "confidence": "medium"
-    }
-   ],
-   "consensus": {
-    "bullish": 1,
-    "bearish": 0,
-    "neutral": 0
-   },
-   "voices": 1,
-   "split": false,
-   "last_mentioned": "2026-12-07T09:15:01+00:00",
-   "channel_ids": [
-    "UCK9Pl6bbWqMC_x7IDca2tIg"
-   ],
-   "price": {
-    "date": "2026-12-08",
-    "close": 3562.0,
-    "change_pct": -3.49,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
-    "volume": 6649400,
-    "volume_ratio": 1.11,
-    "rsi14": 43.8,
-    "rsi_zone": "中立",
-    "ma25": 3758.16,
-    "ma75": 3289.31,
-    "trend": "調整中",
-    "pos52": 78,
-    "spark": [
-     2968.5,
-     2990.0,
-     3010.0,
-     3118.0,
-     3167.0,
-     3222.0,
-     3277.0,
-     3234.0,
-     3280.0,
-     3281.0,
-     3275.0,
-     3232.0,
-     3168.0,
-     3170.0,
-     3438.0,
-     3482.0,
-     3511.0,
-     3712.0,
-     3529.0,
-     3773.0,
-     3729.0,
-     3690.0,
-     3757.0,
-     3813.0,
-     3865.0,
-     3872.0,
-     3902.0,
-     3925.0,
-     3850.0,
-     3820.0,
-     3966.0,
-     3872.0,
-     3835.0,
-     3742.0,
-     3719.0,
-     3781.0,
-     3781.0,
-     3775.0,
-     3691.0,
-     3562.0
-    ],
-    "currency": "JPY",
-    "exchange_name": "Tokyo",
-    "market_open": false,
-    "symbol": "4661.T",
-    "source": "yahoo",
-    "fetched_at": "2026-12-08T07:25:06.174064+00:00"
+    "fetched_at": "2026-12-08T23:31:36.742623+00:00"
    }
   },
   {
@@ -1662,7 +1640,7 @@
     "market_open": false,
     "symbol": "3858.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-08T07:25:06.174064+00:00"
+    "fetched_at": "2026-12-08T23:31:36.742623+00:00"
    }
   },
   {
@@ -1788,7 +1766,7 @@
     "market_open": false,
     "symbol": "5801.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-08T10:31:42.718394+00:00"
+    "fetched_at": "2026-12-08T23:31:36.742623+00:00"
    }
   },
   {
@@ -1893,7 +1871,7 @@
     "market_open": false,
     "symbol": "6976.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-08T10:31:42.718394+00:00"
+    "fetched_at": "2026-12-08T23:31:36.742623+00:00"
    }
   },
   {
@@ -1998,7 +1976,7 @@
     "market_open": false,
     "symbol": "4498.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-08T10:31:42.718394+00:00"
+    "fetched_at": "2026-12-08T23:31:36.742623+00:00"
    }
   },
   {
@@ -2103,7 +2081,7 @@
     "market_open": false,
     "symbol": "3350.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-08T07:25:06.174064+00:00"
+    "fetched_at": "2026-12-08T23:31:36.742623+00:00"
    }
   },
   {
@@ -2208,7 +2186,7 @@
     "market_open": false,
     "symbol": "581A.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-08T07:25:06.174064+00:00"
+    "fetched_at": "2026-12-08T23:31:36.742623+00:00"
    }
   },
   {
@@ -2313,7 +2291,7 @@
     "market_open": false,
     "symbol": "9831.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-08T10:31:42.718394+00:00"
+    "fetched_at": "2026-12-08T23:31:36.742623+00:00"
    }
   },
   {
@@ -2438,7 +2416,7 @@
     "market_open": false,
     "symbol": "3774.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-08T10:31:42.718394+00:00"
+    "fetched_at": "2026-12-08T23:31:36.742623+00:00"
    }
   },
   {
@@ -2543,7 +2521,7 @@
     "market_open": false,
     "symbol": "6146.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-08T10:31:42.718394+00:00"
+    "fetched_at": "2026-12-08T23:31:36.742623+00:00"
    }
   },
   {
@@ -2648,7 +2626,7 @@
     "market_open": false,
     "symbol": "4506.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-08T10:31:42.718394+00:00"
+    "fetched_at": "2026-12-08T23:31:36.742623+00:00"
    }
   },
   {
@@ -2753,7 +2731,7 @@
     "market_open": false,
     "symbol": "6098.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-08T10:31:42.718394+00:00"
+    "fetched_at": "2026-12-08T23:31:36.742623+00:00"
    }
   },
   {
@@ -2858,7 +2836,7 @@
     "market_open": false,
     "symbol": "6758.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-08T10:31:42.718394+00:00"
+    "fetched_at": "2026-12-08T23:31:36.742623+00:00"
    }
   },
   {
@@ -2963,7 +2941,7 @@
     "market_open": false,
     "symbol": "6532.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-08T10:31:42.718394+00:00"
+    "fetched_at": "2026-12-08T23:31:36.742623+00:00"
    }
   },
   {
@@ -3068,7 +3046,7 @@
     "market_open": false,
     "symbol": "9983.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-08T10:31:42.718394+00:00"
+    "fetched_at": "2026-12-08T23:31:36.742623+00:00"
    }
   },
   {
@@ -3173,7 +3151,7 @@
     "market_open": false,
     "symbol": "6615.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-08T10:31:42.718394+00:00"
+    "fetched_at": "2026-12-08T23:31:36.742623+00:00"
    }
   },
   {
@@ -3278,7 +3256,7 @@
     "market_open": false,
     "symbol": "6871.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-08T10:31:42.718394+00:00"
+    "fetched_at": "2026-12-08T23:31:36.742623+00:00"
    }
   },
   {
@@ -3383,7 +3361,7 @@
     "market_open": false,
     "symbol": "3697.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-08T10:31:42.718394+00:00"
+    "fetched_at": "2026-12-08T23:31:36.742623+00:00"
    }
   },
   {
@@ -3488,7 +3466,7 @@
     "market_open": false,
     "symbol": "4588.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-08T10:31:42.718394+00:00"
+    "fetched_at": "2026-12-08T23:31:36.742623+00:00"
    }
   },
   {
@@ -3592,7 +3570,7 @@
     "market_open": false,
     "symbol": "4684.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-08T10:31:42.718394+00:00"
+    "fetched_at": "2026-12-08T23:31:36.742623+00:00"
    }
   }
  ]

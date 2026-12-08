@@ -1,9 +1,9 @@
 {
  "videos": [
   {
-   "video_id": "elti8nMuj9Y",
-   "title": "12/7【半導体株爆下げで日経平均木端微塵か⁉】日本株二極化つづく？キオクシアもたった4％高。ドル円160円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC暴落",
-   "published": "2026-12-07T14:50:51+00:00",
+   "video_id": "0MrxwL_phxE",
+   "title": "12/8【日本株空売り爆増足りない‼半導体株急落助かった⁉】日経平均後場急伸、AI関連踏み上げ。キオクシア弱すぎる。ドル円160円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC暴落",
+   "published": "2026-12-08T14:21:00+00:00",
    "description": "◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n◆爆益戦略\n①https://youtu.be/oYvsDRcrXdw\n②https://youtu.be/GIkbz__uwn0\n③https",
    "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
    "channel_name": "Sho's投資情報局",
@@ -11,127 +11,8 @@
    "slot": 3,
    "no_transcript": false,
    "skip_reason": "",
-   "overview": "米国半導体株の急落やSOX指数のデッドクロス懸念を受け、日経平均先物が下落する中、年末に向けた二極化相場の見通しを解説する動画です。ハイテク株や信用需給が悪化した銘柄には投げ売り圧力が続く一方、需給改善銘柄や一部バリュー株には堅調さが見られます。年末の損益通算売りが終わるタイミングでのバーゲンセール狙いなど、冷静な戦略を提示しています。",
-   "market_view": "米国ハイテク株安と信用受給の悪化により半導体関連株は厳しい下落圧力を受けるが、年末にかけて買われる銘柄と売られる銘柄の二極化が進む見込み。",
-   "market": "MIX",
-   "picks": [
-    {
-     "name": "キオクシアホールディングス",
-     "name_en": "Kioxia Holdings",
-     "ticker": "285A",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "2兆円自社株買いも戻り売りで上値重い",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "2兆円規模の自社株買いが発表されるも、戻り売りの圧力に押されてストップ高気配から株価が失速した点。",
-      "信用買い残が増加傾向にあり、時間外取引(PTS)でも下落するなど上値の重い展開が続いている点。"
-     ],
-     "timestamp": "06:03",
-     "confidence": "high"
-    },
-    {
-     "name": "藤倉コンポジット / フジクラ",
-     "name_en": "Fujikura",
-     "ticker": "5803",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "信用買増・空売り減で受給悪化し5%安",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "米国ハイテク安などの影響で5%を超える大幅下落となり、直近安値までさらに下落するリスクがある点。",
-      "信用買いが増加する一方で空売りが減少しており、需給悪化によって捕まった買い方の投げ売りが懸念される点。"
-     ],
-     "timestamp": "09:41",
-     "confidence": "medium"
-    },
-    {
-     "name": "SUBARU",
-     "name_en": "SUBARU CORPORATION",
-     "ticker": "7270",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "受給改善と200日線超えでジリ高傾向",
-     "target_price": "",
-     "entry": "3271円付近(フィボナッチレッドゾーン)",
-     "stop": "",
-     "reasons": [
-      "信用買い残がピーク時の約4分の1まで大幅減少し、需給面での重たさが着実に解消されつつある点。",
-      "200日移動平均線との断続的なゴールデンクロスを形成し、25日線をサポートに緩やかな上昇基調にある点。"
-     ],
-     "timestamp": "31:51",
-     "confidence": "high"
-    },
-    {
-     "name": "住友不動産",
-     "name_en": "Sumitomo Realty & Development",
-     "ticker": "8830",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "逆ダイバージエンスとフィボナッチ下限",
-     "target_price": "",
-     "entry": "フィボナッチレッドゾーン加減近辺",
-     "stop": "",
-     "reasons": [
-      "株価が安値を切り下げる一方でRSIやMACDの下値ラインが切り上がる逆ダイバージエンスが発動している点。",
-      "フィボナッチのレッドゾーン下限付近で反発の兆候を見せており、ボリンジャー中央線突破からの上昇が期待できる点。"
-     ],
-     "timestamp": "41:17",
-     "confidence": "high"
-    },
-    {
-     "name": "東京電力ホールディングス",
-     "name_en": "Tokyo Electric Power Company Holdings",
-     "ticker": "9501",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "倍率29.8倍と受給極悪、無配で厳しい",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "信用倍率が29.87倍と非常に高く、直近でも信用買いが増加して需給悪化が一段と進んでいる点。",
-      "無配銘柄であり年末の損益通算売りの対象になりやすく、テクニカル面でも反転の形状が整っていない点。"
-     ],
-     "timestamp": "46:45",
-     "confidence": "medium"
-    },
-    {
-     "name": "エヌビディア",
-     "name_en": "NVIDIA",
-     "ticker": "NVDA",
-     "market": "US",
-     "stance": "bearish",
-     "stance_note": "デッドクロス示唆と時間外急落で重い",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "時間外取引で5%〜7%を超える急落となっており、半導体株全般へネガティブな影響を与えている点。",
-      "チャート上で高値からのデッドクロス形成が警戒され、下落圧力が継続しやすい形状となっている点。"
-     ],
-     "timestamp": "04:22",
-     "confidence": "high"
-    }
-   ]
-  },
-  {
-   "video_id": "dEQrT28ZyJs",
-   "title": "12/7【日本株、半導体株投げ売り警戒‼️】日経平均弱すぎる‼キオクシアもたった4％高。ドル円160円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC暴落",
-   "published": "2026-12-07T09:15:01+00:00",
-   "description": "◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n◆爆益戦略\n①https://youtu.be/oYvsDRcrXdw\n②https://youtu.be/GIkbz__uwn0\n③https",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "no_transcript": false,
-   "skip_reason": "",
-   "overview": "日経平均株価は続落し、半導体株を中心に強烈な投げ売りや戻り売りが続いています。日経平均はPER16倍の理論値が上値抵抗線となっており、受給面で空売り燃料が不足しているため上値を追えない展開が指摘されています。年末にかけて信用取引の期日売却や損益通算の投げ売りが出やすい環境であり、ハイテク・グロース株は二番底を試しに行く警戒が必要です。一方で受給の良好なバリュー株への資金ローテーションや、年末の暴落局面での押し目買い戦略が解説されています。",
-   "market_view": "半導体株を中心に強烈な戻り売りが続いており、受給悪化や重要イベントを控える中で年末にかけて二番底を試す下落警戒が続く。",
+   "overview": "この動画では、日経平均が後場に急伸した背景や空売り比率の動向、注目個別銘柄のテクニカル分析が解説されています。ショートカバーによる一時的な踏み上げが発生したものの、空売り総量の不足やPER16倍の上値抵抗線により、年末にかけての投げ売り継続が警戒されています。半導体株などの激しい値動きに焦って飛びつくのではなく、年末に向けた投げ売りによる押し目を慎重に待つ投資スタンスが推奨されています。",
+   "market_view": "空売り増加に伴うショートカバーで後場に急伸したものの、燃料不足によりPER16倍ラインが上値抵抗となりやすい環境です。年末に向けた投げ売りが出やすいため慎重姿勢が求められます。",
    "market": "JP",
    "picks": [
     {
@@ -139,51 +20,152 @@
      "name_en": "Kioxia Holdings Corporation",
      "ticker": "285A",
      "market": "JP",
-     "stance": "neutral",
-     "stance_note": "好材料も戻り売りに押され上昇限定的",
+     "stance": "bearish",
+     "stance_note": "信用買い増加と高値掴みで上値重い",
      "target_price": "",
      "entry": "",
      "stop": "",
      "reasons": [
-      "自社株買いなどの好材料で寄り付き高くスタートしたものの、強烈な戻り売りに押されて失速したため。",
-      "好材料が出てもたった4%高にとどまっており、半導体株全体に広がる戻り売りの圧力の強さを示しているため。"
+      "前日に信用買いが106万株増加し高値掴みが多発したため上値が重い展開となっている。",
+      "半導体関連株が後場に浮上する中でもマイナス推移となり需給面の悪さが色濃く影響している。"
      ],
-     "timestamp": "00:16",
+     "timestamp": "08:33",
+     "confidence": "high"
+    },
+    {
+     "name": "良品計画",
+     "name_en": "Ryohin Keikaku Co., Ltd.",
+     "ticker": "7453",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "受給ボーナス終了とダイバージェンスで下落警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "信用売りより買いが多くなり需給的なサポート効果(受給ボーナス)が終了している。",
+      "株価上昇に対してRSIが切り下がるダイバージェンスやMACDデッドクロスが確認される。"
+     ],
+     "timestamp": "48:05",
+     "confidence": "high"
+    },
+    {
+     "name": "IHI",
+     "name_en": "IHI Corporation",
+     "ticker": "7013",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "テクニカル指標の好転により上放れ期待",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "信用買い残が減少傾向となっており、需給バランスの改善が着実に進んでいる点が好材料。",
+      "RSIの上抜けやMACDのゴールデンクロスが同時発生し明確な上昇トレンドが発生している。"
+     ],
+     "timestamp": "39:03",
+     "confidence": "medium"
+    },
+    {
+     "name": "レーザーテック",
+     "name_en": "Lasertec Corporation",
+     "ticker": "6920",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "ゴールデンクロス形成の可能性を注視",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "移動平均線において5日と75日、50日と75日のゴールデンクロス形成が近づいている。",
+      "断続的なゴールデンクロスが入って上に抜けていけるかが今後の大きなポイントとなる。"
+     ],
+     "timestamp": "11:05",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "video_id": "3HbWkJI_DKk",
+   "title": "12/8【日本株空売り爆増足りない‼半導体株急落助かった⁉】日経平均後場急伸、AI関連踏み上げ。キオクシア弱すぎる。ドル円160円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC暴落",
+   "published": "2026-12-08T09:15:01+00:00",
+   "description": "◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n◆爆益戦略\n①https://youtu.be/oYvsDRcrXdw\n②https://youtu.be/GIkbz__uwn0\n③https",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "no_transcript": false,
+   "skip_reason": "",
+   "overview": "この動画では、NVIDIAのニュースをきっかけに後場急騰した日経平均や半導体株の動きが、主に空売りの買い戻し(ショートカバー)主導であると分析されています。信用の売り山が8000億円に届いておらず空売りが不十分なため、上昇の持続性は低く単発に終わる可能性が指摘されています。年末に向けた信用買いの損益通算や投げ売りを警戒し、半導体株に対して慎重な姿勢を維持しています。",
+   "market_view": "NVIDIAのニュースによる半導体株の後場急騰はショートカバー主導であり、信用買いの投げ売りや重要イベントを控えて上値の重い展開が予想されます。",
+   "market": "MIX",
+   "picks": [
+    {
+     "name": "日経平均株価",
+     "name_en": "Nikkei 225",
+     "ticker": "N225",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "PER16倍が上値抵抗で年末投げ売り警戒",
+     "target_price": "62189円",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "NVIDIA関連のニュースを受けて後場に急騰したものの、主に空売りの買い戻し(ショートカバー)によるものと推測されるため。",
+      "西条合計の売り山が7948億円と8000億円の転換点を下回っており、上昇の持続性に乏しくPER16倍(62,189円)が上値抵抗となるため。",
+      "年末にかけて信用取引で含み損を抱えた投資家からの損益通算や投売りが出やすく、上値が重い展開が予想されるため。"
+     ],
+     "timestamp": "00:00",
+     "confidence": "high"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "name_en": "SoftBank Group",
+     "ticker": "9984",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "ショートカバー主導での急騰に警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "直近で信用売りの残高が増加していたため、NVIDIAのニュースをきっかけとした買い戻し(ショートカバー)により株価が急騰したため。"
+     ],
+     "timestamp": "25:05",
+     "confidence": "medium"
+    },
+    {
+     "name": "キオクシアホールディングス",
+     "name_en": "Kioxia Holdings",
+     "ticker": "285A",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "自社株買い発表も米株安影響で下落",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "自社株買いの発表があったものの、前晩の米国市場でサンディスクなどのメモリー関連株が急落した影響を受けて1.95%下落したため。",
+      "半導体株全般で高値掴みの信用買い残が大量に残っており、需給悪化による戻り売りの圧力が依然として非常に強いため。"
+     ],
+     "timestamp": "25:48",
      "confidence": "medium"
     },
     {
      "name": "フジクラ",
-     "name_en": "Fujikura Ltd.",
+     "name_en": "Fujikura",
      "ticker": "5803",
      "market": "JP",
      "stance": "bearish",
-     "stance_note": "年末にかけてダブルボトム試しを警戒",
+     "stance_note": "上昇するも高値掴みの含み損が滞留",
      "target_price": "",
      "entry": "",
      "stop": "",
      "reasons": [
-      "バンド終了サイン点灯後に移動平均線が急角度で切り下がっており、戻り高値から再度頭を抑えられやすいため。",
-      "年末に向かって税制上の損切増や信用の投げ売りが出やすく、再びダブルボトムを試しに行く可能性が高いため。"
+      "株価自体は上昇したものの、10月の高値水準やそれ以上の価格帯で買った投資家の多くが含み損を抱えている状況であるため。"
      ],
-     "timestamp": "33:36",
-     "confidence": "high"
-    },
-    {
-     "name": "オリエンタルランド",
-     "name_en": "Oriental Land Co., Ltd.",
-     "ticker": "4661",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "ゴールデンクロス形成し年末へ上昇基調",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "200日移動平均線と各移動平均線が相次いでゴールデンクロスを形成し、受給が良いバリュー株であるため。",
-      "ハイテク株からバリュー株への資金ローテーションの流れに乗り、年末に向けて底堅い上昇トレンドが続いているため。"
-     ],
-     "timestamp": "37:52",
-     "confidence": "medium"
+     "timestamp": "27:13",
+     "confidence": "low"
     }
    ]
   },
