@@ -1,6 +1,122 @@
 {
- "generated_at": "2026-12-09T16:29:41.004014+09:00",
+ "generated_at": "2026-12-10T07:55:48.263693+09:00",
  "videos": [
+  {
+   "video_id": "Rh1NhkJAKqc",
+   "title": "12/9【半導体株ついに崩壊か‼】日本株危機的状況。NANDメモリー価格急落でキオクシア急落。日経平均弱い。ドル円161円。FOMCで米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC弱",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "published": "2026-12-09T14:16:00+00:00",
+   "overview": "NANDメモリーのスポット価格が20%急落したことを受け、キオクシアなどの半導体関連株が下落した一方、部材コスト低下がプラスに働く任天堂やソニーなどのハード・ゲーム関連銘柄へ資金がシフトするセクターローテーションが発生しました。FOMCの発表を控えて日経平均が弱含みで推移する中、信用評価損益率の悪化が続いており、年末に向けた損益通算による投げ売り圧力に注意が必要と分析しています。",
+   "market_view": "FOMC通過待ちで様子見ムードが強い中、半導体からソフト・ゲーム等への資金移動が見られます。需給が悪く含み損を抱えた銘柄は年末に向けた損益通算の売りに押されやすい地合いです。",
+   "market": "JP",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "キオクシアホールディングス",
+     "ticker": "285A",
+     "stance": "bearish",
+     "timestamp": "05:30"
+    },
+    {
+     "name": "東京エレクトロン",
+     "ticker": "8035",
+     "stance": "bearish",
+     "timestamp": "03:25"
+    },
+    {
+     "name": "任天堂",
+     "ticker": "7974",
+     "stance": "bullish",
+     "timestamp": "14:56"
+    },
+    {
+     "name": "ソニーグループ",
+     "ticker": "6758",
+     "stance": "neutral",
+     "timestamp": "31:12"
+    },
+    {
+     "name": "住友林業",
+     "ticker": "1911",
+     "stance": "bearish",
+     "timestamp": "23:04"
+    },
+    {
+     "name": "住友電気工業",
+     "ticker": "5802",
+     "stance": "bearish",
+     "timestamp": "50:24"
+    }
+   ]
+  },
+  {
+   "video_id": "r7Y8GaMsUv0",
+   "title": "【日経平均】 戻り売りの流れ継続で上昇続かず FOMCで更に下落か？ NVIDIA・サンディスク・キオクシア・アドバンテスト・東京エレクトロン・ソフトバンクグループ・シンバイオ",
+   "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
+   "channel_name": "Trader's Lab",
+   "channel_short": "TL",
+   "slot": 1,
+   "published": "2026-12-09T11:17:38+00:00",
+   "overview": "日経平均および主要な半導体・ハイテク関連銘柄のテクニカル分析を中心に解説された動画です。FOMCやCPI等のイベント前で下落トレンド(下げ基調)が継続しており、上昇はあくまで自律反発にとどまり戻り売り圧力に晒されやすい環境と指摘しています。全体的に警戒感が強い中、個別株では新薬の臨床進捗IRが好感されたシンバイオ製薬の短期的な値動きについても言及しています。",
+   "market_view": "FOMCやCPI通過前で下落トレンドが継続しており、自律反発が起きても戻り売りに押されやすく、安値更新リスクへの警戒が必要です。",
+   "market": "MIX",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "日経平均",
+     "ticker": "",
+     "stance": "bearish",
+     "timestamp": "02:58"
+    },
+    {
+     "name": "NVIDIA",
+     "ticker": "NVDA",
+     "stance": "bearish",
+     "timestamp": "26:14"
+    },
+    {
+     "name": "サンディスク",
+     "ticker": "",
+     "stance": "bearish",
+     "timestamp": "28:05"
+    },
+    {
+     "name": "キオクシア",
+     "ticker": "285A",
+     "stance": "bearish",
+     "timestamp": "28:43"
+    },
+    {
+     "name": "アドバンテスト",
+     "ticker": "6857",
+     "stance": "bearish",
+     "timestamp": "31:04"
+    },
+    {
+     "name": "東京エレクトロン",
+     "ticker": "8035",
+     "stance": "bearish",
+     "timestamp": "32:23"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "ticker": "9984",
+     "stance": "bearish",
+     "timestamp": "33:27"
+    },
+    {
+     "name": "シンバイオ",
+     "ticker": "4582",
+     "stance": "neutral",
+     "timestamp": "34:10"
+    }
+   ]
+  },
   {
    "video_id": "0MrxwL_phxE",
    "title": "12/8【日本株空売り爆増足りない‼半導体株急落助かった⁉】日経平均後場急伸、AI関連踏み上げ。キオクシア弱すぎる。ドル円160円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC暴落",
@@ -38,46 +154,6 @@
      "ticker": "6920",
      "stance": "neutral",
      "timestamp": "11:05"
-    }
-   ]
-  },
-  {
-   "video_id": "3HbWkJI_DKk",
-   "title": "12/8【日本株空売り爆増足りない‼半導体株急落助かった⁉】日経平均後場急伸、AI関連踏み上げ。キオクシア弱すぎる。ドル円160円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC暴落",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "published": "2026-12-08T09:15:01+00:00",
-   "overview": "この動画では、NVIDIAのニュースをきっかけに後場急騰した日経平均や半導体株の動きが、主に空売りの買い戻し(ショートカバー)主導であると分析されています。信用の売り山が8000億円に届いておらず空売りが不十分なため、上昇の持続性は低く単発に終わる可能性が指摘されています。年末に向けた信用買いの損益通算や投げ売りを警戒し、半導体株に対して慎重な姿勢を維持しています。",
-   "market_view": "NVIDIAのニュースによる半導体株の後場急騰はショートカバー主導であり、信用買いの投げ売りや重要イベントを控えて上値の重い展開が予想されます。",
-   "market": "MIX",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "日経平均株価",
-     "ticker": "N225",
-     "stance": "bearish",
-     "timestamp": "00:00"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "ticker": "9984",
-     "stance": "neutral",
-     "timestamp": "25:05"
-    },
-    {
-     "name": "キオクシアホールディングス",
-     "ticker": "285A",
-     "stance": "bearish",
-     "timestamp": "25:48"
-    },
-    {
-     "name": "フジクラ",
-     "ticker": "5803",
-     "stance": "bearish",
-     "timestamp": "27:13"
     }
    ]
   },
@@ -316,52 +392,6 @@
      "ticker": "3697",
      "stance": "bullish",
      "timestamp": "1:05:46"
-    }
-   ]
-  },
-  {
-   "video_id": "3frFHm1Vo24",
-   "title": "【日経平均】オープンAI未達報道で急落 想定通りの値動き継続 NVIDIA・サンディスク・キオクシア・ソフトバンクグループ・オンコリスバイオ",
-   "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-   "channel_name": "Trader's Lab",
-   "channel_short": "TL",
-   "slot": 1,
-   "published": "2026-12-04T11:00:45+00:00",
-   "overview": "日経平均株価などの主要指数がオープンAIの売上見通し報道等をきっかけに大幅下落する中、動画内では相場全体の下げ基調と各種イベントを見据えた環境認識が語られています。個別銘柄では、NVIDIAやサンディスク、自社株買いを発表したキオクシア、急落したソフトバンクグループ、過熱感からの調整が警戒されるオンコリスバイオについて、テクニカル分析に基づいた売買戦略が解説されています。",
-   "market_view": "主要指数は依然として下げ基調が継続しており、一時的な上昇があっても戻り売りに押されやすいため、突発的な下落リスクに警戒が必要な局面としています。",
-   "market": "MIX",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "エヌビディア",
-     "ticker": "NVDA",
-     "stance": "bearish",
-     "timestamp": "28:20"
-    },
-    {
-     "name": "サンディスク",
-     "ticker": "SNDK",
-     "stance": "bearish",
-     "timestamp": "29:46"
-    },
-    {
-     "name": "キオクシア",
-     "ticker": "285A",
-     "stance": "neutral",
-     "timestamp": "30:50"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "ticker": "9984",
-     "stance": "bearish",
-     "timestamp": "35:08"
-    },
-    {
-     "name": "オンコリスバイオ",
-     "ticker": "4588",
-     "stance": "neutral",
-     "timestamp": "36:58"
     }
    ]
   },
