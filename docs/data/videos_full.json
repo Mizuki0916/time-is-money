@@ -1,6 +1,159 @@
 {
  "videos": [
   {
+   "video_id": "GYiXdGpXXvU",
+   "title": "12/10【CPI発表。日本株動くぞ‼】半導体株ついに崩壊か‼NANDメモリー価格急落でキオクシア急落。日経平均弱い。ドル円161円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC弱",
+   "published": "2026-12-10T14:45:28+00:00",
+   "description": "◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n◆爆益戦略\n①https://youtu.be/oYvsDRcrXdw\n②https://youtu.be/GIkbz__uwn0\n③https",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "no_transcript": false,
+   "skip_reason": "",
+   "overview": "米国CPI発表に合わせて行われたライブ配信で、インフレデータの分析と日米株式市場の見通しが解説されました。CPIは市場予想通りの結果となりインフレ高止まり懸念から米国短期金利が上昇、先物やハイテク株は軟調な動きを見せました。配信者は信用需給が悪化している半導体株への新規エントリーに強い警戒感を示し、需給が改善した任天堂や出遅れバリュー株を重視する一貫した投資スタンスを提示しています。",
+   "market_view": "CPI通過後も金利高止まりで米ハイテク先物が下落。日本株は先物主導の乱高下が続いており、年末に向けた信用損益通算売りや需給悪化銘柄の下押しに注意が必要です。",
+   "market": "MIX",
+   "picks": [
+    {
+     "name": "キオクシアホールディングス",
+     "name_en": "Kioxia Holdings Corporation",
+     "ticker": "285A",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "信用買い急増と需給悪化で警戒が必要",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "信用買残が約156万株急増して需給が急速に悪化しており戻り売り圧力が懸念される。(39字)",
+      "NANDメモリ価格の下落観測や過剰な信用買いの巻き戻しにより株価の下押しリスクが高い。(42字)"
+     ],
+     "timestamp": "04:20",
+     "confidence": "high"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "name_en": "SoftBank Group Corp.",
+     "ticker": "9984",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "底堅い動きも年末の受給悪化に警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "全体相場が押す中でもプラス圏を維持する底堅さを見せるが信用買残が増加傾向にある。(39字)",
+      "5日線と25日線のゴールデンクロスを形成するが年末の投げ売りリスクがあり慎重姿勢。(41字)"
+     ],
+     "timestamp": "08:29",
+     "confidence": "medium"
+    },
+    {
+     "name": "野村マイクロ・サイエンス",
+     "name_en": "Nomura Micro Science Co., Ltd.",
+     "ticker": "6254",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "テクニカル反転の兆しあるが慎重評価",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "フィボナッチのサポートライン付近に位置し打診買いの局面として意識される。(36字)",
+      "MACDでゴールデンクロスが形成されているものの戻り売り圧力も強く判断保留。(37字)"
+     ],
+     "timestamp": "11:34",
+     "confidence": "medium"
+    },
+    {
+     "name": "任天堂",
+     "name_en": "Nintendo Co., Ltd.",
+     "ticker": "7974",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "需給大幅改善とコスト急落で好調維持",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "米国ブラックフライデーでの販売シェア好調やメモリ価格低下による業績改善期待が高い。(41字)",
+      "信用買残が約125万株減少する一方で空売りが増加しており需給が大幅に好転している。(41字)"
+     ],
+     "timestamp": "12:23",
+     "confidence": "high"
+    },
+    {
+     "name": "東京エレクトロン",
+     "name_en": "Tokyo Electron Limited",
+     "ticker": "8035",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "戻り売り圧力とデッドクロス形成で警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "寄り付きの上昇は一時的なショートカバーにとどまり戻り売りに押されてマイナス転換。(40字)",
+      "主要移動平均線のデッドクロス形成が迫っておりテクニカル的な下落トレンドが懸念される。(42字)"
+     ],
+     "timestamp": "18:28",
+     "confidence": "high"
+    },
+    {
+     "name": "川崎重工業",
+     "name_en": "Kawasaki Heavy Industries, Ltd.",
+     "ticker": "7012",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "RSI上抜けも高信用倍率が重石",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "RSIの上値ライン突破により短期的には上昇モメンタムが発生している。(33字)",
+      "信用倍率が約19倍と非常に高く上値に大量のシコリが存在するため本格上昇は限定的。(40字)"
+     ],
+     "timestamp": "22:05",
+     "confidence": "medium"
+    },
+    {
+     "name": "イビデン",
+     "name_en": "IBIDEN CO., LTD.",
+     "ticker": "4062",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "信用買い残高が高水準でデッドクロス間近",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "信用買残が400万株以上と高水準で残存しており売り圧力が解消されていない。(36字)",
+      "移動平均線のデッドクロス形成が間近に迫っており下落トレンド入りのリスクがある。(39字)"
+     ],
+     "timestamp": "1:21:31",
+     "confidence": "medium"
+    },
+    {
+     "name": "資生堂",
+     "name_en": "Shiseido Company, Limited",
+     "ticker": "4911",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "レンジ推移予想で今からの買いは慎重に",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "ボリンジャーバンドのスクイーズにより目先はボックスレンジ内の揉み合いが予想される。(41字)",
+      "直近の上昇後に年末の配当落ちや利益確定売りが入りやすく新規エントリーは時期尚早。(40字)"
+     ],
+     "timestamp": "1:14:40",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
    "video_id": "Rh1NhkJAKqc",
    "title": "12/9【半導体株ついに崩壊か‼】日本株危機的状況。NANDメモリー価格急落でキオクシア急落。日経平均弱い。ドル円161円。FOMCで米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC弱",
    "published": "2026-12-09T14:16:00+00:00",
@@ -116,91 +269,6 @@
       "10月高値からの半年期律にあたる来年4月頃までは戻り売り圧力が継続すると見込まれる"
      ],
      "timestamp": "50:24",
-     "confidence": "medium"
-    }
-   ]
-  },
-  {
-   "video_id": "0MrxwL_phxE",
-   "title": "12/8【日本株空売り爆増足りない‼半導体株急落助かった⁉】日経平均後場急伸、AI関連踏み上げ。キオクシア弱すぎる。ドル円160円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC暴落",
-   "published": "2026-12-08T14:21:00+00:00",
-   "description": "◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n◆爆益戦略\n①https://youtu.be/oYvsDRcrXdw\n②https://youtu.be/GIkbz__uwn0\n③https",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "no_transcript": false,
-   "skip_reason": "",
-   "overview": "この動画では、日経平均が後場に急伸した背景や空売り比率の動向、注目個別銘柄のテクニカル分析が解説されています。ショートカバーによる一時的な踏み上げが発生したものの、空売り総量の不足やPER16倍の上値抵抗線により、年末にかけての投げ売り継続が警戒されています。半導体株などの激しい値動きに焦って飛びつくのではなく、年末に向けた投げ売りによる押し目を慎重に待つ投資スタンスが推奨されています。",
-   "market_view": "空売り増加に伴うショートカバーで後場に急伸したものの、燃料不足によりPER16倍ラインが上値抵抗となりやすい環境です。年末に向けた投げ売りが出やすいため慎重姿勢が求められます。",
-   "market": "JP",
-   "picks": [
-    {
-     "name": "キオクシア",
-     "name_en": "Kioxia Holdings Corporation",
-     "ticker": "285A",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "信用買い増加と高値掴みで上値重い",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "前日に信用買いが106万株増加し高値掴みが多発したため上値が重い展開となっている。",
-      "半導体関連株が後場に浮上する中でもマイナス推移となり需給面の悪さが色濃く影響している。"
-     ],
-     "timestamp": "08:33",
-     "confidence": "high"
-    },
-    {
-     "name": "良品計画",
-     "name_en": "Ryohin Keikaku Co., Ltd.",
-     "ticker": "7453",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "受給ボーナス終了とダイバージェンスで下落警戒",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "信用売りより買いが多くなり需給的なサポート効果(受給ボーナス)が終了している。",
-      "株価上昇に対してRSIが切り下がるダイバージェンスやMACDデッドクロスが確認される。"
-     ],
-     "timestamp": "48:05",
-     "confidence": "high"
-    },
-    {
-     "name": "IHI",
-     "name_en": "IHI Corporation",
-     "ticker": "7013",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "テクニカル指標の好転により上放れ期待",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "信用買い残が減少傾向となっており、需給バランスの改善が着実に進んでいる点が好材料。",
-      "RSIの上抜けやMACDのゴールデンクロスが同時発生し明確な上昇トレンドが発生している。"
-     ],
-     "timestamp": "39:03",
-     "confidence": "medium"
-    },
-    {
-     "name": "レーザーテック",
-     "name_en": "Lasertec Corporation",
-     "ticker": "6920",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "ゴールデンクロス形成の可能性を注視",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "移動平均線において5日と75日、50日と75日のゴールデンクロス形成が近づいている。",
-      "断続的なゴールデンクロスが入って上に抜けていけるかが今後の大きなポイントとなる。"
-     ],
-     "timestamp": "11:05",
      "confidence": "medium"
     }
    ]
@@ -493,6 +561,23 @@
    ]
   },
   {
+   "video_id": "KL4VssnxX58",
+   "title": "朝のザラ場らいぶ　12/11",
+   "published": "2026-12-10T22:36:44+00:00",
+   "description": "８時４５分くらいから１０時くらいまで行います。",
+   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
+   "channel_name": "トレーダーTOMO",
+   "channel_short": "TOMO",
+   "slot": 2,
+   "no_transcript": true,
+   "skip_reason": "動画が非公開・削除・配信予定などで取得できません",
+   "attempts": 1,
+   "overview": "",
+   "market_view": "",
+   "market": "",
+   "picks": []
+  },
+  {
    "video_id": "QhVRUENOA4w",
    "title": "今日の活況銘柄を見てみる！（キオクシア・フジクラ・古河電工・イビデン・サイバートラスト・メタプラネット・ユビキタスAI・GOなど）株式テクニカルチャート分析",
    "published": "2026-12-07T07:12:47+00:00",
@@ -659,193 +744,6 @@
      ],
      "timestamp": "10:46",
      "confidence": "high"
-    }
-   ]
-  },
-  {
-   "video_id": "-0vQHL0_Cmk",
-   "title": "来週の相場に備えて！　日本株チャート分析LIVE　12/6　14時ごろまで",
-   "published": "2026-12-06T05:26:14+00:00",
-   "description": "🔽「株オンラインサロン」新規メンバー募集中\n→　https://yoor.jp/door/tradertomo\n\n※ 参加プラン別のサービス内容はこちらの動画で解説しています。\n→https://youtu.be/LtXywHzgOHs?si=G3UipVQW0JsWkv5t\n\n株好きが集まる楽しいサロンを目指してます♪\n初心者歓迎です～ご参加お待ちしています！",
-   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-   "channel_name": "トレーダーTOMO",
-   "channel_short": "TOMO",
-   "slot": 2,
-   "no_transcript": false,
-   "skip_reason": "",
-   "overview": "本動画では、来週の株式相場に向けた日本株のチャート分析と個別銘柄のリクエスト解説が行われました。日経平均は直近の上昇を打ち消す下落を見せており、当面はレンジ相場を形成する可能性が示唆されています。半導体セクターはボラティリティが高いため資金管理を意識した分散買いが推奨される一方、業績堅調な内需・消費株やITサービス、底打ち感のある医薬品株などへ注目が分散しています。",
-   "market_view": "日経平均は直近の上昇分を打ち消す陰線が出現し、レンジ形成の可能性が高まっています。FOMCやメジャーSQを控え、急な上下動に注意が必要です。",
-   "market": "JP",
-   "picks": [
-    {
-     "name": "ディスコ",
-     "name_en": "DISCO Corporation",
-     "ticker": "6146",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "安値を分散して拾っていく戦略が有効",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "後工程メインのため中国規制の影響を正面から受けにくく息長く戦える半導体上位銘柄。",
-      "短期的にはSOX指数等に振り回されやすいため資金力を残した分散買いが有効。"
-     ],
-     "timestamp": "02:14",
-     "confidence": "medium"
-    },
-    {
-     "name": "古河電気工業",
-     "name_en": "Furukawa Electric Co., Ltd.",
-     "ticker": "5801",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "底打ち感があり電線セクターのトップ",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "出来高が十分あり重い信用買い残をカバーできる水準で下ヒゲをつけて底打ち感が出ている。",
-      "同価格の上昇が待たれるものの電線セクター内では藤倉より優先して見ていきたい。"
-     ],
-     "timestamp": "05:40",
-     "confidence": "medium"
-    },
-    {
-     "name": "住友ファーマ",
-     "name_en": "Sumitomo Pharma Co., Ltd.",
-     "ticker": "4506",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "復配と新薬進展背景に強気目線継続",
-     "target_price": "2000",
-     "entry": "",
-     "stop": "1800",
-     "reasons": [
-      "新薬の進展などカタリストが豊富で15円への復配など会社側の強い自信がうかがえる。",
-      "1800円をサポートにまずは2000円突破を目指す展開でPER9.4倍は割安感がある。"
-     ],
-     "timestamp": "12:10",
-     "confidence": "medium"
-    },
-    {
-     "name": "リクルートホールディングス",
-     "name_en": "Recruit Holdings Co., Ltd.",
-     "ticker": "6098",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "押し目があれば積極的に拾いたい銘柄",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "米国求人の持ち直しやAI活用による高い業績成長期待が継続しているヒット銘柄。",
-      "PER30倍と高めだが強いモメンタムを維持しており押し目があれば買いを狙いたい。"
-     ],
-     "timestamp": "25:35",
-     "confidence": "medium"
-    },
-    {
-     "name": "ソニーグループ",
-     "name_en": "Sony Group Corporation",
-     "ticker": "6758",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "ゲーム好調で出遅れ感・割安感あり",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "新作ゲームのヒットなど業績期待が高くゲームセクター内で強気に攻められる位置。",
-      "PER18倍と他社に比べ出遅れ感があり半導体株と逆の動きをしやすいため買いやすい。"
-     ],
-     "timestamp": "34:13",
-     "confidence": "medium"
-    },
-    {
-     "name": "ベイカレント",
-     "name_en": "BayCurrent Consulting, Inc.",
-     "ticker": "6532",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "需給改善と良好な足型で上値追い期待",
-     "target_price": "",
-     "entry": "",
-     "stop": "14000",
-     "reasons": [
-      "需給とチャート形状が非常に良好で文句のつけどころがなく空売りの買い戻しも追い風。",
-      "高バリエーションのため急な調整警戒は必要だがデイトレやスイングで継続して狙える。"
-     ],
-     "timestamp": "36:55",
-     "confidence": "medium"
-    },
-    {
-     "name": "ファーストリテイリング",
-     "name_en": "FAST RETAILING CO., LTD.",
-     "ticker": "9983",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "半導体からの資金避難先として期待",
-     "target_price": "80000",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "半導体弱含みの局面で買われやすく7万9000円付近のサポートが強固に機能している。",
-      "直近の下げは大口の振るい落としの可能性が高く8万円突破を狙った買いに期待。"
-     ],
-     "timestamp": "41:27",
-     "confidence": "medium"
-    },
-    {
-     "name": "メイコー",
-     "name_en": "MEIKO ELECTRONICS CO., LTD.",
-     "ticker": "6615",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "板の悪化と陰線形成で短期下落警戒",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "金曜日に板が急悪化してアウトサイドの陰線を形成しチャートの雰囲気が悪化した。",
-      "機関投資家の空売りが入っており短期的に下方向へ突っ込むリスクがあるため警戒が必要。"
-     ],
-     "timestamp": "46:17",
-     "confidence": "medium"
-    },
-    {
-     "name": "日本マイクロニクス",
-     "name_en": "Japan Micronics Co., Ltd.",
-     "ticker": "6871",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "1万円割れの押し目は積極的に買いたい",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "プローブカードの需要が堅調で来期コンセンサスも24%増益と力強い成長の見通し。",
-      "PER15倍程度と割安感があり1万円割れなどの押し目があれば拾いに行きたい銘柄。"
-     ],
-     "timestamp": "1:03:03",
-     "confidence": "medium"
-    },
-    {
-     "name": "SHIFT",
-     "name_en": "SHIFT Inc.",
-     "ticker": "3697",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "需給大幅改善で上目線継続",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "材料を背景に高値圏を陽線で維持しており信用のシコリが解消され需給が大幅改善。",
-      "機関投資家の空売り買い戻しも進んでおりチャート形状的にも継続的な上昇が期待できる。"
-     ],
-     "timestamp": "1:05:46",
-     "confidence": "medium"
     }
    ]
   },

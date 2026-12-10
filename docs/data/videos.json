@@ -1,6 +1,85 @@
 {
- "generated_at": "2026-12-10T22:56:55.904435+09:00",
+ "generated_at": "2026-12-11T08:07:06.085552+09:00",
  "videos": [
+  {
+   "video_id": "KL4VssnxX58",
+   "title": "朝のザラ場らいぶ　12/11",
+   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
+   "channel_name": "トレーダーTOMO",
+   "channel_short": "TOMO",
+   "slot": 2,
+   "published": "2026-12-10T22:36:44+00:00",
+   "overview": "",
+   "market_view": "",
+   "market": "",
+   "no_transcript": true,
+   "skip_reason": "動画が非公開・削除・配信予定などで取得できません",
+   "picks": []
+  },
+  {
+   "video_id": "GYiXdGpXXvU",
+   "title": "12/10【CPI発表。日本株動くぞ‼】半導体株ついに崩壊か‼NANDメモリー価格急落でキオクシア急落。日経平均弱い。ドル円161円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC弱",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "published": "2026-12-10T14:45:28+00:00",
+   "overview": "米国CPI発表に合わせて行われたライブ配信で、インフレデータの分析と日米株式市場の見通しが解説されました。CPIは市場予想通りの結果となりインフレ高止まり懸念から米国短期金利が上昇、先物やハイテク株は軟調な動きを見せました。配信者は信用需給が悪化している半導体株への新規エントリーに強い警戒感を示し、需給が改善した任天堂や出遅れバリュー株を重視する一貫した投資スタンスを提示しています。",
+   "market_view": "CPI通過後も金利高止まりで米ハイテク先物が下落。日本株は先物主導の乱高下が続いており、年末に向けた信用損益通算売りや需給悪化銘柄の下押しに注意が必要です。",
+   "market": "MIX",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "キオクシアホールディングス",
+     "ticker": "285A",
+     "stance": "bearish",
+     "timestamp": "04:20"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "ticker": "9984",
+     "stance": "neutral",
+     "timestamp": "08:29"
+    },
+    {
+     "name": "野村マイクロ・サイエンス",
+     "ticker": "6254",
+     "stance": "neutral",
+     "timestamp": "11:34"
+    },
+    {
+     "name": "任天堂",
+     "ticker": "7974",
+     "stance": "bullish",
+     "timestamp": "12:23"
+    },
+    {
+     "name": "東京エレクトロン",
+     "ticker": "8035",
+     "stance": "bearish",
+     "timestamp": "18:28"
+    },
+    {
+     "name": "川崎重工業",
+     "ticker": "7012",
+     "stance": "neutral",
+     "timestamp": "22:05"
+    },
+    {
+     "name": "イビデン",
+     "ticker": "4062",
+     "stance": "bearish",
+     "timestamp": "1:21:31"
+    },
+    {
+     "name": "資生堂",
+     "ticker": "4911",
+     "stance": "neutral",
+     "timestamp": "1:14:40"
+    }
+   ]
+  },
   {
    "video_id": "Rh1NhkJAKqc",
    "title": "12/9【半導体株ついに崩壊か‼】日本株危機的状況。NANDメモリー価格急落でキオクシア急落。日経平均弱い。ドル円161円。FOMCで米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC弱",
@@ -114,46 +193,6 @@
      "ticker": "4582",
      "stance": "neutral",
      "timestamp": "34:10"
-    }
-   ]
-  },
-  {
-   "video_id": "0MrxwL_phxE",
-   "title": "12/8【日本株空売り爆増足りない‼半導体株急落助かった⁉】日経平均後場急伸、AI関連踏み上げ。キオクシア弱すぎる。ドル円160円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC暴落",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "published": "2026-12-08T14:21:00+00:00",
-   "overview": "この動画では、日経平均が後場に急伸した背景や空売り比率の動向、注目個別銘柄のテクニカル分析が解説されています。ショートカバーによる一時的な踏み上げが発生したものの、空売り総量の不足やPER16倍の上値抵抗線により、年末にかけての投げ売り継続が警戒されています。半導体株などの激しい値動きに焦って飛びつくのではなく、年末に向けた投げ売りによる押し目を慎重に待つ投資スタンスが推奨されています。",
-   "market_view": "空売り増加に伴うショートカバーで後場に急伸したものの、燃料不足によりPER16倍ラインが上値抵抗となりやすい環境です。年末に向けた投げ売りが出やすいため慎重姿勢が求められます。",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "キオクシア",
-     "ticker": "285A",
-     "stance": "bearish",
-     "timestamp": "08:33"
-    },
-    {
-     "name": "良品計画",
-     "ticker": "7453",
-     "stance": "bearish",
-     "timestamp": "48:05"
-    },
-    {
-     "name": "IHI",
-     "ticker": "7013",
-     "stance": "bullish",
-     "timestamp": "39:03"
-    },
-    {
-     "name": "レーザーテック",
-     "ticker": "6920",
-     "stance": "neutral",
-     "timestamp": "11:05"
     }
    ]
   },
@@ -316,82 +355,6 @@
      "ticker": "NVDA",
      "stance": "bearish",
      "timestamp": "01:20"
-    }
-   ]
-  },
-  {
-   "video_id": "-0vQHL0_Cmk",
-   "title": "来週の相場に備えて！　日本株チャート分析LIVE　12/6　14時ごろまで",
-   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-   "channel_name": "トレーダーTOMO",
-   "channel_short": "TOMO",
-   "slot": 2,
-   "published": "2026-12-06T05:26:14+00:00",
-   "overview": "本動画では、来週の株式相場に向けた日本株のチャート分析と個別銘柄のリクエスト解説が行われました。日経平均は直近の上昇を打ち消す下落を見せており、当面はレンジ相場を形成する可能性が示唆されています。半導体セクターはボラティリティが高いため資金管理を意識した分散買いが推奨される一方、業績堅調な内需・消費株やITサービス、底打ち感のある医薬品株などへ注目が分散しています。",
-   "market_view": "日経平均は直近の上昇分を打ち消す陰線が出現し、レンジ形成の可能性が高まっています。FOMCやメジャーSQを控え、急な上下動に注意が必要です。",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "ディスコ",
-     "ticker": "6146",
-     "stance": "bullish",
-     "timestamp": "02:14"
-    },
-    {
-     "name": "古河電気工業",
-     "ticker": "5801",
-     "stance": "bullish",
-     "timestamp": "05:40"
-    },
-    {
-     "name": "住友ファーマ",
-     "ticker": "4506",
-     "stance": "bullish",
-     "timestamp": "12:10"
-    },
-    {
-     "name": "リクルートホールディングス",
-     "ticker": "6098",
-     "stance": "bullish",
-     "timestamp": "25:35"
-    },
-    {
-     "name": "ソニーグループ",
-     "ticker": "6758",
-     "stance": "bullish",
-     "timestamp": "34:13"
-    },
-    {
-     "name": "ベイカレント",
-     "ticker": "6532",
-     "stance": "bullish",
-     "timestamp": "36:55"
-    },
-    {
-     "name": "ファーストリテイリング",
-     "ticker": "9983",
-     "stance": "bullish",
-     "timestamp": "41:27"
-    },
-    {
-     "name": "メイコー",
-     "ticker": "6615",
-     "stance": "bearish",
-     "timestamp": "46:17"
-    },
-    {
-     "name": "日本マイクロニクス",
-     "ticker": "6871",
-     "stance": "bullish",
-     "timestamp": "1:03:03"
-    },
-    {
-     "name": "SHIFT",
-     "ticker": "3697",
-     "stance": "bullish",
-     "timestamp": "1:05:46"
     }
    ]
   },
