@@ -154,9 +154,9 @@
    ]
   },
   {
-   "video_id": "Rh1NhkJAKqc",
-   "title": "12/9【半導体株ついに崩壊か‼】日本株危機的状況。NANDメモリー価格急落でキオクシア急落。日経平均弱い。ドル円161円。FOMCで米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC弱",
-   "published": "2026-12-09T14:16:00+00:00",
+   "video_id": "keW3blhiKDk",
+   "title": "12/10【半導体株ついに崩壊か‼】日本株危機的状況。NANDメモリー価格急落でキオクシア急落。日経平均弱い。ドル円161円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC弱",
+   "published": "2026-12-10T03:34:28+00:00",
    "description": "◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n◆爆益戦略\n①https://youtu.be/oYvsDRcrXdw\n②https://youtu.be/GIkbz__uwn0\n③https",
    "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
    "channel_name": "Sho's投資情報局",
@@ -164,44 +164,25 @@
    "slot": 3,
    "no_transcript": false,
    "skip_reason": "",
-   "overview": "NANDメモリーのスポット価格が20%急落したことを受け、キオクシアなどの半導体関連株が下落した一方、部材コスト低下がプラスに働く任天堂やソニーなどのハード・ゲーム関連銘柄へ資金がシフトするセクターローテーションが発生しました。FOMCの発表を控えて日経平均が弱含みで推移する中、信用評価損益率の悪化が続いており、年末に向けた損益通算による投げ売り圧力に注意が必要と分析しています。",
-   "market_view": "FOMC通過待ちで様子見ムードが強い中、半導体からソフト・ゲーム等への資金移動が見られます。需給が悪く含み損を抱えた銘柄は年末に向けた損益通算の売りに押されやすい地合いです。",
+   "overview": "FOMC通過後のタカ派姿勢や今晩のCPI発表を控えた警戒感から、日経平均は伸び悩み半導体株を中心に売りが優勢な展開となっています。NANDメモリーのスポット価格急落によりキオクシアなどが売られる一方で、米国ブラックフライデーが好調だった任天堂や、需給良好な資生堂・オリエンタルランドといった非AI・バリュー銘柄には資金が流入しており、年末に向けた相場の二極化が一段と進んでいます。",
+   "market_view": "FOMCのタカ派姿勢やCPI発表前の警戒から半導体株は戻り売りが重いが、好需給なバリュー銘柄への資金シフトによる二極化が進行している。",
    "market": "JP",
    "picks": [
     {
-     "name": "キオクシアホールディングス",
+     "name": "キオクシア",
      "name_en": "Kioxia Holdings Corporation",
      "ticker": "285A",
      "market": "JP",
      "stance": "bearish",
-     "stance_note": "メモリー価格急落と信用需給悪化で上値重い",
+     "stance_note": "スポット価格急落を受け下落基調",
      "target_price": "",
      "entry": "",
      "stop": "",
      "reasons": [
-      "フラッシュメモリーのスポット価格が想定より1年早く20%急落し利益率低下懸念が生じた",
-      "信用買残が前日比140万株増加し信用倍率13.29倍へ急悪化して需給面での警戒が出ている",
-      "メモリー価格の下落により将来の利益成長が疑われ目先の低PER水準が否定されている"
+      "NANDメモリーのスポット価格が2割以上急落したことが懸念され、今後の法人向け契約価格の下落も先取りする形で売りが優勢となっているため。"
      ],
-     "timestamp": "05:30",
+     "timestamp": "02:47",
      "confidence": "high"
-    },
-    {
-     "name": "東京エレクトロン",
-     "name_en": "Tokyo Electron Limited",
-     "ticker": "8035",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "ダブルトップ形成懸念で下落警戒",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "株価が急落後に戻りを試すもチャート上でダブルトップを形成しつつあるため警戒を要する",
-      "ネックラインを割り込むと下に突っ込む可能性があり移動平均線のデッドクロスも懸念される"
-     ],
-     "timestamp": "03:25",
-     "confidence": "medium"
     },
     {
      "name": "任天堂",
@@ -209,66 +190,46 @@
      "ticker": "7974",
      "market": "JP",
      "stance": "bullish",
-     "stance_note": "部材安が追い風となり戻り試す展開を期待",
+     "stance_note": "ブラックフライデー好調で堅調推移",
      "target_price": "",
      "entry": "",
      "stop": "",
      "reasons": [
-      "株価下落の最大のボトルネックだったメモリー価格の下落報道を受けて前向きに買進められた",
-      "Switchの国内販売台数が好調で、中長期的に半値戻しから61.8%戻しラインの買戻しに期待できる"
+      "米国ブラックフライデー商戦での売上が好調だった旨が好感されているほか、銘柄選別が進む中で堅調な上昇トレンドを維持しているため。"
      ],
-     "timestamp": "14:56",
+     "timestamp": "07:26",
      "confidence": "high"
     },
     {
-     "name": "ソニーグループ",
-     "name_en": "Sony Group Corporation",
-     "ticker": "6758",
+     "name": "オリエンタルランド",
+     "name_en": "Oriental Land Co., Ltd.",
+     "ticker": "4661",
      "market": "JP",
-     "stance": "neutral",
-     "stance_note": "信用需給大幅改善もPBR上限が意識される",
+     "stance": "bullish",
+     "stance_note": "買われる銘柄群として上昇傾向",
      "target_price": "",
      "entry": "",
      "stop": "",
      "reasons": [
-      "PS5等のハード製造企業としてメモリー価格低下はプラスだがPBR上限付近まで上昇済みである",
-      "信用買残がピーク時の1500万株から300万株台へと5分の1に減少しており受給改善が進む"
+      "資金が向かう条件を満たした銘柄として継続的に買われており、買い戻しも交えながら年末に向け連日で強い値動きを見せているため。"
      ],
-     "timestamp": "31:12",
+     "timestamp": "04:08",
      "confidence": "medium"
     },
     {
-     "name": "住友林業",
-     "name_en": "Sumitomo Forestry Co., Ltd.",
-     "ticker": "1911",
+     "name": "資生堂",
+     "name_en": "Shiseido Company, Limited",
+     "ticker": "4911",
      "market": "JP",
-     "stance": "bearish",
-     "stance_note": "12月配当も損益通算の売りに押される展開",
+     "stance": "bullish",
+     "stance_note": "需給良化と200日線越えで上昇",
      "target_price": "",
      "entry": "",
      "stop": "",
      "reasons": [
-      "12月権利確定月だが、配当取り需要よりも年末の節税を目的とした損益通算売りが勝りやすい",
-      "評価損を抱えた投資家の損出し需要で売圧力が強く、年末にかけて上値が重い状態が続く"
+      "200日移動平均線との断続的なゴールデンクロス形成や需給の良さを背景に、ボトムからの反転上昇トレンドを強めているため。"
      ],
-     "timestamp": "23:04",
-     "confidence": "medium"
-    },
-    {
-     "name": "住友電気工業",
-     "name_en": "Sumitomo Electric Industries, Ltd.",
-     "ticker": "5802",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "信用需給悪く来年4月頃まで戻り売り継続か",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "信用倍率が15.97倍と高水準で依然として需給状態が悪く年末に向けて投げ売りが出やすい",
-      "10月高値からの半年期律にあたる来年4月頃までは戻り売り圧力が継続すると見込まれる"
-     ],
-     "timestamp": "50:24",
+     "timestamp": "42:14",
      "confidence": "medium"
     }
    ]
@@ -578,9 +539,9 @@
    "picks": []
   },
   {
-   "video_id": "QhVRUENOA4w",
-   "title": "今日の活況銘柄を見てみる！（キオクシア・フジクラ・古河電工・イビデン・サイバートラスト・メタプラネット・ユビキタスAI・GOなど）株式テクニカルチャート分析",
-   "published": "2026-12-07T07:12:47+00:00",
+   "video_id": "vNCbwnGIWIU",
+   "title": "FOMC無事通過？・ブロードコム決算・NVIDIA報告書提出　株式テクニカルチャート分析",
+   "published": "2026-12-10T07:19:47+00:00",
    "description": "🔽12月度日本株オンラインサロン参加募集中！\nエンジョイプランはいつでも初月無料★\n→　https://yoor.jp/door/tradertomo\n\n※ 参加プラン別のサービス内容はこちらの動画で解説しています。\n→https://youtu.be/AGZetFvA-Xk?si=Qy_ctky7kW1QSOHX\n\n株好きが集まる楽しいサロンを目指してます♪\n初心者歓迎です～ご参加お待ちしています！\n\n🔽７つの参加特典\n\n参加特典1 しこり玉　基礎編\n\n参加特典2 重要ローソク足パターン\n\n参加特典3 超重要チャートパターン\n\n参加特典4 期待値プラスでも破産する理由（資金管理の重要性）\n\n参加特典5 デイトレ・スイング銘柄の判断基準\n\n参加特典6 長期保有銘柄紹介（26年11月更新）\n\n参加特典7 ゼロから知る日本の半導体セクター\n\n\n🔽サブチャンネルもやってます＾＾\nhttps://",
    "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
    "channel_name": "トレーダーTOMO",
@@ -588,162 +549,77 @@
    "slot": 2,
    "no_transcript": false,
    "skip_reason": "",
-   "overview": "日経平均株価は前週の暗い流れを引き継ぎ321円安で引けました。キオクシアの自社株買い発表があったものの他半導体銘柄の崩れをカバーしきれず相場全体が軟調となりました。こうした中で米国発の対量子計算機暗号(PQC)切り替え要請報道を受け、セキュリティ関連株に買いが集まっています。動画では活況な半導体・電線株に加えて量子暗号関連や個別材料銘柄のテクニカル・需給動向を解説しています。",
-   "market_view": "日経平均をはじめ主要指数は前週の下げの流れを断ち切れず軒並みマイナスとなりました。半導体セクターの重さが目立つ一方で、新たなテーマ性を持つ銘柄に資金が向かう展開が見られます。",
-   "market": "JP",
+   "overview": "FOMCや日銀の利上げ見通しなどのマクロイベント通過後の市場動向を解説した動画です。日経平均はトレンドライン上の反発が弱く慎重な姿勢が求められる一方、米国半導体大手のブロードコムが好決算を発表し、エヌビディアはSEC書類を無事提出しました。個別株ではキオクシアなどの信用買い増加による需給悪化が懸念されており、丁寧な銘柄選定が推奨されています。",
+   "market_view": "日経平均はトレンドライン付近での反発が弱く崩れるリスクがあるため、高値を抜けるまでは焦らず慎重に見極める必要があります。",
+   "market": "MIX",
    "picks": [
     {
-     "name": "ユビキタスAI",
-     "name_en": "Ubiquitous AI Corp.",
-     "ticker": "3858",
+     "name": "日経平均株価",
+     "name_en": "Nikkei 225",
+     "ticker": "N225",
      "market": "JP",
-     "stance": "bullish",
-     "stance_note": "PQC思惑買いでデイトレ注目",
+     "stance": "neutral",
+     "stance_note": "トレンドライン上の反発が弱く崩れる警戒が必要",
      "target_price": "",
      "entry": "",
      "stop": "",
      "reasons": [
-      "米政府機関等による対量子計算機暗号への移行要請報道を受け思惑買いが流入した",
-      "PQC関連の緊急性の高いテーマ性があり明日以降も注目できるがデイトレ中心の扱い"
+      "4時間足の逆三尊の右肩部分でトレンドライン付近の反発が非常に弱く、上昇圧力が減退しているため崩れるリスクへの警戒が必要とされる。",
+      "前回高値である6万2000円ラインを力強く上に抜けてきた場合には、本格的に強気でロングで攻めていって良いと分析されている。"
      ],
-     "timestamp": "02:14",
+     "timestamp": "05:22",
+     "confidence": "high"
+    },
+    {
+     "name": "ブロードコム",
+     "name_en": "Broadcom Inc.",
+     "ticker": "AVGO",
+     "market": "US",
+     "stance": "bullish",
+     "stance_note": "好決算と増配・自社株買いの発表を評価",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "AI半導体売上高が約3.5倍の223億ドルとなり全体も過去最高を更新するなど非常に好調な業績を示した。",
+      "業績の力強い成長が2027年度第1四半期まで続く見通しを示したほか、配当の増配や自社株買いなど株主還元の強化も同時発表した。"
+     ],
+     "timestamp": "03:07",
      "confidence": "medium"
     },
     {
-     "name": "キオクシア",
+     "name": "エヌビディア",
+     "name_en": "NVIDIA Corporation",
+     "ticker": "NVDA",
+     "market": "US",
+     "stance": "neutral",
+     "stance_note": "SEC書類提出で安堵も一部規制違反リスクが存在",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "懸念されていたSECへの提出書類が9日までにしっかりと提出されたことで一定の安堵感が広がり、CEOが報酬辞退で責任を示した。",
+      "一部の取引が米国政府の輸出規制に違反し、多額の制裁金を科される恐れがある旨が提出資料の中で明らかにされた。"
+     ],
+     "timestamp": "03:46",
+     "confidence": "medium"
+    },
+    {
+     "name": "キオクシアホールディングス",
      "name_en": "Kioxia Holdings Corporation",
      "ticker": "285A",
      "market": "JP",
-     "stance": "neutral",
-     "stance_note": "1万円節目維持も好材料出尽くし警戒",
-     "target_price": "",
-     "entry": "",
-     "stop": "10000円",
-     "reasons": [
-      "自社株買い発表も好材料出尽くし感がありPTSのVWAP付近で頭打ちとなり売られた",
-      "1万円ラインを守れたため守れる限りは上で見るが上値の重さから下掘りに警戒が必要"
-     ],
-     "timestamp": "04:02",
-     "confidence": "high"
-    },
-    {
-     "name": "フジクラ",
-     "name_en": "Fujikura Ltd.",
-     "ticker": "5803",
-     "market": "JP",
      "stance": "bearish",
-     "stance_note": "買残増加と上値の重さから静観",
+     "stance_note": "信用買い残増加と売り残減少により需給が悪化",
      "target_price": "",
      "entry": "",
      "stop": "",
      "reasons": [
-      "金曜日の上髭の重さに加え続き足から場中で押され出来高を落とした陰線となった",
-      "板の状況も悪化しており買残ランキング1位のためしばらく上がってこないと見られる"
+      "個人の空売り減少に伴い逃げられた後、個人の信用買い残がゴロゴロ増えて需給が悪化する悪循環に入っている。",
+      "融資残が下落基調から再び上昇に転じており、個人投資家の捕まりが目立つため短期的な株価上昇は非常に難易度が高い。"
      ],
-     "timestamp": "06:01",
-     "confidence": "high"
-    },
-    {
-     "name": "イビデン",
-     "name_en": "IBIDEN CO., LTD.",
-     "ticker": "4062",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "6000円奪還までエントリー見送り",
-     "target_price": "",
-     "entry": "6000円奪還後",
-     "stop": "",
-     "reasons": [
-      "陰線をさらに重ねる下落展開となっており非常に苦しいチャート形状が続いている",
-      "重要な節目の6000円を早々に割り込んだため6000円を奪還するまでは買い見送り"
-     ],
-     "timestamp": "06:36",
+     "timestamp": "10:11",
      "confidence": "medium"
-    },
-    {
-     "name": "古河電工",
-     "name_en": "Furukawa Electric Co., Ltd.",
-     "ticker": "5801",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "2000円撤退ラインのデイトレ限定",
-     "target_price": "",
-     "entry": "",
-     "stop": "2000円",
-     "reasons": [
-      "2000円ラインは守ったものの板が一日中弱く上値に新規のしこりが形成された",
-      "2000円を撤退ラインとしたデイトレは可能だが上値が重くスイング向きではない"
-     ],
-     "timestamp": "07:05",
-     "confidence": "medium"
-    },
-    {
-     "name": "太陽誘電",
-     "name_en": "Taiyo Yuden Co., Ltd.",
-     "ticker": "6976",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "板の弱さと三角形成でスイング見送り",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "板の状況が良くなくエントリー余地がなく1時間足で三角形成の形状を見せている",
-      "7400円あたりのネックラインを割り込むと深めの押し目になる懸念がありスイング難"
-     ],
-     "timestamp": "07:40",
-     "confidence": "medium"
-    },
-    {
-     "name": "サイバートラスト",
-     "name_en": "Cybertrust Japan Co., Ltd.",
-     "ticker": "4498",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "2200円下値支持によるデイトレ上目線",
-     "target_price": "",
-     "entry": "",
-     "stop": "2200円",
-     "reasons": [
-      "前日のストップ高ラインが支持線となり2200円ラインの強さがしっかりと確認できた",
-      "モルガンの空売りが入っており持ち越しは危険だが2200円撤退ラインで上を狙える"
-     ],
-     "timestamp": "08:24",
-     "confidence": "high"
-    },
-    {
-     "name": "メタプラネット",
-     "name_en": "Metaplanet Inc.",
-     "ticker": "3350",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "BTC下げ止まりを受けた窓埋めリバ狙い",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "ビットコイン急落後の4万8000ドル付近で足元底打ち感が出てきたことが好材料",
-      "株価の足型に底打ち感が出ているため140円幅程度の窓埋めリバウンド狙いが可能"
-     ],
-     "timestamp": "09:42",
-     "confidence": "high"
-    },
-    {
-     "name": "GO",
-     "name_en": "GO Inc.",
-     "ticker": "581A",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "需給改善と綺麗な足型で上値模索",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "膨らんでいた信用買い残が減少して整理が進みモルガンの大きな買い戻しも確認できた",
-      "日足で陽線主導の安値切り上げ形状となっており引けにかけて大口の買戻しが入った"
-     ],
-     "timestamp": "10:46",
-     "confidence": "high"
     }
    ]
   },

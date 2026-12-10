@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T08:07:06.085552+09:00",
+ "generated_at": "2026-12-11T08:10:48.702400+09:00",
  "videos": [
   {
    "video_id": "KL4VssnxX58",
@@ -81,54 +81,82 @@
    ]
   },
   {
-   "video_id": "Rh1NhkJAKqc",
-   "title": "12/9【半導体株ついに崩壊か‼】日本株危機的状況。NANDメモリー価格急落でキオクシア急落。日経平均弱い。ドル円161円。FOMCで米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC弱",
+   "video_id": "vNCbwnGIWIU",
+   "title": "FOMC無事通過？・ブロードコム決算・NVIDIA報告書提出　株式テクニカルチャート分析",
+   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
+   "channel_name": "トレーダーTOMO",
+   "channel_short": "TOMO",
+   "slot": 2,
+   "published": "2026-12-10T07:19:47+00:00",
+   "overview": "FOMCや日銀の利上げ見通しなどのマクロイベント通過後の市場動向を解説した動画です。日経平均はトレンドライン上の反発が弱く慎重な姿勢が求められる一方、米国半導体大手のブロードコムが好決算を発表し、エヌビディアはSEC書類を無事提出しました。個別株ではキオクシアなどの信用買い増加による需給悪化が懸念されており、丁寧な銘柄選定が推奨されています。",
+   "market_view": "日経平均はトレンドライン付近での反発が弱く崩れるリスクがあるため、高値を抜けるまでは焦らず慎重に見極める必要があります。",
+   "market": "MIX",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "日経平均株価",
+     "ticker": "N225",
+     "stance": "neutral",
+     "timestamp": "05:22"
+    },
+    {
+     "name": "ブロードコム",
+     "ticker": "AVGO",
+     "stance": "bullish",
+     "timestamp": "03:07"
+    },
+    {
+     "name": "エヌビディア",
+     "ticker": "NVDA",
+     "stance": "neutral",
+     "timestamp": "03:46"
+    },
+    {
+     "name": "キオクシアホールディングス",
+     "ticker": "285A",
+     "stance": "bearish",
+     "timestamp": "10:11"
+    }
+   ]
+  },
+  {
+   "video_id": "keW3blhiKDk",
+   "title": "12/10【半導体株ついに崩壊か‼】日本株危機的状況。NANDメモリー価格急落でキオクシア急落。日経平均弱い。ドル円161円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC弱",
    "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
    "channel_name": "Sho's投資情報局",
    "channel_short": "Sho",
    "slot": 3,
-   "published": "2026-12-09T14:16:00+00:00",
-   "overview": "NANDメモリーのスポット価格が20%急落したことを受け、キオクシアなどの半導体関連株が下落した一方、部材コスト低下がプラスに働く任天堂やソニーなどのハード・ゲーム関連銘柄へ資金がシフトするセクターローテーションが発生しました。FOMCの発表を控えて日経平均が弱含みで推移する中、信用評価損益率の悪化が続いており、年末に向けた損益通算による投げ売り圧力に注意が必要と分析しています。",
-   "market_view": "FOMC通過待ちで様子見ムードが強い中、半導体からソフト・ゲーム等への資金移動が見られます。需給が悪く含み損を抱えた銘柄は年末に向けた損益通算の売りに押されやすい地合いです。",
+   "published": "2026-12-10T03:34:28+00:00",
+   "overview": "FOMC通過後のタカ派姿勢や今晩のCPI発表を控えた警戒感から、日経平均は伸び悩み半導体株を中心に売りが優勢な展開となっています。NANDメモリーのスポット価格急落によりキオクシアなどが売られる一方で、米国ブラックフライデーが好調だった任天堂や、需給良好な資生堂・オリエンタルランドといった非AI・バリュー銘柄には資金が流入しており、年末に向けた相場の二極化が一段と進んでいます。",
+   "market_view": "FOMCのタカ派姿勢やCPI発表前の警戒から半導体株は戻り売りが重いが、好需給なバリュー銘柄への資金シフトによる二極化が進行している。",
    "market": "JP",
    "no_transcript": false,
    "skip_reason": "",
    "picks": [
     {
-     "name": "キオクシアホールディングス",
+     "name": "キオクシア",
      "ticker": "285A",
      "stance": "bearish",
-     "timestamp": "05:30"
-    },
-    {
-     "name": "東京エレクトロン",
-     "ticker": "8035",
-     "stance": "bearish",
-     "timestamp": "03:25"
+     "timestamp": "02:47"
     },
     {
      "name": "任天堂",
      "ticker": "7974",
      "stance": "bullish",
-     "timestamp": "14:56"
+     "timestamp": "07:26"
     },
     {
-     "name": "ソニーグループ",
-     "ticker": "6758",
-     "stance": "neutral",
-     "timestamp": "31:12"
+     "name": "オリエンタルランド",
+     "ticker": "4661",
+     "stance": "bullish",
+     "timestamp": "04:08"
     },
     {
-     "name": "住友林業",
-     "ticker": "1911",
-     "stance": "bearish",
-     "timestamp": "23:04"
-    },
-    {
-     "name": "住友電気工業",
-     "ticker": "5802",
-     "stance": "bearish",
-     "timestamp": "50:24"
+     "name": "資生堂",
+     "ticker": "4911",
+     "stance": "bullish",
+     "timestamp": "42:14"
     }
    ]
   },
@@ -251,76 +279,6 @@
      "ticker": "9984",
      "stance": "bearish",
      "timestamp": "29:32"
-    }
-   ]
-  },
-  {
-   "video_id": "QhVRUENOA4w",
-   "title": "今日の活況銘柄を見てみる！（キオクシア・フジクラ・古河電工・イビデン・サイバートラスト・メタプラネット・ユビキタスAI・GOなど）株式テクニカルチャート分析",
-   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-   "channel_name": "トレーダーTOMO",
-   "channel_short": "TOMO",
-   "slot": 2,
-   "published": "2026-12-07T07:12:47+00:00",
-   "overview": "日経平均株価は前週の暗い流れを引き継ぎ321円安で引けました。キオクシアの自社株買い発表があったものの他半導体銘柄の崩れをカバーしきれず相場全体が軟調となりました。こうした中で米国発の対量子計算機暗号(PQC)切り替え要請報道を受け、セキュリティ関連株に買いが集まっています。動画では活況な半導体・電線株に加えて量子暗号関連や個別材料銘柄のテクニカル・需給動向を解説しています。",
-   "market_view": "日経平均をはじめ主要指数は前週の下げの流れを断ち切れず軒並みマイナスとなりました。半導体セクターの重さが目立つ一方で、新たなテーマ性を持つ銘柄に資金が向かう展開が見られます。",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "ユビキタスAI",
-     "ticker": "3858",
-     "stance": "bullish",
-     "timestamp": "02:14"
-    },
-    {
-     "name": "キオクシア",
-     "ticker": "285A",
-     "stance": "neutral",
-     "timestamp": "04:02"
-    },
-    {
-     "name": "フジクラ",
-     "ticker": "5803",
-     "stance": "bearish",
-     "timestamp": "06:01"
-    },
-    {
-     "name": "イビデン",
-     "ticker": "4062",
-     "stance": "bearish",
-     "timestamp": "06:36"
-    },
-    {
-     "name": "古河電工",
-     "ticker": "5801",
-     "stance": "neutral",
-     "timestamp": "07:05"
-    },
-    {
-     "name": "太陽誘電",
-     "ticker": "6976",
-     "stance": "bearish",
-     "timestamp": "07:40"
-    },
-    {
-     "name": "サイバートラスト",
-     "ticker": "4498",
-     "stance": "bullish",
-     "timestamp": "08:24"
-    },
-    {
-     "name": "メタプラネット",
-     "ticker": "3350",
-     "stance": "bullish",
-     "timestamp": "09:42"
-    },
-    {
-     "name": "GO",
-     "ticker": "581A",
-     "stance": "bullish",
-     "timestamp": "10:46"
     }
    ]
   },
