@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T04:53:01.947076+00:00",
+ "updated_at": "2026-12-10T13:56:53.323105+00:00",
  "symbols": {
   "JP:1111": {
    "date": "2026-08-17",
@@ -4168,8 +4168,8 @@
    "live": null,
    "live_change_pct": null,
    "live_time": null,
-   "volume": 258616084,
-   "volume_ratio": 0.73,
+   "volume": 269721500,
+   "volume_ratio": 0.76,
    "rsi14": 33.7,
    "rsi_zone": "中立",
    "ma25": 156.67,
@@ -4223,7 +4223,7 @@
    "market_open": false,
    "symbol": "NVDA",
    "source": "yahoo",
-   "fetched_at": "2026-12-09T22:54:07.606360+00:00"
+   "fetched_at": "2026-12-10T13:56:53.323105+00:00"
   },
   "JP:593A": {
    "date": "2026-09-08",
@@ -7810,8 +7810,8 @@
    "live": null,
    "live_change_pct": null,
    "live_time": null,
-   "volume": 115700458,
-   "volume_ratio": 0.94,
+   "volume": 117110200,
+   "volume_ratio": 0.95,
    "rsi14": 42.3,
    "rsi_zone": "中立",
    "ma25": 98.02,
@@ -7865,7 +7865,7 @@
    "market_open": false,
    "symbol": "SNDK",
    "source": "yahoo-search",
-   "fetched_at": "2026-12-09T22:54:07.606360+00:00"
+   "fetched_at": "2026-12-10T13:56:53.323105+00:00"
   },
   "JP:6203": {
    "date": "2026-09-18",
