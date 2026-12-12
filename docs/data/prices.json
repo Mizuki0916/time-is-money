@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T14:30:35.060805+00:00",
+ "updated_at": "2026-12-12T06:54:51.398184+00:00",
  "symbols": {
   "JP:1111": {
    "date": "2026-08-17",
@@ -447,7 +447,7 @@
    "market_open": false,
    "symbol": "285A.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-11T14:30:35.060805+00:00"
+   "fetched_at": "2026-12-12T06:54:51.398184+00:00"
   },
   "JP:6976": {
    "date": "2026-12-10",
@@ -767,7 +767,7 @@
    "market_open": false,
    "symbol": "7974.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-11T14:30:35.060805+00:00"
+   "fetched_at": "2026-12-12T06:54:51.398184+00:00"
   },
   "JP:7203": {
    "date": "2026-11-13",
@@ -959,7 +959,7 @@
    "market_open": false,
    "symbol": "6857.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-11T14:30:35.060805+00:00"
+   "fetched_at": "2026-12-12T06:54:51.398184+00:00"
   },
   "JP:6758": {
    "date": "2026-12-10",
@@ -1407,7 +1407,7 @@
    "market_open": false,
    "symbol": "9984.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-11T14:30:35.060805+00:00"
+   "fetched_at": "2026-12-12T06:54:51.398184+00:00"
   },
   "JP:5801": {
    "date": "2026-12-10",
@@ -2184,8 +2184,8 @@
    "live": null,
    "live_change_pct": null,
    "live_time": null,
-   "volume": null,
-   "volume_ratio": null,
+   "volume": 191100000,
+   "volume_ratio": 1.02,
    "rsi14": 40.0,
    "rsi_zone": "中立",
    "ma25": 59366.3,
@@ -2239,7 +2239,7 @@
    "market_open": false,
    "symbol": "^N225",
    "source": "yahoo",
-   "fetched_at": "2026-12-11T14:30:35.060805+00:00"
+   "fetched_at": "2026-12-12T06:54:51.398184+00:00"
   },
   "JP:5802": {
    "date": "2026-12-10",
@@ -2623,7 +2623,7 @@
    "market_open": false,
    "symbol": "8035.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-11T14:30:35.060805+00:00"
+   "fetched_at": "2026-12-12T06:54:51.398184+00:00"
   },
   "JP:9983": {
    "date": "2026-12-09",
@@ -4162,22 +4162,21 @@
    "fetched_at": "2026-08-28T07:23:10.955805+00:00"
   },
   "US:NVDA": {
-   "date": "2026-12-10",
-   "close": 125.57,
-   "change_pct": -5.46,
-   "live": 125.39,
-   "live_change_pct": -0.14,
-   "live_time": 1796999403,
-   "volume": 265929300,
-   "volume_ratio": 0.74,
-   "rsi14": 31.0,
+   "date": "2026-12-11",
+   "close": 127.53,
+   "change_pct": 1.56,
+   "live": null,
+   "live_change_pct": null,
+   "live_time": null,
+   "volume": 272607300,
+   "volume_ratio": 0.76,
+   "rsi14": 32.6,
    "rsi_zone": "中立",
-   "ma25": 153.69,
-   "ma75": 198.7,
+   "ma25": 151.53,
+   "ma75": 197.6,
    "trend": "下降基調",
-   "pos52": 0,
+   "pos52": 2,
    "spark": [
-    217.23,
     214.13,
     217.09,
     216.47,
@@ -4216,14 +4215,15 @@
     130.87,
     129.86,
     132.82,
-    125.57
+    125.57,
+    127.53
    ],
    "currency": "USD",
    "exchange_name": "NasdaqGS",
-   "market_open": true,
+   "market_open": false,
    "symbol": "NVDA",
    "source": "yahoo",
-   "fetched_at": "2026-12-11T14:30:35.060805+00:00"
+   "fetched_at": "2026-12-12T06:54:51.398184+00:00"
   },
   "JP:593A": {
    "date": "2026-09-08",
@@ -5241,7 +5241,7 @@
    "market_open": false,
    "symbol": "4062.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-11T14:30:35.060805+00:00"
+   "fetched_at": "2026-12-12T06:54:51.398184+00:00"
   },
   "JP:2914": {
    "date": "2026-11-27",
@@ -5497,7 +5497,7 @@
    "market_open": false,
    "symbol": "4661.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-11T14:30:35.060805+00:00"
+   "fetched_at": "2026-12-12T06:54:51.398184+00:00"
   },
   "JP:6501": {
    "date": "2026-11-20",
@@ -6585,7 +6585,7 @@
    "market_open": false,
    "symbol": "4911.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-11T14:30:35.060805+00:00"
+   "fetched_at": "2026-12-12T06:54:51.398184+00:00"
   },
   "JP:9501": {
    "date": "2026-12-07",
@@ -6777,7 +6777,7 @@
    "market_open": false,
    "symbol": "7012.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-11T14:30:35.060805+00:00"
+   "fetched_at": "2026-12-12T06:54:51.398184+00:00"
   },
   "JP:8267": {
    "date": "2026-09-28",
@@ -7804,22 +7804,21 @@
    "fetched_at": "2026-09-07T22:42:57.454415+00:00"
   },
   "NAME:サンディスク": {
-   "date": "2026-12-10",
-   "close": 85.43,
-   "change_pct": -8.55,
-   "live": 86.27,
-   "live_change_pct": 0.99,
-   "live_time": 1796999460,
-   "volume": 96902000,
+   "date": "2026-12-11",
+   "close": 85.59,
+   "change_pct": 0.19,
+   "live": null,
+   "live_change_pct": null,
+   "live_time": null,
+   "volume": 91912000,
    "volume_ratio": 0.78,
-   "rsi14": 38.8,
+   "rsi14": 38.9,
    "rsi_zone": "中立",
-   "ma25": 96.25,
-   "ma75": 159.69,
+   "ma25": 95.64,
+   "ma75": 158.33,
    "trend": "下降基調",
    "pos52": 23,
    "spark": [
-    174.35,
     162.41,
     171.39,
     170.67,
@@ -7858,14 +7857,15 @@
     90.83,
     89.6,
     93.42,
-    85.43
+    85.43,
+    85.59
    ],
    "currency": "USD",
    "exchange_name": "NasdaqGS",
-   "market_open": true,
+   "market_open": false,
    "symbol": "SNDK",
    "source": "yahoo-search",
-   "fetched_at": "2026-12-11T14:30:35.060805+00:00"
+   "fetched_at": "2026-12-12T06:54:51.398184+00:00"
   },
   "JP:6203": {
    "date": "2026-09-18",
@@ -15084,7 +15084,7 @@
    "market_open": false,
    "symbol": "6254.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-11T14:30:35.060805+00:00"
+   "fetched_at": "2026-12-12T06:54:51.398184+00:00"
   },
   "JP:3909": {
    "date": "2026-10-26",
@@ -15468,7 +15468,7 @@
    "market_open": false,
    "symbol": "4684.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-11T14:30:35.060805+00:00"
+   "fetched_at": "2026-12-12T06:54:51.398184+00:00"
   },
   "JP:4005": {
    "date": "2026-11-20",
@@ -16141,7 +16141,7 @@
    "market_open": false,
    "symbol": "3774.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-11T14:30:35.060805+00:00"
+   "fetched_at": "2026-12-12T06:54:51.398184+00:00"
   },
   "JP:7550": {
    "date": "2026-12-04",
@@ -17608,7 +17608,7 @@
    "market_open": false,
    "symbol": "9831.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-11T14:30:35.060805+00:00"
+   "fetched_at": "2026-12-12T06:54:51.398184+00:00"
   },
   "JP:3858": {
    "date": "2026-12-10",
@@ -17800,25 +17800,24 @@
    "market_open": false,
    "symbol": "4582.T",
    "source": "yahoo",
-   "fetched_at": "2026-12-11T14:30:35.060805+00:00"
+   "fetched_at": "2026-12-12T06:54:51.398184+00:00"
   },
   "US:AVGO": {
-   "date": "2026-12-10",
-   "close": 322.66,
-   "change_pct": 1.99,
-   "live": 333.49,
-   "live_change_pct": 3.35,
-   "live_time": 1796999446,
-   "volume": 56953700,
-   "volume_ratio": 1.75,
-   "rsi14": 48.5,
+   "date": "2026-12-11",
+   "close": 350.8,
+   "change_pct": 8.72,
+   "live": null,
+   "live_change_pct": null,
+   "live_time": null,
+   "volume": 59564400,
+   "volume_ratio": 1.81,
+   "rsi14": 57.4,
    "rsi_zone": "中立",
-   "ma25": 325.21,
-   "ma75": 342.22,
-   "trend": "下降基調",
-   "pos52": 16,
+   "ma25": 327.58,
+   "ma75": 342.16,
+   "trend": "戻り歩調",
+   "pos52": 31,
    "spark": [
-    344.33,
     328.75,
     334.59,
     334.37,
@@ -17857,14 +17856,15 @@
     310.22,
     312.04,
     316.37,
-    322.66
+    322.66,
+    350.8
    ],
    "currency": "USD",
    "exchange_name": "NasdaqGS",
-   "market_open": true,
+   "market_open": false,
    "symbol": "AVGO",
    "source": "yahoo",
-   "fetched_at": "2026-12-11T14:30:35.060805+00:00"
+   "fetched_at": "2026-12-12T06:54:51.398184+00:00"
   }
  }
 }
