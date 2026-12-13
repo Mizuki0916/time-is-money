@@ -1,6 +1,23 @@
 {
  "videos": [
   {
+   "video_id": "8Jnvfs31tiA",
+   "title": "12/13【日経平均2249円大暴落‼半導体株急落続くか⁉️】海外投資家が日本株大量売却。キオクシア急落助かる⁉ドル円161円。米国株、ナスダック、ハイテク株急伸。仮想通貨BTC弱",
+   "published": "2026-12-13T12:18:44+00:00",
+   "description": "◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n◆爆益戦略\n①https://youtu.be/oYvsDRcrXdw\n②https://youtu.be/GIkbz__uwn0\n③https",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "no_transcript": true,
+   "skip_reason": "この動画には字幕がありません",
+   "attempts": 1,
+   "overview": "",
+   "market_view": "",
+   "market": "",
+   "picks": []
+  },
+  {
    "video_id": "0mXFhKSQ1VI",
    "title": "12/12【日経平均2249円大暴落‼半導体株急落続くか⁉️】海外投資家が日本株大量売却。キオクシア急落助かる⁉ドル円161円。米国株、ナスダック、ハイテク株急伸。仮想通貨BTC弱",
    "published": "2026-12-12T03:00:01+00:00",
@@ -96,108 +113,6 @@
       "信用需給が良好であり、地合い悪化時にも資金がシフトしやすい高配当ディフェンシブ株として買われている。"
      ],
      "timestamp": "37:07",
-     "confidence": "medium"
-    }
-   ]
-  },
-  {
-   "video_id": "DPDedGE4oW8",
-   "title": "12/11【半導体株ついに崩壊か‼】日本株危機的状況。NANDメモリー価格急落でキオクシア急落。日経平均弱い。ドル円161円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC弱",
-   "published": "2026-12-11T14:54:02+00:00",
-   "description": "◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n◆爆益戦略\n①https://youtu.be/oYvsDRcrXdw\n②https://youtu.be/GIkbz__uwn0\n③https",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "no_transcript": false,
-   "skip_reason": "",
-   "overview": "本動画では、事前予想通りに発生した半導体株の急落や日経平均の軟調な展開について解説されています。需給悪化を背景とした年末特有の投げ売り局面において、無理な飛びつき買いを避け「待つのも相場」とする守備重視の投資戦略を強調。個別銘柄の信用需給やテクニカル形状を分析し、年末の損益通算通過後の買い場探しに向けた注意点を説明しています。",
-   "market_view": "需給悪化を伴う年末の投げ売りにより日経平均や半導体株は弱い展開。損益通算が通過する年末最終盤までは焦らず静観するのが賢明。",
-   "market": "MIX",
-   "picks": [
-    {
-     "name": "キオクシアホールディングス",
-     "name_en": "Kioxia Holdings",
-     "ticker": "285A",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "需給悪化と投げ売りで急落。底打ち確認まで静観",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "信用買い残に対して空売りが増加しているものの、需給悪化に伴う年末の投げ売りが継続している。",
-      "自社株買いの買い支えが期待されるものの、購入タイミングとしては年末年始の悪材料通過後が望ましい。"
-     ],
-     "timestamp": "10:20",
-     "confidence": "high"
-    },
-    {
-     "name": "東京エレクトロン",
-     "name_en": "Tokyo Electron",
-     "ticker": "8035",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "直近安値更新に警戒。安易な押し目買いは控える",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "株価は4%以上下落しており、直近安値および年初来安値を更新するかどうかの瀬戸際に位置している。",
-      "半導体セクター全体の需給が悪化しており、過去の経験則からも年末までは投げ売りが警戒される。"
-     ],
-     "timestamp": "04:39",
-     "confidence": "medium"
-    },
-    {
-     "name": "シフト",
-     "name_en": "Shift",
-     "ticker": "3697",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "目標到達で利益確定を検討。RSI下割れに警戒",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "ボトムから株価が約9割急騰し、フィボナッチの361.8%戻しラインに到達したため一部利確すべき局面。",
-      "RSIの下ブレライン割り込みやMACDのデッドクロス形成の兆候が見られるため下落転換に注意が必要。"
-     ],
-     "timestamp": "24:01",
-     "confidence": "medium"
-    },
-    {
-     "name": "オリエンタルランド",
-     "name_en": "Oriental Land",
-     "ticker": "4661",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "空売り過多による踏み上げで底堅い展開が続く",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "信用倍率が1倍未満で空売りが大量に積み上がっており、ショートカバーによる踏み上げが機能している。",
-      "良好な需給背景があるため株価が下がりにくく、年末の損益通算最終日あたりまでは底堅さを維持しやすい。"
-     ],
-     "timestamp": "28:54",
-     "confidence": "medium"
-    },
-    {
-     "name": "マツダ",
-     "name_en": "Mazda Motor",
-     "ticker": "7261",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "バンドウォーク途切れと損益通算通過を待つ",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "配当利回り5.49%と高水準だが、足元では下落方向へのバンドウォークが続いており焦って買う局面ではない。",
-      "狙うならば年末の損益通算最終日付近の投げ売りや、バンドウォーク終了後の底打ち確認が好ましい。"
-     ],
-     "timestamp": "1:23:55",
      "confidence": "medium"
     }
    ]

@@ -1,6 +1,21 @@
 {
- "generated_at": "2026-12-13T17:12:18.428387+09:00",
+ "generated_at": "2026-12-13T22:26:41.593699+09:00",
  "videos": [
+  {
+   "video_id": "8Jnvfs31tiA",
+   "title": "12/13【日経平均2249円大暴落‼半導体株急落続くか⁉️】海外投資家が日本株大量売却。キオクシア急落助かる⁉ドル円161円。米国株、ナスダック、ハイテク株急伸。仮想通貨BTC弱",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "published": "2026-12-13T12:18:44+00:00",
+   "overview": "",
+   "market_view": "",
+   "market": "",
+   "no_transcript": true,
+   "skip_reason": "この動画には字幕がありません",
+   "picks": []
+  },
   {
    "video_id": "0mXFhKSQ1VI",
    "title": "12/12【日経平均2249円大暴落‼半導体株急落続くか⁉️】海外投資家が日本株大量売却。キオクシア急落助かる⁉ドル円161円。米国株、ナスダック、ハイテク株急伸。仮想通貨BTC弱",
@@ -44,52 +59,6 @@
      "ticker": "4502",
      "stance": "bullish",
      "timestamp": "37:07"
-    }
-   ]
-  },
-  {
-   "video_id": "DPDedGE4oW8",
-   "title": "12/11【半導体株ついに崩壊か‼】日本株危機的状況。NANDメモリー価格急落でキオクシア急落。日経平均弱い。ドル円161円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC弱",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "published": "2026-12-11T14:54:02+00:00",
-   "overview": "本動画では、事前予想通りに発生した半導体株の急落や日経平均の軟調な展開について解説されています。需給悪化を背景とした年末特有の投げ売り局面において、無理な飛びつき買いを避け「待つのも相場」とする守備重視の投資戦略を強調。個別銘柄の信用需給やテクニカル形状を分析し、年末の損益通算通過後の買い場探しに向けた注意点を説明しています。",
-   "market_view": "需給悪化を伴う年末の投げ売りにより日経平均や半導体株は弱い展開。損益通算が通過する年末最終盤までは焦らず静観するのが賢明。",
-   "market": "MIX",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "キオクシアホールディングス",
-     "ticker": "285A",
-     "stance": "bearish",
-     "timestamp": "10:20"
-    },
-    {
-     "name": "東京エレクトロン",
-     "ticker": "8035",
-     "stance": "bearish",
-     "timestamp": "04:39"
-    },
-    {
-     "name": "シフト",
-     "ticker": "3697",
-     "stance": "neutral",
-     "timestamp": "24:01"
-    },
-    {
-     "name": "オリエンタルランド",
-     "ticker": "4661",
-     "stance": "bullish",
-     "timestamp": "28:54"
-    },
-    {
-     "name": "マツダ",
-     "ticker": "7261",
-     "stance": "neutral",
-     "timestamp": "1:23:55"
     }
    ]
   },

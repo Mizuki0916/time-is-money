@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T17:11:20.084220+09:00",
+ "generated_at": "2026-12-13T22:26:41.218443+09:00",
  "channels": [
   {
    "id": "UCsaeHha7ai_NNX8or8Jyb-g",
@@ -23,7 +23,7 @@
    "short": "Sho",
    "slot": 3,
    "video_count": 2,
-   "latest": "2026-12-12T03:00:01+00:00"
+   "latest": "2026-12-13T12:18:44+00:00"
   },
   {
    "id": "UCt7qqCkTFFRfKjXzwqUXq4g",
@@ -35,12 +35,12 @@
   }
  ],
  "stats": {
-  "stocks": 17,
-  "videos": 7,
-  "videos_this_week": 6,
+  "stocks": 15,
+  "videos": 6,
+  "videos_this_week": 4,
   "bullish_lead": 5,
   "split": 0,
-  "skipped": 1
+  "skipped": 2
  },
  "stocks": [
   {
@@ -219,27 +219,6 @@
      ],
      "timestamp": "07:30",
      "seconds": 450,
-     "confidence": "high"
-    },
-    {
-     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-     "channel_name": "Sho's投資情報局",
-     "channel_short": "Sho",
-     "slot": 3,
-     "video_id": "DPDedGE4oW8",
-     "video_title": "12/11【半導体株ついに崩壊か‼】日本株危機的状況。NANDメモリー価格急落でキオクシア急落。日経平均弱い。ドル円161円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC弱",
-     "published": "2026-12-11T14:54:02+00:00",
-     "stance": "bearish",
-     "stance_note": "需給悪化と投げ売りで急落。底打ち確認まで静観",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "信用買い残に対して空売りが増加しているものの、需給悪化に伴う年末の投げ売りが継続している。",
-      "自社株買いの買い支えが期待されるものの、購入タイミングとしては年末年始の悪材料通過後が望ましい。"
-     ],
-     "timestamp": "10:20",
-     "seconds": 620,
      "confidence": "high"
     },
     {
@@ -582,27 +561,6 @@
      "confidence": "medium"
     },
     {
-     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-     "channel_name": "Sho's投資情報局",
-     "channel_short": "Sho",
-     "slot": 3,
-     "video_id": "DPDedGE4oW8",
-     "video_title": "12/11【半導体株ついに崩壊か‼】日本株危機的状況。NANDメモリー価格急落でキオクシア急落。日経平均弱い。ドル円161円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC弱",
-     "published": "2026-12-11T14:54:02+00:00",
-     "stance": "bearish",
-     "stance_note": "直近安値更新に警戒。安易な押し目買いは控える",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "株価は4%以上下落しており、直近安値および年初来安値を更新するかどうかの瀬戸際に位置している。",
-      "半導体セクター全体の需給が悪化しており、過去の経験則からも年末までは投げ売りが警戒される。"
-     ],
-     "timestamp": "04:39",
-     "seconds": 279,
-     "confidence": "medium"
-    },
-    {
      "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
      "channel_name": "Trader's Lab",
      "channel_short": "TL",
@@ -746,27 +704,6 @@
      ],
      "timestamp": "37:05",
      "seconds": 2225,
-     "confidence": "medium"
-    },
-    {
-     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-     "channel_name": "Sho's投資情報局",
-     "channel_short": "Sho",
-     "slot": 3,
-     "video_id": "DPDedGE4oW8",
-     "video_title": "12/11【半導体株ついに崩壊か‼】日本株危機的状況。NANDメモリー価格急落でキオクシア急落。日経平均弱い。ドル円161円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC弱",
-     "published": "2026-12-11T14:54:02+00:00",
-     "stance": "bullish",
-     "stance_note": "空売り過多による踏み上げで底堅い展開が続く",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "信用倍率が1倍未満で空売りが大量に積み上がっており、ショートカバーによる踏み上げが機能している。",
-      "良好な需給背景があるため株価が下がりにくく、年末の損益通算最終日あたりまでは底堅さを維持しやすい。"
-     ],
-     "timestamp": "28:54",
-     "seconds": 1734,
      "confidence": "medium"
     }
    ],
@@ -946,216 +883,6 @@
     "exchange_name": "Tokyo",
     "market_open": false,
     "symbol": "4502.T",
-    "source": "yahoo",
-    "fetched_at": "2026-12-13T08:11:20.599378+00:00"
-   }
-  },
-  {
-   "key": "JP:3697",
-   "name": "シフト",
-   "name_en": "Shift",
-   "ticker": "3697",
-   "market": "JP",
-   "mentions": [
-    {
-     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-     "channel_name": "Sho's投資情報局",
-     "channel_short": "Sho",
-     "slot": 3,
-     "video_id": "DPDedGE4oW8",
-     "video_title": "12/11【半導体株ついに崩壊か‼】日本株危機的状況。NANDメモリー価格急落でキオクシア急落。日経平均弱い。ドル円161円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC弱",
-     "published": "2026-12-11T14:54:02+00:00",
-     "stance": "neutral",
-     "stance_note": "目標到達で利益確定を検討。RSI下割れに警戒",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "ボトムから株価が約9割急騰し、フィボナッチの361.8%戻しラインに到達したため一部利確すべき局面。",
-      "RSIの下ブレライン割り込みやMACDのデッドクロス形成の兆候が見られるため下落転換に注意が必要。"
-     ],
-     "timestamp": "24:01",
-     "seconds": 1441,
-     "confidence": "medium"
-    }
-   ],
-   "consensus": {
-    "bullish": 0,
-    "bearish": 0,
-    "neutral": 1
-   },
-   "voices": 1,
-   "split": false,
-   "last_mentioned": "2026-12-11T14:54:02+00:00",
-   "channel_ids": [
-    "UCK9Pl6bbWqMC_x7IDca2tIg"
-   ],
-   "price": {
-    "date": "2026-12-11",
-    "close": 1158.0,
-    "change_pct": -8.68,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
-    "volume": 5877000,
-    "volume_ratio": 1.34,
-    "rsi14": 51.2,
-    "rsi_zone": "中立",
-    "ma25": 1138.34,
-    "ma75": 1015.21,
-    "trend": "上昇基調",
-    "pos52": 83,
-    "spark": [
-     908.0,
-     1058.0,
-     1116.0,
-     1095.0,
-     1056.5,
-     1147.0,
-     1156.0,
-     1136.0,
-     1128.0,
-     1146.0,
-     1105.5,
-     1122.0,
-     1092.0,
-     1080.5,
-     1132.5,
-     1058.0,
-     1130.5,
-     1134.0,
-     1108.5,
-     1100.5,
-     1113.0,
-     1106.0,
-     1072.0,
-     1028.0,
-     1051.0,
-     1010.0,
-     1034.5,
-     1112.5,
-     1178.0,
-     1178.0,
-     1158.0,
-     1126.0,
-     1130.5,
-     1182.0,
-     1272.0,
-     1275.5,
-     1226.0,
-     1248.0,
-     1268.0,
-     1158.0
-    ],
-    "currency": "JPY",
-    "exchange_name": "Tokyo",
-    "market_open": false,
-    "symbol": "3697.T",
-    "source": "yahoo",
-    "fetched_at": "2026-12-13T08:11:20.599378+00:00"
-   }
-  },
-  {
-   "key": "JP:7261",
-   "name": "マツダ",
-   "name_en": "Mazda Motor",
-   "ticker": "7261",
-   "market": "JP",
-   "mentions": [
-    {
-     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-     "channel_name": "Sho's投資情報局",
-     "channel_short": "Sho",
-     "slot": 3,
-     "video_id": "DPDedGE4oW8",
-     "video_title": "12/11【半導体株ついに崩壊か‼】日本株危機的状況。NANDメモリー価格急落でキオクシア急落。日経平均弱い。ドル円161円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC弱",
-     "published": "2026-12-11T14:54:02+00:00",
-     "stance": "neutral",
-     "stance_note": "バンドウォーク途切れと損益通算通過を待つ",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "配当利回り5.49%と高水準だが、足元では下落方向へのバンドウォークが続いており焦って買う局面ではない。",
-      "狙うならば年末の損益通算最終日付近の投げ売りや、バンドウォーク終了後の底打ち確認が好ましい。"
-     ],
-     "timestamp": "1:23:55",
-     "seconds": 5035,
-     "confidence": "medium"
-    }
-   ],
-   "consensus": {
-    "bullish": 0,
-    "bearish": 0,
-    "neutral": 1
-   },
-   "voices": 1,
-   "split": false,
-   "last_mentioned": "2026-12-11T14:54:02+00:00",
-   "channel_ids": [
-    "UCK9Pl6bbWqMC_x7IDca2tIg"
-   ],
-   "price": {
-    "date": "2026-12-11",
-    "close": 1001.5,
-    "change_pct": -1.38,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
-    "volume": 8033100,
-    "volume_ratio": 1.07,
-    "rsi14": 33.1,
-    "rsi_zone": "中立",
-    "ma25": 1085.36,
-    "ma75": 1117.65,
-    "trend": "下降基調",
-    "pos52": 3,
-    "spark": [
-     1092.0,
-     1120.0,
-     1111.0,
-     1098.5,
-     1093.5,
-     1083.5,
-     1085.0,
-     1092.0,
-     1083.5,
-     1073.5,
-     1072.0,
-     1083.0,
-     1080.5,
-     1088.0,
-     1189.5,
-     1131.5,
-     1103.0,
-     1150.0,
-     1143.5,
-     1136.0,
-     1131.0,
-     1129.0,
-     1127.0,
-     1119.5,
-     1112.5,
-     1056.5,
-     1074.0,
-     1083.0,
-     1070.0,
-     1082.5,
-     1096.0,
-     1101.0,
-     1063.5,
-     1039.0,
-     1034.5,
-     1053.0,
-     1044.0,
-     1037.0,
-     1015.5,
-     1001.5
-    ],
-    "currency": "JPY",
-    "exchange_name": "Tokyo",
-    "market_open": false,
-    "symbol": "7261.T",
     "source": "yahoo",
     "fetched_at": "2026-12-13T08:11:20.599378+00:00"
    }
