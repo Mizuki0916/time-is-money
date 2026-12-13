@@ -1,6 +1,98 @@
 {
- "generated_at": "2026-12-12T15:55:29.567724+09:00",
+ "generated_at": "2026-12-13T17:12:18.428387+09:00",
  "videos": [
+  {
+   "video_id": "0mXFhKSQ1VI",
+   "title": "12/12【日経平均2249円大暴落‼半導体株急落続くか⁉️】海外投資家が日本株大量売却。キオクシア急落助かる⁉ドル円161円。米国株、ナスダック、ハイテク株急伸。仮想通貨BTC弱",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "published": "2026-12-12T03:00:01+00:00",
+   "overview": "日経平均株価の大暴落について、信用買い残の高止まりや海外投資家の現物売り、理論株価の下方修正などの下落サインに基づき、2018年同様の調整相場が再現していると解説。年末に向けて信用高値掴みの投げ売りが続くため、半導体株を中心に受給悪化銘柄への強い警戒を呼びかけています。一方で、信用需給が良好なバリュー株や高配当銘柄への二極化が進むと見込み、安易な飛び乗りを避けた慎重な立ち回りを推奨しています。",
+   "market_view": "空売り燃料が枯渇した状態で信用買残が高止まりしており、年末の損益通算に向かって信用買いの投げ売りが継続し、銘柄ごとの二極化が加速する見通し。",
+   "market": "JP",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "日経平均株価",
+     "ticker": "998407",
+     "stance": "bearish",
+     "timestamp": "00:00"
+    },
+    {
+     "name": "キオクシア",
+     "ticker": "285A",
+     "stance": "bearish",
+     "timestamp": "07:30"
+    },
+    {
+     "name": "東京エレクトロン",
+     "ticker": "8035",
+     "stance": "bearish",
+     "timestamp": "35:33"
+    },
+    {
+     "name": "オリエンタルランド",
+     "ticker": "4661",
+     "stance": "bullish",
+     "timestamp": "37:05"
+    },
+    {
+     "name": "武田薬品工業",
+     "ticker": "4502",
+     "stance": "bullish",
+     "timestamp": "37:07"
+    }
+   ]
+  },
+  {
+   "video_id": "DPDedGE4oW8",
+   "title": "12/11【半導体株ついに崩壊か‼】日本株危機的状況。NANDメモリー価格急落でキオクシア急落。日経平均弱い。ドル円161円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC弱",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "published": "2026-12-11T14:54:02+00:00",
+   "overview": "本動画では、事前予想通りに発生した半導体株の急落や日経平均の軟調な展開について解説されています。需給悪化を背景とした年末特有の投げ売り局面において、無理な飛びつき買いを避け「待つのも相場」とする守備重視の投資戦略を強調。個別銘柄の信用需給やテクニカル形状を分析し、年末の損益通算通過後の買い場探しに向けた注意点を説明しています。",
+   "market_view": "需給悪化を伴う年末の投げ売りにより日経平均や半導体株は弱い展開。損益通算が通過する年末最終盤までは焦らず静観するのが賢明。",
+   "market": "MIX",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "キオクシアホールディングス",
+     "ticker": "285A",
+     "stance": "bearish",
+     "timestamp": "10:20"
+    },
+    {
+     "name": "東京エレクトロン",
+     "ticker": "8035",
+     "stance": "bearish",
+     "timestamp": "04:39"
+    },
+    {
+     "name": "シフト",
+     "ticker": "3697",
+     "stance": "neutral",
+     "timestamp": "24:01"
+    },
+    {
+     "name": "オリエンタルランド",
+     "ticker": "4661",
+     "stance": "bullish",
+     "timestamp": "28:54"
+    },
+    {
+     "name": "マツダ",
+     "ticker": "7261",
+     "stance": "neutral",
+     "timestamp": "1:23:55"
+    }
+   ]
+  },
   {
    "video_id": "KL4VssnxX58",
    "title": "朝のザラ場らいぶ　12/11",
@@ -15,70 +107,6 @@
    "no_transcript": true,
    "skip_reason": "動画が非公開・削除・配信予定などで取得できません",
    "picks": []
-  },
-  {
-   "video_id": "GYiXdGpXXvU",
-   "title": "12/10【CPI発表。日本株動くぞ‼】半導体株ついに崩壊か‼NANDメモリー価格急落でキオクシア急落。日経平均弱い。ドル円161円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC弱",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "published": "2026-12-10T14:45:28+00:00",
-   "overview": "米国CPI発表に合わせて行われたライブ配信で、インフレデータの分析と日米株式市場の見通しが解説されました。CPIは市場予想通りの結果となりインフレ高止まり懸念から米国短期金利が上昇、先物やハイテク株は軟調な動きを見せました。配信者は信用需給が悪化している半導体株への新規エントリーに強い警戒感を示し、需給が改善した任天堂や出遅れバリュー株を重視する一貫した投資スタンスを提示しています。",
-   "market_view": "CPI通過後も金利高止まりで米ハイテク先物が下落。日本株は先物主導の乱高下が続いており、年末に向けた信用損益通算売りや需給悪化銘柄の下押しに注意が必要です。",
-   "market": "MIX",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "キオクシアホールディングス",
-     "ticker": "285A",
-     "stance": "bearish",
-     "timestamp": "04:20"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "ticker": "9984",
-     "stance": "neutral",
-     "timestamp": "08:29"
-    },
-    {
-     "name": "野村マイクロ・サイエンス",
-     "ticker": "6254",
-     "stance": "neutral",
-     "timestamp": "11:34"
-    },
-    {
-     "name": "任天堂",
-     "ticker": "7974",
-     "stance": "bullish",
-     "timestamp": "12:23"
-    },
-    {
-     "name": "東京エレクトロン",
-     "ticker": "8035",
-     "stance": "bearish",
-     "timestamp": "18:28"
-    },
-    {
-     "name": "川崎重工業",
-     "ticker": "7012",
-     "stance": "neutral",
-     "timestamp": "22:05"
-    },
-    {
-     "name": "イビデン",
-     "ticker": "4062",
-     "stance": "bearish",
-     "timestamp": "1:21:31"
-    },
-    {
-     "name": "資生堂",
-     "ticker": "4911",
-     "stance": "neutral",
-     "timestamp": "1:14:40"
-    }
-   ]
   },
   {
    "video_id": "vNCbwnGIWIU",
@@ -117,46 +145,6 @@
      "ticker": "285A",
      "stance": "bearish",
      "timestamp": "10:11"
-    }
-   ]
-  },
-  {
-   "video_id": "keW3blhiKDk",
-   "title": "12/10【半導体株ついに崩壊か‼】日本株危機的状況。NANDメモリー価格急落でキオクシア急落。日経平均弱い。ドル円161円。米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC弱",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "published": "2026-12-10T03:34:28+00:00",
-   "overview": "FOMC通過後のタカ派姿勢や今晩のCPI発表を控えた警戒感から、日経平均は伸び悩み半導体株を中心に売りが優勢な展開となっています。NANDメモリーのスポット価格急落によりキオクシアなどが売られる一方で、米国ブラックフライデーが好調だった任天堂や、需給良好な資生堂・オリエンタルランドといった非AI・バリュー銘柄には資金が流入しており、年末に向けた相場の二極化が一段と進んでいます。",
-   "market_view": "FOMCのタカ派姿勢やCPI発表前の警戒から半導体株は戻り売りが重いが、好需給なバリュー銘柄への資金シフトによる二極化が進行している。",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "キオクシア",
-     "ticker": "285A",
-     "stance": "bearish",
-     "timestamp": "02:47"
-    },
-    {
-     "name": "任天堂",
-     "ticker": "7974",
-     "stance": "bullish",
-     "timestamp": "07:26"
-    },
-    {
-     "name": "オリエンタルランド",
-     "ticker": "4661",
-     "stance": "bullish",
-     "timestamp": "04:08"
-    },
-    {
-     "name": "資生堂",
-     "ticker": "4911",
-     "stance": "bullish",
-     "timestamp": "42:14"
     }
    ]
   },
