@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T22:26:41.593699+09:00",
+ "generated_at": "2026-12-14T10:40:35.773500+09:00",
  "videos": [
   {
    "video_id": "8Jnvfs31tiA",
@@ -15,6 +15,46 @@
    "no_transcript": true,
    "skip_reason": "この動画には字幕がありません",
    "picks": []
+  },
+  {
+   "video_id": "Lav-vJQcjH8",
+   "title": "2026年成績を語る",
+   "channel_id": "UCt7qqCkTFFRfKjXzwqUXq4g",
+   "channel_name": "ぺこ株",
+   "channel_short": "ぺこ",
+   "slot": 4,
+   "published": "2026-12-13T11:00:02+00:00",
+   "overview": "2026年の投資成績公表と今週の主な相場予定について解説した動画です。投資家自身の順張りルールに適合する買い銘柄が少ないため個別銘柄の買い推奨は見送り、2026年の確定利益が目標の1000万円を達成した実績を公表しました。特に貢献度の高かったアストロスケールでの成果を振り返るほか、今週予定されている国内外の重要イベントや注目決算・IPO銘柄を整理しています。",
+   "market_view": "現在の相場環境では、自身の順張り思考やトレンドフォロー型ルールに該当する銘柄が非常に少ないと見ています。",
+   "market": "MIX",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "アストロスケールホールディングス",
+     "ticker": "186A",
+     "stance": "bullish",
+     "timestamp": "01:36"
+    },
+    {
+     "name": "オラクル",
+     "ticker": "ORCL",
+     "stance": "neutral",
+     "timestamp": "02:25"
+    },
+    {
+     "name": "マイクロンテクノロジー",
+     "ticker": "MU",
+     "stance": "neutral",
+     "timestamp": "02:42"
+    },
+    {
+     "name": "神戸物産",
+     "ticker": "3038",
+     "stance": "neutral",
+     "timestamp": "03:15"
+    }
+   ]
   },
   {
    "video_id": "0mXFhKSQ1VI",
@@ -59,6 +99,82 @@
      "ticker": "4502",
      "stance": "bullish",
      "timestamp": "37:07"
+    }
+   ]
+  },
+  {
+   "video_id": "gGpzC1EKCTE",
+   "title": "【日経平均】 データセンター建設一時停止で暴落 下抜けリスク警戒 NVIDIA・サンディスク・キオクシア・アドバンテスト・東京エレクトロン・ソフトバンクグループ・ファーストリテイリング・リクルート・他",
+   "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
+   "channel_name": "Trader's Lab",
+   "channel_short": "TL",
+   "slot": 1,
+   "published": "2026-12-11T11:29:20+00:00",
+   "overview": "日経平均や米国主要指数は全面安となり、AI半導体株にとどまらず内需株まで売られる質の悪い下落トレンドが続いています。チャート上は下落のN波動が継続しており、週明け以降も11月の安値を試すリスクへの警戒が必要です。動画内では下げ基調を利用したヘッジ売りや様子見を推奨しており、初心者による安易な押し目買い(新規ロング)は厳禁としています。",
+   "market_view": "日経平均や米主要指数は明確な下落トレンドが継続しており、11月安値を試すリスクが高まっています。全般的に売り圧力が強いため安易なリバウンド狙いの買いは控え、様子見かヘッジ売りで対処すべき相場環境です。",
+   "market": "MIX",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "NVIDIA",
+     "ticker": "NVDA",
+     "stance": "bearish",
+     "timestamp": "25:01"
+    },
+    {
+     "name": "サンディスク",
+     "ticker": "SNDK",
+     "stance": "bearish",
+     "timestamp": "27:40"
+    },
+    {
+     "name": "キオクシアホールディングス",
+     "ticker": "285A",
+     "stance": "neutral",
+     "timestamp": "29:02"
+    },
+    {
+     "name": "アドバンテスト",
+     "ticker": "6857",
+     "stance": "bearish",
+     "timestamp": "31:52"
+    },
+    {
+     "name": "東京エレクトロン",
+     "ticker": "8035",
+     "stance": "bearish",
+     "timestamp": "33:00"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "ticker": "9984",
+     "stance": "neutral",
+     "timestamp": "34:20"
+    },
+    {
+     "name": "イビデン",
+     "ticker": "4062",
+     "stance": "bearish",
+     "timestamp": "35:05"
+    },
+    {
+     "name": "ファーストリテイリング",
+     "ticker": "9983",
+     "stance": "bearish",
+     "timestamp": "35:56"
+    },
+    {
+     "name": "ベイカレント",
+     "ticker": "6532",
+     "stance": "neutral",
+     "timestamp": "36:34"
+    },
+    {
+     "name": "リクルートホールディングス",
+     "ticker": "6098",
+     "stance": "bearish",
+     "timestamp": "36:46"
     }
    ]
   },
@@ -182,64 +298,6 @@
    ]
   },
   {
-   "video_id": "zGQ4crFl8G8",
-   "title": "【日経平均】朝の上昇失速 戻り売りの流れも継続 意識するのは〇〇 NVIDIA・サンディスク・キオクシア・アドバンテスト・東京エレクトロン・イビデン・ソフトバンクグループ",
-   "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-   "channel_name": "Trader's Lab",
-   "channel_short": "TL",
-   "slot": 1,
-   "published": "2026-12-07T11:00:20+00:00",
-   "overview": "日経平均や主要指数は朝方の上昇から失速し、戻り売りの流れと下げ基調が継続しています。今週はFOMCやCPIといった重要イベントを控える中、25日移動平均線が下向きで推移しており、テクニカル的にも下値を探る展開が警戒されます。NVIDIAや国内の主要半導体・ハイテク銘柄も足形が悪化しており、短期的な売り圧力に注意が必要な相場環境です。",
-   "market_view": "日経平均や米株主要指数は下落トレンド(下げ基調)を否定できておらず、イベント前後での下振れや戻り売りに警戒が必要です。",
-   "market": "MIX",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "NVIDIA",
-     "ticker": "NVDA",
-     "stance": "bearish",
-     "timestamp": "21:39"
-    },
-    {
-     "name": "サンディスク",
-     "ticker": "",
-     "stance": "bearish",
-     "timestamp": "23:42"
-    },
-    {
-     "name": "キオクシア",
-     "ticker": "285A",
-     "stance": "neutral",
-     "timestamp": "24:15"
-    },
-    {
-     "name": "アドバンテスト",
-     "ticker": "6857",
-     "stance": "bearish",
-     "timestamp": "26:18"
-    },
-    {
-     "name": "東京エレクトロン",
-     "ticker": "8035",
-     "stance": "bearish",
-     "timestamp": "27:31"
-    },
-    {
-     "name": "イビデン",
-     "ticker": "4062",
-     "stance": "bearish",
-     "timestamp": "28:33"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "ticker": "9984",
-     "stance": "bearish",
-     "timestamp": "29:32"
-    }
-   ]
-  },
-  {
    "video_id": "cKIf0B2OtPY",
    "title": "今週（12/7〜）専業が自信を持って買う1銘柄",
    "channel_id": "UCt7qqCkTFFRfKjXzwqUXq4g",
@@ -270,34 +328,6 @@
      "ticker": "NVDA",
      "stance": "bearish",
      "timestamp": "01:20"
-    }
-   ]
-  },
-  {
-   "video_id": "JVQFdJTyTEk",
-   "title": "今週（11/30〜）専業が自信を持って買う1銘柄",
-   "channel_id": "UCt7qqCkTFFRfKjXzwqUXq4g",
-   "channel_name": "ぺこ株",
-   "channel_short": "ぺこ",
-   "slot": 4,
-   "published": "2026-11-29T11:00:09+00:00",
-   "overview": "本動画では、エヌビディアに関する最新報道や日経平均の動向について触れた後、現在保有しているオービックの状況を振り返っています。メインの注目銘柄としてインターネットイニシアティブ(IIJ)を取り上げ、業績の推移や競合比較、エヌビディアの規制報道に伴う急落を背景とした今後のテクニカル的な買い場やリスク管理について詳しく解説しています。",
-   "market_view": "日経平均は半導体株に牽引されているものの、現在は積極的に動く相場ではなく、トレンドを見極めながら慎重に対応すべき局面と捉えています。",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "オービック",
-     "ticker": "4684",
-     "stance": "neutral",
-     "timestamp": "02:24"
-    },
-    {
-     "name": "インターネットイニシアティブ",
-     "ticker": "3774",
-     "stance": "bullish",
-     "timestamp": "02:56"
     }
    ]
   }

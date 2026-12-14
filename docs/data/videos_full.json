@@ -118,6 +118,190 @@
    ]
   },
   {
+   "video_id": "gGpzC1EKCTE",
+   "title": "【日経平均】 データセンター建設一時停止で暴落 下抜けリスク警戒 NVIDIA・サンディスク・キオクシア・アドバンテスト・東京エレクトロン・ソフトバンクグループ・ファーストリテイリング・リクルート・他",
+   "published": "2026-12-11T11:29:20+00:00",
+   "description": "※動画の趣旨は個人的主観の予測であり、値動きを保証するものではありません。\n　投資の判断は自己責任でお願いします。\n\nセミナーお申し込み\nhttps://www.sunward-t.co.jp/seminar/2026/12/19_2/index_k.html\n\nトレンド分析マスターコース\n「無料オンライン講座(全5回)」＆豪華特典プレゼント！\n【完全無料】→ https://www.fpo.jp/suzuki/\n\n◉トレンド分析の基礎おすすめ動画\n【永久保存版】初心者でもわかるダウ理論の使い方【前編】\nhttps://youtu.be/re9XBR2qcBw\n【永久保存版】初心者でもわかるダウ理論の使い方【後編】\nhttps://youtu.be/Z21W4VFSs9g\n【知らなきゃ勝てない】移動平均線で相場を読む最強の方法\nhttps://youtu.be/FfSX8hcRR2I\n【一",
+   "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
+   "channel_name": "Trader's Lab",
+   "channel_short": "TL",
+   "slot": 1,
+   "no_transcript": false,
+   "skip_reason": "",
+   "overview": "日経平均や米国主要指数は全面安となり、AI半導体株にとどまらず内需株まで売られる質の悪い下落トレンドが続いています。チャート上は下落のN波動が継続しており、週明け以降も11月の安値を試すリスクへの警戒が必要です。動画内では下げ基調を利用したヘッジ売りや様子見を推奨しており、初心者による安易な押し目買い(新規ロング)は厳禁としています。",
+   "market_view": "日経平均や米主要指数は明確な下落トレンドが継続しており、11月安値を試すリスクが高まっています。全般的に売り圧力が強いため安易なリバウンド狙いの買いは控え、様子見かヘッジ売りで対処すべき相場環境です。",
+   "market": "MIX",
+   "picks": [
+    {
+     "name": "NVIDIA",
+     "name_en": "NVIDIA Corporation",
+     "ticker": "NVDA",
+     "market": "US",
+     "stance": "bearish",
+     "stance_note": "復任による上昇分全戻しで下落リスク警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "史上最高値からの下落トレンドが継続しており、11月20日安値124ドル台が目前に迫る厳しい展開となっているため。",
+      "CEO復任による上昇分を全て吐き出しており、AI減速懸念という根本的な課題が解決していないため。"
+     ],
+     "timestamp": "25:01",
+     "confidence": "high"
+    },
+    {
+     "name": "サンディスク",
+     "name_en": "SanDisk",
+     "ticker": "SNDK",
+     "market": "US",
+     "stance": "bearish",
+     "stance_note": "25日線にタッチ後戻り売りで下げ基調継続",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "25日移動平均線にタッチしたところで戻り売りに押されており、明確な下げ基調が継続しているため。",
+      "直近高値を超えない限りは下落トレンドが継続し、直近安値を再度探る可能性が高いチャート形状なため。"
+     ],
+     "timestamp": "27:40",
+     "confidence": "medium"
+    },
+    {
+     "name": "キオクシアホールディングス",
+     "name_en": "Kioxia Holdings Corporation",
+     "ticker": "285A",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "下げ止まり傾向も25日線下回り上値重い",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "25日移動平均線を下回って上値の重さが目立ち、最高値からの下落N波動を解消できていないため。",
+      "直近高値を超えて上昇転換しない限りはレンジか下げ基調であり、地合い次第で安値探りの懸念があるため。"
+     ],
+     "timestamp": "29:02",
+     "confidence": "high"
+    },
+    {
+     "name": "アドバンテスト",
+     "name_en": "Advantest Corporation",
+     "ticker": "6857",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "全ての移動平均線を下回り11月安値接近",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "5日や25日などの主要な移動平均線を全て下回っており、下落圧力が強まる厳しいチャート形状なため。",
+      "11月安値水準が迫っており、ここを割り込むと3月安値の2万円付近まで調整が進むリスクがあるため。"
+     ],
+     "timestamp": "31:52",
+     "confidence": "high"
+    },
+    {
+     "name": "東京エレクトロン",
+     "name_en": "Tokyo Electron Limited",
+     "ticker": "8035",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "11月安値に迫り安値更新リーチの状態",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "11月初頭の安値7502円に迫っており、安値を更新しかねない非常に下落圧力が強い状態なため。",
+      "ギャップダウンでスタートした後に窓埋めも完了しておらず、調整の根深さが目立っているため。"
+     ],
+     "timestamp": "33:00",
+     "confidence": "high"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "name_en": "SoftBank Group Corp.",
+     "ticker": "9984",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "陽線で下げ渋るも根本的な下げ基調は不変",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "陽線を形成し若干の下げ渋り感は見せるものの、レンジ傾向の中で下落基調自体は否定できていないため。"
+     ],
+     "timestamp": "34:20",
+     "confidence": "medium"
+    },
+    {
+     "name": "イビデン",
+     "name_en": "Ibiden Co., Ltd.",
+     "ticker": "4062",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "25日線・直近安値を下回り下げ基調",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "25日線や5日移動平均線を下回り、直近安値も割れ込んで高値安値切り下げの悪い形状なため。"
+     ],
+     "timestamp": "35:05",
+     "confidence": "medium"
+    },
+    {
+     "name": "ファーストリテイリング",
+     "name_en": "Fast Retailing Co., Ltd.",
+     "ticker": "9983",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "11月からの上昇分を全て打ち消す大幅下落",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "11月からの上昇分を全打ち消しする大陰線となり、日経平均の下落寄与度首位として押し下げたため。",
+      "指数急落時に大きく売られており、半導体だけでなく内需寄与度上位銘柄にも崩れが発生しているため。"
+     ],
+     "timestamp": "35:56",
+     "confidence": "high"
+    },
+    {
+     "name": "ベイカレント",
+     "name_en": "BayCurrent Consulting, Inc.",
+     "ticker": "6532",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "一直線の上昇からの調整気味な展開",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "これまで一直線で上昇してきた反動により調整が入っているが、指数全体への影響度は限定的なため。"
+     ],
+     "timestamp": "36:34",
+     "confidence": "low"
+    },
+    {
+     "name": "リクルートホールディングス",
+     "name_en": "Recruit Holdings Co., Ltd.",
+     "ticker": "6098",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "直近安値を割り込み調整色が強まる",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "割れてはいけない直近の安値水準を明確に下回ってしまい、調整色が急速に強まっているため。",
+      "内需の主力銘柄としても売られており、半導体関連株とともに指数全体を下落させる要因となっているため。"
+     ],
+     "timestamp": "36:46",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
    "video_id": "r7Y8GaMsUv0",
    "title": "【日経平均】 戻り売りの流れ継続で上昇続かず FOMCで更に下落か？ NVIDIA・サンディスク・キオクシア・アドバンテスト・東京エレクトロン・ソフトバンクグループ・シンバイオ",
    "published": "2026-12-09T11:17:38+00:00",
@@ -269,142 +453,6 @@
    ]
   },
   {
-   "video_id": "zGQ4crFl8G8",
-   "title": "【日経平均】朝の上昇失速 戻り売りの流れも継続 意識するのは〇〇 NVIDIA・サンディスク・キオクシア・アドバンテスト・東京エレクトロン・イビデン・ソフトバンクグループ",
-   "published": "2026-12-07T11:00:20+00:00",
-   "description": "※動画の趣旨は個人的主観の予測であり、値動きを保証するものではありません。\n　投資の判断は自己責任でお願いします。\n\nセミナーお申し込み\nhttps://www.sunward-t.co.jp/seminar/2026/12/19_2/index_k.html\n\nトレンド分析マスターコース\n「無料オンライン講座(全5回)」＆豪華特典プレゼント！\n【完全無料】→ https://www.fpo.jp/suzuki/\n\n◉トレンド分析の基礎おすすめ動画\n【永久保存版】初心者でもわかるダウ理論の使い方【前編】\nhttps://youtu.be/re9XBR2qcBw\n【永久保存版】初心者でもわかるダウ理論の使い方【後編】\nhttps://youtu.be/Z21W4VFSs9g\n【知らなきゃ勝てない】移動平均線で相場を読む最強の方法\nhttps://youtu.be/FfSX8hcRR2I\n【一",
-   "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-   "channel_name": "Trader's Lab",
-   "channel_short": "TL",
-   "slot": 1,
-   "no_transcript": false,
-   "skip_reason": "",
-   "overview": "日経平均や主要指数は朝方の上昇から失速し、戻り売りの流れと下げ基調が継続しています。今週はFOMCやCPIといった重要イベントを控える中、25日移動平均線が下向きで推移しており、テクニカル的にも下値を探る展開が警戒されます。NVIDIAや国内の主要半導体・ハイテク銘柄も足形が悪化しており、短期的な売り圧力に注意が必要な相場環境です。",
-   "market_view": "日経平均や米株主要指数は下落トレンド(下げ基調)を否定できておらず、イベント前後での下振れや戻り売りに警戒が必要です。",
-   "market": "MIX",
-   "picks": [
-    {
-     "name": "NVIDIA",
-     "name_en": "NVIDIA",
-     "ticker": "NVDA",
-     "market": "US",
-     "stance": "bearish",
-     "stance_note": "決算報告延期報道などで急落し下げ基調継続",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "四半期報告書の提出延期報道やAI半導体の失速懸念から警戒感が強まり株価が急落しているため。",
-      "25日移動平均線ががっつり下向きで、ボリンジャーバンドのマイナス1シグマを下回る強い下落傾向にあるため。"
-     ],
-     "timestamp": "21:39",
-     "confidence": "high"
-    },
-    {
-     "name": "サンディスク",
-     "name_en": "SanDisk",
-     "ticker": "",
-     "market": "US",
-     "stance": "bearish",
-     "stance_note": "25日線に到達し戻り売りが意識される局面",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "株価が下向きの25日移動平均線にぴったり接触しており、戻り売りが出やすいテクニカル形状のため。",
-      "直近高値を超えられておらず、全般的な下げ基調の中での一時的な戻りの域を出ていないため。"
-     ],
-     "timestamp": "23:42",
-     "confidence": "medium"
-    },
-    {
-     "name": "キオクシア",
-     "name_en": "Kioxia Holdings",
-     "ticker": "285A",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "自社株買いで反発も上値重くデイトレ向け",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "自社株買い発表の好材料で上昇したものの、下向きの25日線やプラス1シグマが抵抗となり上値が重いため。",
-      "安値を割り込む勢いはないものの、明確な上昇転換ではなく短期的なレンジ相場の性質が強いため。"
-     ],
-     "timestamp": "24:15",
-     "confidence": "medium"
-    },
-    {
-     "name": "アドバンテスト",
-     "name_en": "Advantest",
-     "ticker": "6857",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "チャート悪化により窓埋め下落を警戒する局面",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "25日移動平均線が下向きで200日移動平均線も下回っており、テクニカル的に上値の重い形状なため。",
-      "直近安値を一時割り込んでおり、地合い悪化に伴い11月25日の窓埋め(2万6000円台)を目指すリスクがあるため。"
-     ],
-     "timestamp": "26:18",
-     "confidence": "high"
-    },
-    {
-     "name": "東京エレクトロン",
-     "name_en": "Tokyo Electron",
-     "ticker": "8035",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "連続陰線で25日線下向き、下げ基調が継続",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "窓埋め完了後も陰線が続いており、依然として売り圧力が強いチャート形状となっているため。",
-      "25日移動平均線が下向きのままであり、直近安値を下抜けると下げ基調の継続が確定してしまうため。"
-     ],
-     "timestamp": "27:31",
-     "confidence": "high"
-    },
-    {
-     "name": "イビデン",
-     "name_en": "Ibiden",
-     "ticker": "4062",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "2日連続大陰線で主要移動平均線を下回り軟調",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "2日連続の大陰線で安値引けし、5日線や25日移動平均線を下回る悪形状となっているため。",
-      "日経平均などの地合いが悪化した場合、25日につけた安値を目指して売り直される懸念があるため。"
-     ],
-     "timestamp": "28:33",
-     "confidence": "high"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "name_en": "SoftBank Group",
-     "ticker": "9984",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "長上髭大陰線を形成し下落トレンド継続",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "AI関連報道後の急変動で長い上髭を伴う大陰線を形成し、足形が大幅に悪化しているため。",
-      "25日移動平均線が下向きで推移しており、戻り売りが効いて直近安値を割れ込む可能性が高いため。"
-     ],
-     "timestamp": "29:32",
-     "confidence": "high"
-    }
-   ]
-  },
-  {
    "video_id": "KL4VssnxX58",
    "title": "朝のザラ場らいぶ　12/11",
    "published": "2026-12-10T22:36:44+00:00",
@@ -507,6 +555,88 @@
    ]
   },
   {
+   "video_id": "Lav-vJQcjH8",
+   "title": "2026年成績を語る",
+   "published": "2026-12-13T11:00:02+00:00",
+   "description": "noteでメンバーシップを開始しました。\n詳しくはリンクをご覧ください。\n\n【note】\nhttps://note.com/peco_kabu/membership\n\n【X】\nhttps://x.com/peco_kabu\n\n#投資 #株式投資 #株 #日本株 #nisa #日経平均 #NISA #米国株 #個別株",
+   "channel_id": "UCt7qqCkTFFRfKjXzwqUXq4g",
+   "channel_name": "ぺこ株",
+   "channel_short": "ぺこ",
+   "slot": 4,
+   "no_transcript": false,
+   "skip_reason": "",
+   "overview": "2026年の投資成績公表と今週の主な相場予定について解説した動画です。投資家自身の順張りルールに適合する買い銘柄が少ないため個別銘柄の買い推奨は見送り、2026年の確定利益が目標の1000万円を達成した実績を公表しました。特に貢献度の高かったアストロスケールでの成果を振り返るほか、今週予定されている国内外の重要イベントや注目決算・IPO銘柄を整理しています。",
+   "market_view": "現在の相場環境では、自身の順張り思考やトレンドフォロー型ルールに該当する銘柄が非常に少ないと見ています。",
+   "market": "MIX",
+   "picks": [
+    {
+     "name": "アストロスケールホールディングス",
+     "name_en": "Astroscale Holdings",
+     "ticker": "186A",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "2026年実績トップの主力獲得銘柄",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "1月からNote等で追い続けてきた銘柄であり2026年の個人的ナンバーワン銘柄となったため。",
+      "2026年の年間確定利益のうち3分の1以上にあたる450万円弱の利益をもたらしたため。"
+     ],
+     "timestamp": "01:36",
+     "confidence": "high"
+    },
+    {
+     "name": "オラクル",
+     "name_en": "Oracle",
+     "ticker": "ORCL",
+     "market": "US",
+     "stance": "neutral",
+     "stance_note": "今週海外の注目決算発表として言及",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "今週の海外注目イベントとして12月14日に四半期決算発表が予定されているため。"
+     ],
+     "timestamp": "02:25",
+     "confidence": "low"
+    },
+    {
+     "name": "マイクロンテクノロジー",
+     "name_en": "Micron Technology",
+     "ticker": "MU",
+     "market": "US",
+     "stance": "neutral",
+     "stance_note": "今週発表の米半導体重要決算として注目",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "米国相場の重要イベントとして12月17日に四半期決算発表が予定されているため。"
+     ],
+     "timestamp": "02:42",
+     "confidence": "low"
+    },
+    {
+     "name": "神戸物産",
+     "name_en": "Kobe Bussan",
+     "ticker": "3038",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "今週の国内注目決算発表銘柄",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "80社以上ある国内決算スケジュールの中で12月14日(月)に決算を迎える注目企業のため。"
+     ],
+     "timestamp": "03:15",
+     "confidence": "low"
+    }
+   ]
+  },
+  {
    "video_id": "cKIf0B2OtPY",
    "title": "今週（12/7〜）専業が自信を持って買う1銘柄",
    "published": "2026-12-06T11:00:39+00:00",
@@ -569,56 +699,6 @@
      ],
      "timestamp": "01:20",
      "confidence": "low"
-    }
-   ]
-  },
-  {
-   "video_id": "JVQFdJTyTEk",
-   "title": "今週（11/30〜）専業が自信を持って買う1銘柄",
-   "published": "2026-11-29T11:00:09+00:00",
-   "description": "今週、個人的に注目している個別銘柄を1銘柄に絞って解説します。\n個人的見解ですが投資戦略の参考にしてもらえたら幸いです。\n\n※パパッと見たい方は倍速設定をご使用ください.\n\n投資に絶対はありません。\n紹介銘柄が気になっても売買は自己責任でお願いいたします。\n\nnoteでメンバーシップを開始しました。\n詳しくはリンクをご覧ください。\n\n【note】\nhttps://note.com/peco_kabu/membership\n\n【X】\nhttps://x.com/peco_kabu\n\n#投資 #株式投資 #株 #日本株 #nisa #日経平均 #NISA #米国株 #個別株",
-   "channel_id": "UCt7qqCkTFFRfKjXzwqUXq4g",
-   "channel_name": "ぺこ株",
-   "channel_short": "ぺこ",
-   "slot": 4,
-   "no_transcript": false,
-   "skip_reason": "",
-   "overview": "本動画では、エヌビディアに関する最新報道や日経平均の動向について触れた後、現在保有しているオービックの状況を振り返っています。メインの注目銘柄としてインターネットイニシアティブ(IIJ)を取り上げ、業績の推移や競合比較、エヌビディアの規制報道に伴う急落を背景とした今後のテクニカル的な買い場やリスク管理について詳しく解説しています。",
-   "market_view": "日経平均は半導体株に牽引されているものの、現在は積極的に動く相場ではなく、トレンドを見極めながら慎重に対応すべき局面と捉えています。",
-   "market": "JP",
-   "picks": [
-    {
-     "name": "オービック",
-     "name_en": "Obic Co., Ltd.",
-     "ticker": "4684",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "約300円幅の上昇中で静観",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "保有中の銘柄であり、買値から300円弱上昇して好調を維持しているため、利確を視野に入れつつ静観している。"
-     ],
-     "timestamp": "02:24",
-     "confidence": "low"
-    },
-    {
-     "name": "インターネットイニシアティブ",
-     "name_en": "Internet Initiative Japan Inc.",
-     "ticker": "3774",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "悪材料による急落後の押し目を打診買い",
-     "target_price": "",
-     "entry": "3650円〜3728円付近(13週線・26週線あたり)",
-     "stop": "52週線あたり",
-     "reasons": [
-      "回線や運用保守などの継続収入が伸びており、第2四半期決算で通期業績の上方修正を発表するなど本業が堅調なため。",
-      "NVIDIAの東南アジア向け出荷停止報道による悪材料で下落しているが、長期的成長を損なうものではなく仕込みの好機と判断したため。"
-     ],
-     "timestamp": "02:56",
-     "confidence": "high"
     }
    ]
   }
