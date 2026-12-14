@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T10:40:35.773500+09:00",
+ "generated_at": "2026-12-14T10:44:37.529139+09:00",
  "videos": [
   {
    "video_id": "8Jnvfs31tiA",
@@ -179,57 +179,118 @@
    ]
   },
   {
-   "video_id": "KL4VssnxX58",
-   "title": "朝のザラ場らいぶ　12/11",
+   "video_id": "Low19wy5f8c",
+   "title": "今日のデイトレード振り返り（12/11日経暴落スタート相場）",
    "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
    "channel_name": "トレーダーTOMO",
    "channel_short": "TOMO",
    "slot": 2,
-   "published": "2026-12-10T22:36:44+00:00",
-   "overview": "",
-   "market_view": "",
-   "market": "",
-   "no_transcript": true,
-   "skip_reason": "動画が非公開・削除・配信予定などで取得できません",
-   "picks": []
-  },
-  {
-   "video_id": "vNCbwnGIWIU",
-   "title": "FOMC無事通過？・ブロードコム決算・NVIDIA報告書提出　株式テクニカルチャート分析",
-   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-   "channel_name": "トレーダーTOMO",
-   "channel_short": "TOMO",
-   "slot": 2,
-   "published": "2026-12-10T07:19:47+00:00",
-   "overview": "FOMCや日銀の利上げ見通しなどのマクロイベント通過後の市場動向を解説した動画です。日経平均はトレンドライン上の反発が弱く慎重な姿勢が求められる一方、米国半導体大手のブロードコムが好決算を発表し、エヌビディアはSEC書類を無事提出しました。個別株ではキオクシアなどの信用買い増加による需給悪化が懸念されており、丁寧な銘柄選定が推奨されています。",
-   "market_view": "日経平均はトレンドライン付近での反発が弱く崩れるリスクがあるため、高値を抜けるまでは焦らず慎重に見極める必要があります。",
-   "market": "MIX",
+   "published": "2026-12-11T11:00:26+00:00",
+   "overview": "大幅ギャップダウンとメジャーSQが重なった相場におけるデイトレードの実戦結果を振り返る動画です。アシックスやアドバンテスト、ソフトバンクグループ等の売買例を挙げ、節目のラインや板状況に応じたエントリー判断、根拠が崩れた際の迅速な損切りと利確の徹底について解説しています。また地合いが重い局面では無駄なエントリーを避ける重要性を強調しています。",
+   "market_view": "メジャーSQや先物安による大幅ギャップダウンでスタートし、後場にかけても買い上がりの勢いや出来高が乏しく上値の重い相場環境でした。",
+   "market": "JP",
    "no_transcript": false,
    "skip_reason": "",
    "picks": [
     {
-     "name": "日経平均株価",
-     "ticker": "N225",
+     "name": "アシックス",
+     "ticker": "7936",
      "stance": "neutral",
-     "timestamp": "05:22"
+     "timestamp": "01:05"
     },
     {
-     "name": "ブロードコム",
-     "ticker": "AVGO",
+     "name": "アドバンテスト",
+     "ticker": "6857",
      "stance": "bullish",
-     "timestamp": "03:07"
+     "timestamp": "02:09"
     },
     {
-     "name": "エヌビディア",
-     "ticker": "NVDA",
+     "name": "M&Aロイヤルアドバイザリー",
+     "ticker": "669A",
      "stance": "neutral",
-     "timestamp": "03:46"
+     "timestamp": "02:58"
     },
     {
-     "name": "キオクシアホールディングス",
+     "name": "ゼンショーホールディングス",
+     "ticker": "7550",
+     "stance": "neutral",
+     "timestamp": "04:03"
+    },
+    {
+     "name": "太陽誘電",
+     "ticker": "6976",
+     "stance": "neutral",
+     "timestamp": "04:34"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "ticker": "9984",
+     "stance": "neutral",
+     "timestamp": "05:07"
+    }
+   ]
+  },
+  {
+   "video_id": "YrOdR-AzzX4",
+   "title": "日経平均終値ー2249円　全面安・・・今日の活況銘柄を見てみる！（キオクシア・フジクラ・古河電工・太陽誘電・イビデン・東京エレクトロン・アドバンテストなど）株式テクニカルチャート分析",
+   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
+   "channel_name": "トレーダーTOMO",
+   "channel_short": "TOMO",
+   "slot": 2,
+   "published": "2026-12-11T07:40:14+00:00",
+   "overview": "日経平均が2,249円安の全面安となった相場環境について解説。米国のデータセンター建設一時停止ニュースや高止まりするCPIインフレ率、メジャーSQや週末に伴うポジション解消などが下落要因として挙げられています。主要活況銘柄のチャートや需給を分析し、日経平均をはじめ足型崩壊が目立つため無理なリバウンド狙いは控え、現金比率を高めつつ損切りラインの確認と資金管理の徹底を推奨しています。",
+   "market_view": "日経平均のチャート足型が崩れており早期の急回復は容易ではないため、無理なリバウンド狙いを避け足型回復まで現金比率を高めてポジション管理を徹底すべきとの見解。",
+   "market": "JP",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "キオクシア",
      "ticker": "285A",
+     "stance": "neutral",
+     "timestamp": "06:31"
+    },
+    {
+     "name": "フジクラ",
+     "ticker": "5803",
+     "stance": "neutral",
+     "timestamp": "08:06"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "ticker": "9984",
+     "stance": "bullish",
+     "timestamp": "08:38"
+    },
+    {
+     "name": "太陽誘電",
+     "ticker": "6976",
+     "stance": "neutral",
+     "timestamp": "09:24"
+    },
+    {
+     "name": "イビデン",
+     "ticker": "4062",
+     "stance": "neutral",
+     "timestamp": "09:55"
+    },
+    {
+     "name": "古河電気工業",
+     "ticker": "5801",
      "stance": "bearish",
-     "timestamp": "10:11"
+     "timestamp": "10:43"
+    },
+    {
+     "name": "東京エレクトロン",
+     "ticker": "8035",
+     "stance": "neutral",
+     "timestamp": "11:50"
+    },
+    {
+     "name": "アドバンテスト",
+     "ticker": "6857",
+     "stance": "bearish",
+     "timestamp": "13:09"
     }
    ]
   },
