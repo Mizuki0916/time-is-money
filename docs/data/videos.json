@@ -1,6 +1,128 @@
 {
- "generated_at": "2026-12-14T22:25:20.955525+09:00",
+ "generated_at": "2026-12-15T08:02:09.157042+09:00",
  "videos": [
+  {
+   "video_id": "xl9vdiEfFfw",
+   "title": "12/14【日本株投げ売り警戒‼️半導体株信用期日ついに来るぞ‼️】キオクシア上値重い。日経平均上昇でバリュー株も強い。ドル円161円。米国株、ナスダック、ハイテク株SQ荒れるか。仮想通貨BTC弱",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "published": "2026-12-14T14:05:28+00:00",
+   "overview": "年末に向けた信用投売り期日や損益通算に伴う売りの本格化に対する警戒感を解説した動画。半導体株をはじめとする主要銘柄について、信用改ざん・売りざんの推移などの需給動向や移動平均線・ボリンジャーバンドを用いたテクニカル分析を行い、飛びつき買いを避け焦らず押し目や投売り局面を狙う重要性を説いている。",
+   "market_view": "日経平均は上昇したものの全面高は一時的で、年末にかけて損益通算や信用期日売りの投げ売りが本格化する懸念があり、慎重な対応が求められる。",
+   "market": "JP",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "キオクシアホールディングス",
+     "ticker": "285A",
+     "stance": "bearish",
+     "timestamp": "06:41"
+    },
+    {
+     "name": "マツダ",
+     "ticker": "7261",
+     "stance": "neutral",
+     "timestamp": "05:17"
+    },
+    {
+     "name": "村田製作所",
+     "ticker": "6981",
+     "stance": "bearish",
+     "timestamp": "11:03"
+    },
+    {
+     "name": "アドバンテスト",
+     "ticker": "6857",
+     "stance": "neutral",
+     "timestamp": "17:10"
+    },
+    {
+     "name": "スクウェア・エニックス・ホールディングス",
+     "ticker": "9684",
+     "stance": "bullish",
+     "timestamp": "37:41"
+    },
+    {
+     "name": "フジクラ",
+     "ticker": "5803",
+     "stance": "bearish",
+     "timestamp": "40:19"
+    },
+    {
+     "name": "任天堂",
+     "ticker": "7974",
+     "stance": "neutral",
+     "timestamp": "48:52"
+    },
+    {
+     "name": "IHI",
+     "ticker": "7013",
+     "stance": "bearish",
+     "timestamp": "49:42"
+    }
+   ]
+  },
+  {
+   "video_id": "-tZJ46OZ_Wo",
+   "title": "【日経平均】 謎の急反発 下げ基調は変わらず 意識するのはこれNVIDIA・サンディスク・キオクシア・アドバンテスト・東京エレクトロン・フジクラ",
+   "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
+   "channel_name": "Trader's Lab",
+   "channel_short": "TL",
+   "slot": 1,
+   "published": "2026-12-14T11:00:23+00:00",
+   "overview": "日経平均は週明けに一時的な急反発を見せたものの、依然として25日移動平均線を下回る下落基調が継続していると解説。空売り比率や裁定買い残の高止まり、イベント控えによる上値の重さが指摘されています。個別銘柄でもNVIDIAやフジクラなど主力・AI関連株のテクニカル悪化が顕著であり、全体として戻り売り警戒の姿勢が示されています。",
+   "market_view": "日銀政策金利発表などのイベント通過待ちで短期はもみ合いやすいが、テクニカル的には下落トレンド継続中で戻り売り圧力が強い展開。",
+   "market": "MIX",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "日経平均",
+     "ticker": "998407",
+     "stance": "bearish",
+     "timestamp": "09:47"
+    },
+    {
+     "name": "NVIDIA",
+     "ticker": "NVDA",
+     "stance": "bearish",
+     "timestamp": "25:28"
+    },
+    {
+     "name": "サンディスク",
+     "ticker": "SNDK",
+     "stance": "bearish",
+     "timestamp": "26:50"
+    },
+    {
+     "name": "キオクシア",
+     "ticker": "285A",
+     "stance": "neutral",
+     "timestamp": "27:36"
+    },
+    {
+     "name": "アドバンテスト",
+     "ticker": "6857",
+     "stance": "bearish",
+     "timestamp": "30:03"
+    },
+    {
+     "name": "東京エレクトロン",
+     "ticker": "8035",
+     "stance": "bearish",
+     "timestamp": "30:48"
+    },
+    {
+     "name": "フジクラ",
+     "ticker": "5803",
+     "stance": "bearish",
+     "timestamp": "31:08"
+    }
+   ]
+  },
   {
    "video_id": "8Jnvfs31tiA",
    "title": "12/13【日経平均2249円大暴落‼半導体株急落続くか⁉️】海外投資家が日本株大量売却。キオクシア急落助かる⁉ドル円161円。米国株、ナスダック、ハイテク株急伸。仮想通貨BTC弱",
@@ -53,52 +175,6 @@
      "ticker": "3038",
      "stance": "neutral",
      "timestamp": "03:15"
-    }
-   ]
-  },
-  {
-   "video_id": "0mXFhKSQ1VI",
-   "title": "12/12【日経平均2249円大暴落‼半導体株急落続くか⁉️】海外投資家が日本株大量売却。キオクシア急落助かる⁉ドル円161円。米国株、ナスダック、ハイテク株急伸。仮想通貨BTC弱",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "published": "2026-12-12T03:00:01+00:00",
-   "overview": "日経平均株価の大暴落について、信用買い残の高止まりや海外投資家の現物売り、理論株価の下方修正などの下落サインに基づき、2018年同様の調整相場が再現していると解説。年末に向けて信用高値掴みの投げ売りが続くため、半導体株を中心に受給悪化銘柄への強い警戒を呼びかけています。一方で、信用需給が良好なバリュー株や高配当銘柄への二極化が進むと見込み、安易な飛び乗りを避けた慎重な立ち回りを推奨しています。",
-   "market_view": "空売り燃料が枯渇した状態で信用買残が高止まりしており、年末の損益通算に向かって信用買いの投げ売りが継続し、銘柄ごとの二極化が加速する見通し。",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "日経平均株価",
-     "ticker": "998407",
-     "stance": "bearish",
-     "timestamp": "00:00"
-    },
-    {
-     "name": "キオクシア",
-     "ticker": "285A",
-     "stance": "bearish",
-     "timestamp": "07:30"
-    },
-    {
-     "name": "東京エレクトロン",
-     "ticker": "8035",
-     "stance": "bearish",
-     "timestamp": "35:33"
-    },
-    {
-     "name": "オリエンタルランド",
-     "ticker": "4661",
-     "stance": "bullish",
-     "timestamp": "37:05"
-    },
-    {
-     "name": "武田薬品工業",
-     "ticker": "4502",
-     "stance": "bullish",
-     "timestamp": "37:07"
     }
    ]
   },
@@ -291,70 +367,6 @@
      "ticker": "6857",
      "stance": "bearish",
      "timestamp": "13:09"
-    }
-   ]
-  },
-  {
-   "video_id": "r7Y8GaMsUv0",
-   "title": "【日経平均】 戻り売りの流れ継続で上昇続かず FOMCで更に下落か？ NVIDIA・サンディスク・キオクシア・アドバンテスト・東京エレクトロン・ソフトバンクグループ・シンバイオ",
-   "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-   "channel_name": "Trader's Lab",
-   "channel_short": "TL",
-   "slot": 1,
-   "published": "2026-12-09T11:17:38+00:00",
-   "overview": "日経平均および主要な半導体・ハイテク関連銘柄のテクニカル分析を中心に解説された動画です。FOMCやCPI等のイベント前で下落トレンド(下げ基調)が継続しており、上昇はあくまで自律反発にとどまり戻り売り圧力に晒されやすい環境と指摘しています。全体的に警戒感が強い中、個別株では新薬の臨床進捗IRが好感されたシンバイオ製薬の短期的な値動きについても言及しています。",
-   "market_view": "FOMCやCPI通過前で下落トレンドが継続しており、自律反発が起きても戻り売りに押されやすく、安値更新リスクへの警戒が必要です。",
-   "market": "MIX",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "日経平均",
-     "ticker": "",
-     "stance": "bearish",
-     "timestamp": "02:58"
-    },
-    {
-     "name": "NVIDIA",
-     "ticker": "NVDA",
-     "stance": "bearish",
-     "timestamp": "26:14"
-    },
-    {
-     "name": "サンディスク",
-     "ticker": "",
-     "stance": "bearish",
-     "timestamp": "28:05"
-    },
-    {
-     "name": "キオクシア",
-     "ticker": "285A",
-     "stance": "bearish",
-     "timestamp": "28:43"
-    },
-    {
-     "name": "アドバンテスト",
-     "ticker": "6857",
-     "stance": "bearish",
-     "timestamp": "31:04"
-    },
-    {
-     "name": "東京エレクトロン",
-     "ticker": "8035",
-     "stance": "bearish",
-     "timestamp": "32:23"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "ticker": "9984",
-     "stance": "bearish",
-     "timestamp": "33:27"
-    },
-    {
-     "name": "シンバイオ",
-     "ticker": "4582",
-     "stance": "neutral",
-     "timestamp": "34:10"
     }
    ]
   },
