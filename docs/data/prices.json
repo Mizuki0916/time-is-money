@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T11:09:53.221891+00:00",
+ "updated_at": "2026-12-15T19:08:09.248296+00:00",
  "symbols": {
   "JP:1111": {
    "date": "2026-08-17",
@@ -1093,9 +1093,9 @@
    "date": "2026-12-14",
    "close": 86.2,
    "change_pct": 0.71,
-   "live": null,
-   "live_change_pct": null,
-   "live_time": null,
+   "live": 83.01,
+   "live_change_pct": -3.71,
+   "live_time": 1797361690,
    "volume": 101550100,
    "volume_ratio": 0.87,
    "rsi14": 39.4,
@@ -1148,10 +1148,10 @@
    ],
    "currency": "USD",
    "exchange_name": "NasdaqGS",
-   "market_open": false,
+   "market_open": true,
    "symbol": "SNDK",
    "source": "yahoo",
-   "fetched_at": "2026-12-15T11:09:53.221891+00:00"
+   "fetched_at": "2026-12-15T19:08:09.248296+00:00"
   },
   "JP:5985": {
    "date": "2026-09-25",
@@ -4165,9 +4165,9 @@
    "date": "2026-12-14",
    "close": 123.62,
    "change_pct": -3.07,
-   "live": null,
-   "live_change_pct": null,
-   "live_time": null,
+   "live": 120.36,
+   "live_change_pct": -2.64,
+   "live_time": 1797361688,
    "volume": 211739500,
    "volume_ratio": 0.59,
    "rsi14": 31.1,
@@ -4220,10 +4220,10 @@
    ],
    "currency": "USD",
    "exchange_name": "NasdaqGS",
-   "market_open": false,
+   "market_open": true,
    "symbol": "NVDA",
    "source": "yahoo",
-   "fetched_at": "2026-12-15T11:09:53.221891+00:00"
+   "fetched_at": "2026-12-15T19:08:09.248296+00:00"
   },
   "JP:593A": {
    "date": "2026-09-08",
@@ -6975,9 +6975,9 @@
    "date": "2026-12-14",
    "close": 739.65,
    "change_pct": -2.26,
-   "live": null,
-   "live_change_pct": null,
-   "live_time": null,
+   "live": 762.65,
+   "live_change_pct": 3.11,
+   "live_time": 1797361694,
    "volume": 41796200,
    "volume_ratio": 1.13,
    "rsi14": 50.1,
@@ -7030,10 +7030,10 @@
    ],
    "currency": "USD",
    "exchange_name": "NasdaqGS",
-   "market_open": false,
+   "market_open": true,
    "symbol": "MU",
    "source": "yahoo",
-   "fetched_at": "2026-12-15T11:09:53.221891+00:00"
+   "fetched_at": "2026-12-15T19:08:09.248296+00:00"
   },
   "US:ADBE": {
    "date": "2026-09-04",
@@ -8319,9 +8319,9 @@
    "date": "2026-12-14",
    "close": 98.6,
    "change_pct": 1.46,
-   "live": null,
-   "live_change_pct": null,
-   "live_time": null,
+   "live": 109.23,
+   "live_change_pct": 10.78,
+   "live_time": 1797361692,
    "volume": 67671100,
    "volume_ratio": 2.14,
    "rsi14": 39.1,
@@ -8374,10 +8374,10 @@
    ],
    "currency": "USD",
    "exchange_name": "NYSE",
-   "market_open": false,
+   "market_open": true,
    "symbol": "ORCL",
    "source": "yahoo",
-   "fetched_at": "2026-12-15T11:09:53.221891+00:00"
+   "fetched_at": "2026-12-15T19:08:09.248296+00:00"
   },
   "JP:1605": {
    "date": "2026-12-03",
