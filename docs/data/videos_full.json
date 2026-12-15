@@ -1,9 +1,9 @@
 {
  "videos": [
   {
-   "video_id": "xl9vdiEfFfw",
-   "title": "12/14【日本株投げ売り警戒‼️半導体株信用期日ついに来るぞ‼️】キオクシア上値重い。日経平均上昇でバリュー株も強い。ドル円161円。米国株、ナスダック、ハイテク株SQ荒れるか。仮想通貨BTC弱",
-   "published": "2026-12-14T14:05:28+00:00",
+   "video_id": "fkGR-35Pcio",
+   "title": "12/15【日本株空売り激減‼️半導体株投げ売り加速で日経平均再警戒。キオクシア暴落助からない⁉️ドル円161円。米国株、ナスダック、ハイテク株SQ荒れるか。仮想通貨BTC弱",
+   "published": "2026-12-15T14:16:37+00:00",
    "description": "◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n◆爆益戦略\n①https://youtu.be/oYvsDRcrXdw\n②https://youtu.be/GIkbz__uwn0\n③https",
    "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
    "channel_name": "Sho's投資情報局",
@@ -11,8 +11,8 @@
    "slot": 3,
    "no_transcript": false,
    "skip_reason": "",
-   "overview": "年末に向けた信用投売り期日や損益通算に伴う売りの本格化に対する警戒感を解説した動画。半導体株をはじめとする主要銘柄について、信用改ざん・売りざんの推移などの需給動向や移動平均線・ボリンジャーバンドを用いたテクニカル分析を行い、飛びつき買いを避け焦らず押し目や投売り局面を狙う重要性を説いている。",
-   "market_view": "日経平均は上昇したものの全面高は一時的で、年末にかけて損益通算や信用期日売りの投げ売りが本格化する懸念があり、慎重な対応が求められる。",
+   "overview": "本動画では、信用評価損益率の悪化や半導体株の投げ売り、空売り比率高水準下の寄り付きショートカバー後の急落など、年末特有の需給悪化に伴う相場環境が解説されています。ファンダメンタルズ以上に需給とテクニカル分析を重視するスタンスのもと、キオクシアや任天堂、東京エレクトロンといった個別銘柄のチャート形状や信用残高の動向について詳細な分析を行っています。",
+   "market_view": "信用評価損益率が-17%を超え空売り残高も減少しているため、年末にかけて個人投資家の投げ売りが出やすく、一時的な買い戻しが入っても持続しにくい警戒感の強い地合いが続いています。",
    "market": "JP",
    "picks": [
     {
@@ -21,98 +21,15 @@
      "ticker": "285A",
      "market": "JP",
      "stance": "bearish",
-     "stance_note": "自社株買い発表も信用増加で受給悪化し上値重い",
+     "stance_note": "信用買い残が過去最高水準で重い",
      "target_price": "",
      "entry": "",
      "stop": "",
      "reasons": [
-      "朝方にNAND等の価格下落ニュースが出たことや自社株買い発表にも拘らず売られるなど上値が重い展開となっている。",
-      "信用買残が約42万株増加する一方で空売りが減少しており、受給悪化が株価の下落圧力として働いている。"
+      "5日と25日移動平均線のデッドクロスが迫り信用倍率も高水準で、売りに押されやすいチャート形状。(46字)",
+      "分割後の信用買い残が最高水準に達しており受給が重く、年末に向け投げ売りが出やすい環境。(43字)"
      ],
-     "timestamp": "06:41",
-     "confidence": "medium"
-    },
-    {
-     "name": "マツダ",
-     "name_en": "Mazda Motor Corporation",
-     "ticker": "7261",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "バンドウォーク終了もパラボリック調整待ち",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "バンドウォーク終了に伴い下のラインから剥がれて約4%上昇したが、パラボリックが上に推移しており調整が必要。"
-     ],
-     "timestamp": "05:17",
-     "confidence": "medium"
-    },
-    {
-     "name": "村田製作所",
-     "name_en": "Murata Manufacturing Co., Ltd.",
-     "ticker": "6981",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "信用買残増加で受給悪化、6500円付近は戻り売り注意",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "制度信用倍率が8.67倍と受給が悪化しており、直近で買残が増加しているため戻り売りが出やすい状況にある。",
-      "過去に6500円付近で購入して捕まっている投資家が多く、戻りを試してもこの価格帯は戻り売りで上値が重い。"
-     ],
-     "timestamp": "11:03",
-     "confidence": "high"
-    },
-    {
-     "name": "アドバンテスト",
-     "name_en": "Advantest Corporation",
-     "ticker": "6857",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "デッドクロス形成によりしばらくレンジ推移を想定",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "75日移動平均線と100日移動平均線のデッドクロス形成により下落圧力がかかるか注視が必要な状態である。",
-      "ボリンジャーバンドの幅が縮小しており、しばらくはプラスマイナス2シグマの範囲内でのレンジ推移が予想される。"
-     ],
-     "timestamp": "17:10",
-     "confidence": "medium"
-    },
-    {
-     "name": "スクウェア・エニックス・ホールディングス",
-     "name_en": "SQUARE ENIX HOLDINGS CO., LTD.",
-     "ticker": "9684",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "信用倍率0.66倍と受給良好でショートカバー期待",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "信用倍率が0.66倍と買戻し圧力が強い好受給状況が続いており、ショートカバーにより底堅い推移が期待できる。"
-     ],
-     "timestamp": "37:41",
-     "confidence": "medium"
-    },
-    {
-     "name": "フジクラ",
-     "name_en": "Fujikura Ltd.",
-     "ticker": "5803",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "25日線修正後のダブルボトム形成に警戒",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "25日移動平均線までの修正が入ったものの、戻り売りが出やすくダブルボトムを形成するような下落に注意が必要。",
-      "10月以降に信用買残が増加しており、年末の損益通算や信用期日売りに伴う下落圧力が残っている。"
-     ],
-     "timestamp": "40:19",
+     "timestamp": "02:11",
      "confidence": "high"
     },
     {
@@ -120,51 +37,183 @@
      "name_en": "Nintendo Co., Ltd.",
      "ticker": "7974",
      "market": "JP",
-     "stance": "neutral",
-     "stance_note": "三角持ち合い形成中、MacDはデッドクロス",
+     "stance": "bullish",
+     "stance_note": "ゼルダ効果やSwitch2好調で長期期待",
      "target_price": "",
      "entry": "",
      "stop": "",
      "reasons": [
-      "株価は三角持ち合いの形状を形成しており、MacDがデッドクロスして下落トレンドを示しているため注意を要する。"
+      "Switch2の販売が世界的に順調な推移を見せており、ゼルダなどの限定版効果を含め好調が続く。(43字)",
+      "業績面で2月の決算に向けた上方修正期待があり、長期的なファンダメンタルズが非常に強力。(43字)"
      ],
-     "timestamp": "48:52",
+     "timestamp": "08:01",
+     "confidence": "high"
+    },
+    {
+     "name": "JX金属",
+     "name_en": "JX Advanced Metals Corporation",
+     "ticker": "5016",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "調整局面のダブルボトム形成を注視",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "上昇トレンド後の日柄調整が入っており、年末の需給悪化を受けてダブルボトムを試す動きになりやすい。(47字)"
+     ],
+     "timestamp": "12:52",
      "confidence": "medium"
     },
     {
-     "name": "IHI",
-     "name_en": "IHI Corporation",
-     "ticker": "7013",
+     "name": "三菱重工業",
+     "name_en": "Mitsubishi Heavy Industries, Ltd.",
+     "ticker": "7011",
      "market": "JP",
-     "stance": "bearish",
-     "stance_note": "受給悪化が継続し200日線付近で戻り売り警戒",
+     "stance": "neutral",
+     "stance_note": "フィボナッチライン維持で保ち合い",
      "target_price": "",
      "entry": "",
      "stop": "",
      "reasons": [
-      "信用倍率が13.53倍と受給が悪く、上昇しても200日移動平均線付近で利益確定売りが出やすいチャート形状である。"
+      "361.8%戻しラインを維持して横ばいで動いており、底打ちの可能性もあるが年末の需給に注意が必要。(47字)"
      ],
-     "timestamp": "49:42",
+     "timestamp": "15:03",
+     "confidence": "medium"
+    },
+    {
+     "name": "東京エレクトロン",
+     "name_en": "Tokyo Electron Limited",
+     "ticker": "8035",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "制度信用買い残が多く需給悪化",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "制度信用の買い残が非常に大きく受給が著しく崩れており、戻りの鈍い下落局面が展開している。(45字)",
+      "2018年と同様のダブルトップ形成後の下落パターンを辿っており、警戒が必要な形状である。(44字)"
+     ],
+     "timestamp": "20:21",
+     "confidence": "medium"
+    },
+    {
+     "name": "安川電機",
+     "name_en": "Yaskawa Electric Corporation",
+     "ticker": "6506",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "信用買い急増分の期日売りに注意",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "7月以降に急増した信用買い残の半年期日が到来するため、高値期日による売り圧力が出やすい。(44字)"
+     ],
+     "timestamp": "37:55",
+     "confidence": "medium"
+    },
+    {
+     "name": "東京海上ホールディングス",
+     "name_en": "Tokio Marine Holdings, Inc.",
+     "ticker": "8766",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "ダイバージエンス発動でバンドウォーク下落",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "日足がバンドウォークを伴う強烈な下落トレンドであり、下落方向へのモメンタムが強く働いている。(47字)",
+      "RSIとMACDのダイバージエンス効果が発動しており、テクニカル上の下落リスクが高い。(44字)"
+     ],
+     "timestamp": "46:51",
+     "confidence": "medium"
+    },
+    {
+     "name": "シフト",
+     "name_en": "SHIFT Inc.",
+     "ticker": "3697",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "ゴールデンクロス形成後の良好な形状",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "200日移動平均線と長期移動平均線のゴールデンクロスを形成し、綺麗な上昇を描いている。(44字)"
+     ],
+     "timestamp": "49:48",
+     "confidence": "medium"
+    },
+    {
+     "name": "JFEホールディングス",
+     "name_en": "JFE Holdings, Inc.",
+     "ticker": "5411",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "移動平均線の不規則なクロスのため静観",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "移動平均線のゴールデンクロスはあるものの線の並びが不規則で、力強い上昇トレンドへの発展は未知数。(48字)"
+     ],
+     "timestamp": "1:04:54",
      "confidence": "medium"
     }
    ]
   },
   {
-   "video_id": "8Jnvfs31tiA",
-   "title": "12/13【日経平均2249円大暴落‼半導体株急落続くか⁉️】海外投資家が日本株大量売却。キオクシア急落助かる⁉ドル円161円。米国株、ナスダック、ハイテク株急伸。仮想通貨BTC弱",
-   "published": "2026-12-13T12:18:44+00:00",
+   "video_id": "0X3S7IcW93c",
+   "title": "12/15【日本株空売り激減‼️半導体株投げ売り加速で日経平均再警戒。キオクシア暴落助からない⁉️ドル円161円。米国株、ナスダック、ハイテク株SQ荒れるか。仮想通貨BTC弱",
+   "published": "2026-12-15T09:15:01+00:00",
    "description": "◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n◆爆益戦略\n①https://youtu.be/oYvsDRcrXdw\n②https://youtu.be/GIkbz__uwn0\n③https",
    "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
    "channel_name": "Sho's投資情報局",
    "channel_short": "Sho",
    "slot": 3,
-   "no_transcript": true,
-   "skip_reason": "この動画には字幕がありません",
-   "attempts": 1,
-   "overview": "",
-   "market_view": "",
-   "market": "",
-   "picks": []
+   "no_transcript": false,
+   "skip_reason": "",
+   "overview": "日経平均株価は半導体株の投げ売りや需給悪化の影響を受け大幅下落しました。二市合計の信用売り残が8000億円を下回り上昇の燃料が枯渇する中、評価損益率の悪化や移動平均線のデッドクロスが下落圧力を強めています。解説者は2018年相場との類似性を指摘し、年末にかけて損益通算や信用期日に伴うさらなる投げ売りに警戒を促しています。",
+   "market_view": "信用買い残が膨らむ一方で売り残が激減しており、年末にかけて半導体株を中心に損益通算や期日到来に伴う投げ売りが出やすい地合いとなっています。",
+   "market": "JP",
+   "picks": [
+    {
+     "name": "日経平均株価",
+     "name_en": "Nikkei 225",
+     "ticker": "N225",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "需給悪化やデッドクロスで下落警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "二市合計の信用売り残が8000億円を下回り信用買い残が約5.5兆円に達するなど需給が大幅に悪化し上昇の燃料が枯渇しているため。",
+      "200日移動平均線と主要移動平均線の断続的なデッドクロス形成や2018年相場との類似性から年末に向けた下落圧力が懸念されるため。"
+     ],
+     "timestamp": "01:03",
+     "confidence": "high"
+    },
+    {
+     "name": "キオクシアホールディングス",
+     "name_en": "Kioxia Holdings Corporation",
+     "ticker": "285A",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "信用期日と損益通算の投げ売り警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "寄り付きプラスから投げ売られており6月の信用買いの半年期日と年末の損益通算売りが重なることで投げ売りが出やすい環境にあるため。"
+     ],
+     "timestamp": "34:12",
+     "confidence": "medium"
+    }
+   ]
   },
   {
    "video_id": "-tZJ46OZ_Wo",
