@@ -1,49 +1,95 @@
 {
- "generated_at": "2026-12-18T06:19:51.982322+09:00",
+ "generated_at": "2026-12-18T06:29:58.759065+09:00",
  "videos": [
   {
-   "video_id": "8bEOSPW1jws",
-   "title": "12/16【日本株木っ端微塵‼️半導体株また騙し上げ⁉️】日経平均年末確定⁉️でバリュー株も安い。キオクシア往復ビンタ。ドル円161円。米国株、ナスダック、ハイテク株荒れる。仮想通貨BTC弱",
+   "video_id": "bGUX_ofzGd8",
+   "title": "12/17【日本株ついに急騰開始か⁉半導体株急騰で日経平均大幅高‼️】海外勢は日本株大量売却。キオクシア急騰。ドル円162円。米国株、ナスダック、ハイテク株急伸。仮想通貨BTC弱",
    "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
    "channel_name": "Sho's投資情報局",
    "channel_short": "Sho",
    "slot": 3,
-   "published": "2026-12-16T14:38:20+00:00",
-   "overview": "日経平均は前場の暴落からショートカバーを巻き込んで急反発したものの、年末特有の損益通算売りや需給悪化により半導体株やバリュー株全体で不安定な値動きが続いています。Sho氏は、安易な高値掴みを避けつつ、年末の投げ売りが一巡した優良銘柄を段階的に仕込む中長期戦略を推奨。個別ではソフトバンクグループやキオクシア、東京エレクトロンなどのテクニカル形状や需給動向を細かく分析・解説しています。",
-   "market_view": "前場の投げ売りから空売り比率高止まりに伴うショートカバーで急反発したが、依然として需給悪化や年末の損益通算売りが続いており、本格反転には警戒が必要。",
+   "published": "2026-12-17T14:11:27+00:00",
+   "overview": "日経平均が急騰する中、単なる半導体株高にとどまらず年末に向けて投げ売られていた出遅れ銘柄全般に急反発の動き(フライング上げ)が入った相場環境を解説。配信者自身もRSIの上値ライン抜けといったテクニカル初動サインを確認して買いを入れたことを明かし、米マイクロンの決算や今後の地合いを注視する姿勢を示している。",
+   "market_view": "半導体株のみならず年末にかけて売られていた投げ売り銘柄全般に買い戻しが入っているが、フライング上げの可能性や米マイクロンの決算による乱高下には引き続き警戒が必要である。",
    "market": "JP",
    "no_transcript": false,
    "skip_reason": "",
    "picks": [
     {
-     "name": "ソフトバンクグループ",
-     "ticker": "9984",
-     "stance": "neutral",
-     "timestamp": "10:37"
-    },
-    {
-     "name": "キオクシアホールディングス",
-     "ticker": "285A",
-     "stance": "bearish",
-     "timestamp": "07:46"
-    },
-    {
-     "name": "東京エレクトロン",
-     "ticker": "8035",
-     "stance": "neutral",
-     "timestamp": "15:52"
+     "name": "野村マイクロ・サイエンス",
+     "ticker": "6254",
+     "stance": "bullish",
+     "timestamp": "10:17"
     },
     {
      "name": "フジクラ",
      "ticker": "5803",
-     "stance": "bearish",
-     "timestamp": "20:04"
+     "stance": "bullish",
+     "timestamp": "11:23"
     },
     {
-     "name": "任天堂",
-     "ticker": "7974",
+     "name": "キオクシアホールディングス",
+     "ticker": "285A",
+     "stance": "neutral",
+     "timestamp": "14:50"
+    },
+    {
+     "name": "古河電気工業",
+     "ticker": "5801",
      "stance": "bullish",
-     "timestamp": "24:30"
+     "timestamp": "28:52"
+    },
+    {
+     "name": "イビデン",
+     "ticker": "4062",
+     "stance": "bullish",
+     "timestamp": "34:58"
+    },
+    {
+     "name": "マツダ",
+     "ticker": "7261",
+     "stance": "neutral",
+     "timestamp": "13:30"
+    }
+   ]
+  },
+  {
+   "video_id": "WqmpY8s7iTg",
+   "title": "12/17【日本株ついに急騰開始か⁉半導体株急騰で日経平均大幅高‼️】海外勢は日本株大量売却。キオクシア急騰。ドル円162円。米国株、ナスダック、ハイテク株急伸。仮想通貨BTC弱",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "published": "2026-12-17T09:15:01+00:00",
+   "overview": "日経平均株価が1732円高と大幅に急反発する中、9時半から10時台の下げ渋りを確認して新規にポジションを取った状況を解説しています。一方で、信用の空売り燃料の枯渇や評価損益率の悪化、海外投資家の日本株売り越しなど、10月からの暴落条件は完全には解消されていません。マイクロン決算や年末特有の投げ売り需要も控える中、今回の反発がフライング上げである可能性も考慮し、キャッシュ余力を残した慎重な立ち回りが求められています。",
+   "market_view": "日経平均はPER15倍台を回復し急反発したものの、空売り残高の不足からショートカバーの持続性には懸念が残ります。PER16倍ラインが強固な上値抵抗となるほか、海外勢の売り越しや年末の損益通算売りを踏まえると、年明けにかけて乱高下への警戒が必要です。",
+   "market": "MIX",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "日経平均株価",
+     "ticker": "",
+     "stance": "neutral",
+     "timestamp": "01:20"
+    },
+    {
+     "name": "キオクシア",
+     "ticker": "285A",
+     "stance": "neutral",
+     "timestamp": "32:30"
+    },
+    {
+     "name": "アドバンテスト",
+     "ticker": "6857",
+     "stance": "neutral",
+     "timestamp": "31:39"
+    },
+    {
+     "name": "イビデン",
+     "ticker": "6920",
+     "stance": "neutral",
+     "timestamp": "33:20"
     }
    ]
   },
@@ -61,76 +107,6 @@
    "no_transcript": true,
    "skip_reason": "この動画には字幕がありません",
    "picks": []
-  },
-  {
-   "video_id": "fkGR-35Pcio",
-   "title": "12/15【日本株空売り激減‼️半導体株投げ売り加速で日経平均再警戒。キオクシア暴落助からない⁉️ドル円161円。米国株、ナスダック、ハイテク株SQ荒れるか。仮想通貨BTC弱",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "published": "2026-12-15T14:16:37+00:00",
-   "overview": "本動画では、信用評価損益率の悪化や半導体株の投げ売り、空売り比率高水準下の寄り付きショートカバー後の急落など、年末特有の需給悪化に伴う相場環境が解説されています。ファンダメンタルズ以上に需給とテクニカル分析を重視するスタンスのもと、キオクシアや任天堂、東京エレクトロンといった個別銘柄のチャート形状や信用残高の動向について詳細な分析を行っています。",
-   "market_view": "信用評価損益率が-17%を超え空売り残高も減少しているため、年末にかけて個人投資家の投げ売りが出やすく、一時的な買い戻しが入っても持続しにくい警戒感の強い地合いが続いています。",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "キオクシアホールディングス",
-     "ticker": "285A",
-     "stance": "bearish",
-     "timestamp": "02:11"
-    },
-    {
-     "name": "任天堂",
-     "ticker": "7974",
-     "stance": "bullish",
-     "timestamp": "08:01"
-    },
-    {
-     "name": "JX金属",
-     "ticker": "5016",
-     "stance": "neutral",
-     "timestamp": "12:52"
-    },
-    {
-     "name": "三菱重工業",
-     "ticker": "7011",
-     "stance": "neutral",
-     "timestamp": "15:03"
-    },
-    {
-     "name": "東京エレクトロン",
-     "ticker": "8035",
-     "stance": "bearish",
-     "timestamp": "20:21"
-    },
-    {
-     "name": "安川電機",
-     "ticker": "6506",
-     "stance": "bearish",
-     "timestamp": "37:55"
-    },
-    {
-     "name": "東京海上ホールディングス",
-     "ticker": "8766",
-     "stance": "bearish",
-     "timestamp": "46:51"
-    },
-    {
-     "name": "シフト",
-     "ticker": "3697",
-     "stance": "bullish",
-     "timestamp": "49:48"
-    },
-    {
-     "name": "JFEホールディングス",
-     "ticker": "5411",
-     "stance": "neutral",
-     "timestamp": "1:04:54"
-    }
-   ]
   },
   {
    "video_id": "-tZJ46OZ_Wo",
