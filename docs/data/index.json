@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T03:49:17.317120+09:00",
+ "generated_at": "2026-12-18T06:18:45.280094+09:00",
  "channels": [
   {
    "id": "UCsaeHha7ai_NNX8or8Jyb-g",
@@ -7,7 +7,7 @@
    "short": "TL",
    "slot": 1,
    "video_count": 2,
-   "latest": "2026-12-14T11:00:23+00:00"
+   "latest": "2026-12-16T11:16:37+00:00"
   },
   {
    "id": "UCdQdRRLoajrt-5TEaAxslxA",
@@ -23,7 +23,7 @@
    "short": "Sho",
    "slot": 3,
    "video_count": 2,
-   "latest": "2026-12-15T14:16:37+00:00"
+   "latest": "2026-12-16T14:38:20+00:00"
   },
   {
    "id": "UCt7qqCkTFFRfKjXzwqUXq4g",
@@ -35,12 +35,12 @@
   }
  ],
  "stats": {
-  "stocks": 30,
-  "videos": 8,
-  "videos_this_week": 7,
+  "stocks": 27,
+  "videos": 7,
+  "videos_this_week": 6,
   "bullish_lead": 5,
   "split": 1,
-  "skipped": 0
+  "skipped": 1
  },
  "stocks": [
   {
@@ -50,6 +50,27 @@
    "ticker": "285A",
    "market": "JP",
    "mentions": [
+    {
+     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+     "channel_name": "Sho's投資情報局",
+     "channel_short": "Sho",
+     "slot": 3,
+     "video_id": "8bEOSPW1jws",
+     "video_title": "12/16【日本株木っ端微塵‼️半導体株また騙し上げ⁉️】日経平均年末確定⁉️でバリュー株も安い。キオクシア往復ビンタ。ドル円161円。米国株、ナスダック、ハイテク株荒れる。仮想通貨BTC弱",
+     "published": "2026-12-16T14:38:20+00:00",
+     "stance": "bearish",
+     "stance_note": "損益通算の投げ売りが継続し荒い値動きが続く警戒感",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "乱高下を繰り返しプラス圏からプラス0.5%程度まで押し戻されるなど機関投資家の売り崩しが疑われるため。",
+      "信用評価損益率の悪化や年末特有の損益通算売りがギリギリまで続く懸念があり安易な買いは危険なため。"
+     ],
+     "timestamp": "07:46",
+     "seconds": 466,
+     "confidence": "high"
+    },
     {
      "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
      "channel_name": "Sho's投資情報局",
@@ -72,26 +93,6 @@
      "confidence": "high"
     },
     {
-     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-     "channel_name": "Sho's投資情報局",
-     "channel_short": "Sho",
-     "slot": 3,
-     "video_id": "0X3S7IcW93c",
-     "video_title": "12/15【日本株空売り激減‼️半導体株投げ売り加速で日経平均再警戒。キオクシア暴落助からない⁉️ドル円161円。米国株、ナスダック、ハイテク株SQ荒れるか。仮想通貨BTC弱",
-     "published": "2026-12-15T09:15:01+00:00",
-     "stance": "bearish",
-     "stance_note": "信用期日と損益通算の投げ売り警戒",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "寄り付きプラスから投げ売られており6月の信用買いの半年期日と年末の損益通算売りが重なることで投げ売りが出やすい環境にあるため。"
-     ],
-     "timestamp": "34:12",
-     "seconds": 2052,
-     "confidence": "medium"
-    },
-    {
      "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
      "channel_name": "Trader's Lab",
      "channel_short": "TL",
@@ -110,27 +111,6 @@
      ],
      "timestamp": "27:36",
      "seconds": 1656,
-     "confidence": "high"
-    },
-    {
-     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-     "channel_name": "Trader's Lab",
-     "channel_short": "TL",
-     "slot": 1,
-     "video_id": "gGpzC1EKCTE",
-     "video_title": "【日経平均】 データセンター建設一時停止で暴落 下抜けリスク警戒 NVIDIA・サンディスク・キオクシア・アドバンテスト・東京エレクトロン・ソフトバンクグループ・ファーストリテイリング・リクルート・他",
-     "published": "2026-12-11T11:29:20+00:00",
-     "stance": "neutral",
-     "stance_note": "下げ止まり傾向も25日線下回り上値重い",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "25日移動平均線を下回って上値の重さが目立ち、最高値からの下落N波動を解消できていないため。",
-      "直近高値を超えて上昇転換しない限りはレンジか下げ基調であり、地合い次第で安値探りの懸念があるため。"
-     ],
-     "timestamp": "29:02",
-     "seconds": 1742,
      "confidence": "high"
     },
     {
@@ -162,7 +142,7 @@
    },
    "voices": 3,
    "split": false,
-   "last_mentioned": "2026-12-15T14:16:37+00:00",
+   "last_mentioned": "2026-12-16T14:38:20+00:00",
    "channel_ids": [
     "UCK9Pl6bbWqMC_x7IDca2tIg",
     "UCdQdRRLoajrt-5TEaAxslxA",
@@ -230,7 +210,7 @@
     "market_open": false,
     "symbol": "285A.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-17T18:49:17.323829+00:00"
+    "fetched_at": "2026-12-17T21:18:45.354267+00:00"
    }
   },
   {
@@ -240,6 +220,27 @@
    "ticker": "8035",
    "market": "JP",
    "mentions": [
+    {
+     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+     "channel_name": "Sho's投資情報局",
+     "channel_short": "Sho",
+     "slot": 3,
+     "video_id": "8bEOSPW1jws",
+     "video_title": "12/16【日本株木っ端微塵‼️半導体株また騙し上げ⁉️】日経平均年末確定⁉️でバリュー株も安い。キオクシア往復ビンタ。ドル円161円。米国株、ナスダック、ハイテク株荒れる。仮想通貨BTC弱",
+     "published": "2026-12-16T14:38:20+00:00",
+     "stance": "neutral",
+     "stance_note": "MACDのGC兆候があるもテクニカルの上下抜けを見極める局面",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "株価上昇とともにRSIの下値ラインが切り上がりMACDがゴールデンクロスを組みそうな形状をしているため。",
+      "信用買いが約500万株残っておりトレンドの上下どちらへの離脱か見極めが必要な段階であるため。"
+     ],
+     "timestamp": "15:52",
+     "seconds": 952,
+     "confidence": "medium"
+    },
     {
      "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
      "channel_name": "Sho's投資情報局",
@@ -282,27 +283,6 @@
      "confidence": "medium"
     },
     {
-     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-     "channel_name": "Trader's Lab",
-     "channel_short": "TL",
-     "slot": 1,
-     "video_id": "gGpzC1EKCTE",
-     "video_title": "【日経平均】 データセンター建設一時停止で暴落 下抜けリスク警戒 NVIDIA・サンディスク・キオクシア・アドバンテスト・東京エレクトロン・ソフトバンクグループ・ファーストリテイリング・リクルート・他",
-     "published": "2026-12-11T11:29:20+00:00",
-     "stance": "bearish",
-     "stance_note": "11月安値に迫り安値更新リーチの状態",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "11月初頭の安値7502円に迫っており、安値を更新しかねない非常に下落圧力が強い状態なため。",
-      "ギャップダウンでスタートした後に窓埋めも完了しておらず、調整の根深さが目立っているため。"
-     ],
-     "timestamp": "33:00",
-     "seconds": 1980,
-     "confidence": "high"
-    },
-    {
      "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
      "channel_name": "トレーダーTOMO",
      "channel_short": "TOMO",
@@ -326,12 +306,12 @@
    ],
    "consensus": {
     "bullish": 0,
-    "bearish": 2,
-    "neutral": 1
+    "bearish": 1,
+    "neutral": 2
    },
    "voices": 3,
    "split": false,
-   "last_mentioned": "2026-12-15T14:16:37+00:00",
+   "last_mentioned": "2026-12-16T14:38:20+00:00",
    "channel_ids": [
     "UCK9Pl6bbWqMC_x7IDca2tIg",
     "UCdQdRRLoajrt-5TEaAxslxA",
@@ -399,14 +379,14 @@
     "market_open": false,
     "symbol": "8035.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-17T18:49:17.323829+00:00"
+    "fetched_at": "2026-12-17T21:18:45.354267+00:00"
    }
   },
   {
-   "key": "IDX:^N225",
-   "name": "日経平均",
-   "name_en": "Nikkei 225",
-   "ticker": "N225",
+   "key": "JP:5803",
+   "name": "フジクラ",
+   "name_en": "Fujikura Ltd.",
+   "ticker": "5803",
    "market": "JP",
    "mentions": [
     {
@@ -414,21 +394,21 @@
      "channel_name": "Sho's投資情報局",
      "channel_short": "Sho",
      "slot": 3,
-     "video_id": "0X3S7IcW93c",
-     "video_title": "12/15【日本株空売り激減‼️半導体株投げ売り加速で日経平均再警戒。キオクシア暴落助からない⁉️ドル円161円。米国株、ナスダック、ハイテク株SQ荒れるか。仮想通貨BTC弱",
-     "published": "2026-12-15T09:15:01+00:00",
+     "video_id": "8bEOSPW1jws",
+     "video_title": "12/16【日本株木っ端微塵‼️半導体株また騙し上げ⁉️】日経平均年末確定⁉️でバリュー株も安い。キオクシア往復ビンタ。ドル円161円。米国株、ナスダック、ハイテク株荒れる。仮想通貨BTC弱",
+     "published": "2026-12-16T14:38:20+00:00",
      "stance": "bearish",
-     "stance_note": "需給悪化やデッドクロスで下落警戒",
+     "stance_note": "信用倍率が高止まりしておりレンジ下抜けの急落リスクに警戒",
      "target_price": "",
      "entry": "",
      "stop": "",
      "reasons": [
-      "二市合計の信用売り残が8000億円を下回り信用買い残が約5.5兆円に達するなど需給が大幅に悪化し上昇の燃料が枯渇しているため。",
-      "200日移動平均線と主要移動平均線の断続的なデッドクロス形成や2018年相場との類似性から年末に向けた下落圧力が懸念されるため。"
+      "信用買い残が約1700万株と高水準で信用倍率22.03倍と戻り売り圧力が非常に重い状態にあるため。",
+      "下値レンジでの保ち合いから突如大きく下に崩れるパターンのチャート形状に警戒が必要なため。"
      ],
-     "timestamp": "01:03",
-     "seconds": 63,
-     "confidence": "high"
+     "timestamp": "20:04",
+     "seconds": 1204,
+     "confidence": "medium"
     },
     {
      "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
@@ -439,94 +419,264 @@
      "video_title": "【日経平均】 謎の急反発 下げ基調は変わらず 意識するのはこれNVIDIA・サンディスク・キオクシア・アドバンテスト・東京エレクトロン・フジクラ",
      "published": "2026-12-14T11:00:23+00:00",
      "stance": "bearish",
-     "stance_note": "下落N波動形成で戻り売り優勢の展開",
+     "stance_note": "11月安値割れで下落圧力非常に強い",
      "target_price": "",
      "entry": "",
      "stop": "",
      "reasons": [
-      "先物ベースで直近高値からの下落N波動を形成しており、一時的な上昇も戻りの範囲内で下げ基調は変化していないため。",
-      "空売り比率が40%超で高止まりしており、裁定買い残も3兆2000億円と高水準なため解消売りに伴う下落リスクが存在する。"
+      "11月につけた安値を割り込んでおり、25日移動平均線も下向きで強烈な戻り売りに押されやすい厳しいチャート形状なため。",
+      "出来高のボリュームゾーンが1100円〜1200円台と遥か下方に位置するため、現在の2000円台で買えるテクニカル的根拠がない。"
      ],
-     "timestamp": "09:47",
-     "seconds": 587,
+     "timestamp": "31:08",
+     "seconds": 1868,
      "confidence": "high"
+    },
+    {
+     "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
+     "channel_name": "トレーダーTOMO",
+     "channel_short": "TOMO",
+     "slot": 2,
+     "video_id": "YrOdR-AzzX4",
+     "video_title": "日経平均終値ー2249円　全面安・・・今日の活況銘柄を見てみる！（キオクシア・フジクラ・古河電工・太陽誘電・イビデン・東京エレクトロン・アドバンテストなど）株式テクニカルチャート分析",
+     "published": "2026-12-11T07:40:14+00:00",
+     "stance": "neutral",
+     "stance_note": "2000円割れなど更なる押し目を待ち早まったポジション取りは控える",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "現在の株価位置は中途半端であり、上値には断続的なしこりが存在するため急いでポジションを取る必要がない状態。",
+      "2200円のラインはある程度機能するものの、一度2000円などの節目を割り込んだ方が底固めとしては強くなると分析。"
+     ],
+     "timestamp": "08:06",
+     "seconds": 486,
+     "confidence": "medium"
     }
    ],
    "consensus": {
     "bullish": 0,
     "bearish": 2,
-    "neutral": 0
+    "neutral": 1
    },
-   "voices": 2,
+   "voices": 3,
    "split": false,
-   "last_mentioned": "2026-12-15T09:15:01+00:00",
+   "last_mentioned": "2026-12-16T14:38:20+00:00",
    "channel_ids": [
     "UCK9Pl6bbWqMC_x7IDca2tIg",
+    "UCdQdRRLoajrt-5TEaAxslxA",
     "UCsaeHha7ai_NNX8or8Jyb-g"
    ],
    "price": {
     "date": "2026-12-16",
-    "close": 58033.11,
-    "change_pct": -0.28,
+    "close": 2273.0,
+    "change_pct": 1.11,
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 192900000,
-    "volume_ratio": 1.06,
-    "rsi14": 42.6,
+    "volume": 50865900,
+    "volume_ratio": 0.85,
+    "rsi14": 35.4,
     "rsi_zone": "中立",
-    "ma25": 59296.1,
-    "ma75": 63124.04,
+    "ma25": 2457.26,
+    "ma75": 3979.35,
     "trend": "下降基調",
-    "pos52": 39,
+    "pos52": 4,
     "spark": [
-     64075.42,
-     64621.24,
-     62907.84,
-     62693.16,
-     62189.65,
-     63268.37,
-     63954.19,
-     64659.47,
-     63290.11,
-     63081.86,
-     62188.63,
-     61077.9,
-     57434.77,
-     58775.5,
-     60459.58,
-     61248.59,
-     60819.36,
-     61142.35,
-     59662.02,
-     58860.43,
-     59024.28,
-     59444.21,
-     56436.65,
-     58644.63,
-     57011.62,
-     57499.16,
-     58711.11,
-     60070.75,
-     60355.85,
-     60632.73,
-     61609.9,
-     59944.73,
-     59623.36,
-     60012.33,
-     59354.99,
-     59814.04,
-     57564.61,
-     58683.56,
-     58198.21,
-     58033.11
+     4192.0,
+     4347.0,
+     4078.0,
+     4037.0,
+     3978.0,
+     4092.0,
+     4111.0,
+     4195.0,
+     3918.0,
+     3900.0,
+     3680.0,
+     3260.0,
+     2962.0,
+     3080.0,
+     3089.0,
+     3121.0,
+     3002.0,
+     2906.0,
+     2700.0,
+     2590.5,
+     2605.5,
+     2564.5,
+     2252.0,
+     2418.0,
+     2062.5,
+     2077.0,
+     2199.5,
+     2402.0,
+     2467.5,
+     2400.5,
+     2597.5,
+     2468.0,
+     2343.5,
+     2427.0,
+     2386.0,
+     2390.0,
+     2287.0,
+     2243.0,
+     2248.0,
+     2273.0
     ],
     "currency": "JPY",
-    "exchange_name": "Osaka",
+    "exchange_name": "Tokyo",
     "market_open": false,
-    "symbol": "^N225",
+    "symbol": "5803.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-17T18:49:17.323829+00:00"
+    "fetched_at": "2026-12-17T21:18:45.354267+00:00"
+   }
+  },
+  {
+   "key": "JP:9984",
+   "name": "ソフトバンクグループ",
+   "name_en": "SoftBank Group Corp.",
+   "ticker": "9984",
+   "market": "JP",
+   "mentions": [
+    {
+     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+     "channel_name": "Sho's投資情報局",
+     "channel_short": "Sho",
+     "slot": 3,
+     "video_id": "8bEOSPW1jws",
+     "video_title": "12/16【日本株木っ端微塵‼️半導体株また騙し上げ⁉️】日経平均年末確定⁉️でバリュー株も安い。キオクシア往復ビンタ。ドル円161円。米国株、ナスダック、ハイテク株荒れる。仮想通貨BTC弱",
+     "published": "2026-12-16T14:38:20+00:00",
+     "stance": "neutral",
+     "stance_note": "オラクル連携材料で急上昇も信用重くバンドウォーク注視",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "エヌビディアやオラクル関連の材料を受けて後場に急上昇しており短期的な買いが集まったため。",
+      "信用買い残は減少傾向にあるものの倍率3.83倍と依然重くバンドウォークに発展するか注視が必要なため。"
+     ],
+     "timestamp": "10:37",
+     "seconds": 637,
+     "confidence": "high"
+    },
+    {
+     "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
+     "channel_name": "トレーダーTOMO",
+     "channel_short": "TOMO",
+     "slot": 2,
+     "video_id": "Low19wy5f8c",
+     "video_title": "今日のデイトレード振り返り（12/11日経暴落スタート相場）",
+     "published": "2026-12-11T11:00:26+00:00",
+     "stance": "neutral",
+     "stance_note": "3300円突破期待の先行買いも失敗",
+     "target_price": "",
+     "entry": "3289円",
+     "stop": "3275円",
+     "reasons": [
+      "3300円の大節目突破を想定し下ヒゲからの切り返しと高値更新を確認した3289円で先行エントリーした。",
+      "3300円を超えられずダラダラと下落する展開となったため11時に3275円で損切り手仕舞いした。"
+     ],
+     "timestamp": "05:07",
+     "seconds": 307,
+     "confidence": "high"
+    },
+    {
+     "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
+     "channel_name": "トレーダーTOMO",
+     "channel_short": "TOMO",
+     "slot": 2,
+     "video_id": "YrOdR-AzzX4",
+     "video_title": "日経平均終値ー2249円　全面安・・・今日の活況銘柄を見てみる！（キオクシア・フジクラ・古河電工・太陽誘電・イビデン・東京エレクトロン・アドバンテストなど）株式テクニカルチャート分析",
+     "published": "2026-12-11T07:40:14+00:00",
+     "stance": "bullish",
+     "stance_note": "3300円超えからの上値3500円を目指す動きを週明け狙う",
+     "target_price": "3500円",
+     "entry": "3300円",
+     "stop": "",
+     "reasons": [
+      "意識される3300円のラインを突破できなかったものの横ばいで耐えた価値は高く週明けの再上振れが期待できる。",
+      "3300円を超えていければ上値3500円付近までは比較的株価の軽さが見込まれるため週明けの取引で狙う価値あり。"
+     ],
+     "timestamp": "08:38",
+     "seconds": 518,
+     "confidence": "medium"
+    }
+   ],
+   "consensus": {
+    "bullish": 0,
+    "bearish": 0,
+    "neutral": 2
+   },
+   "voices": 2,
+   "split": false,
+   "last_mentioned": "2026-12-16T14:38:20+00:00",
+   "channel_ids": [
+    "UCK9Pl6bbWqMC_x7IDca2tIg",
+    "UCdQdRRLoajrt-5TEaAxslxA"
+   ],
+   "price": {
+    "date": "2026-12-16",
+    "close": 3766.0,
+    "change_pct": 7.23,
+    "live": null,
+    "live_change_pct": null,
+    "live_time": null,
+    "volume": 133857200,
+    "volume_ratio": 1.52,
+    "rsi14": 54.8,
+    "rsi_zone": "中立",
+    "ma25": 3316.6,
+    "ma75": 4701.11,
+    "trend": "戻り歩調",
+    "pos52": 18,
+    "spark": [
+     4554.0,
+     4622.0,
+     4305.0,
+     4276.0,
+     4263.0,
+     4474.0,
+     4682.0,
+     4765.0,
+     4481.0,
+     4410.0,
+     4269.0,
+     3980.0,
+     3549.0,
+     3400.0,
+     3872.0,
+     3855.0,
+     3738.0,
+     3547.0,
+     3416.0,
+     3281.0,
+     3383.0,
+     3537.0,
+     3025.0,
+     3166.0,
+     2696.5,
+     2894.0,
+     2984.5,
+     3089.0,
+     3235.0,
+     3135.0,
+     3409.0,
+     3169.0,
+     3127.0,
+     3362.0,
+     3300.0,
+     3458.0,
+     3318.0,
+     3512.0,
+     3512.0,
+     3766.0
+    ],
+    "currency": "JPY",
+    "exchange_name": "Tokyo",
+    "market_open": false,
+    "symbol": "9984.T",
+    "source": "yahoo",
+    "fetched_at": "2026-12-17T21:18:45.354267+00:00"
    }
   },
   {
@@ -555,27 +705,6 @@
      ],
      "timestamp": "25:28",
      "seconds": 1528,
-     "confidence": "high"
-    },
-    {
-     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-     "channel_name": "Trader's Lab",
-     "channel_short": "TL",
-     "slot": 1,
-     "video_id": "gGpzC1EKCTE",
-     "video_title": "【日経平均】 データセンター建設一時停止で暴落 下抜けリスク警戒 NVIDIA・サンディスク・キオクシア・アドバンテスト・東京エレクトロン・ソフトバンクグループ・ファーストリテイリング・リクルート・他",
-     "published": "2026-12-11T11:29:20+00:00",
-     "stance": "bearish",
-     "stance_note": "復任による上昇分全戻しで下落リスク警戒",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "史上最高値からの下落トレンドが継続しており、11月20日安値124ドル台が目前に迫る厳しい展開となっているため。",
-      "CEO復任による上昇分を全て吐き出しており、AI減速懸念という根本的な課題が解決していないため。"
-     ],
-     "timestamp": "25:01",
-     "seconds": 1501,
      "confidence": "high"
     },
     {
@@ -612,22 +741,21 @@
     "UCt7qqCkTFFRfKjXzwqUXq4g"
    ],
    "price": {
-    "date": "2026-12-16",
-    "close": 123.28,
-    "change_pct": 3.41,
-    "live": 137.69,
-    "live_change_pct": 11.68,
-    "live_time": 1797533362,
-    "volume": 309337100,
-    "volume_ratio": 0.88,
-    "rsi14": 33.0,
+    "date": "2026-12-17",
+    "close": 137.77,
+    "change_pct": 11.75,
+    "live": null,
+    "live_change_pct": null,
+    "live_time": null,
+    "volume": 377727057,
+    "volume_ratio": 1.07,
+    "rsi14": 43.8,
     "rsi_zone": "中立",
-    "ma25": 144.81,
-    "ma75": 193.6,
+    "ma25": 143.37,
+    "ma75": 192.54,
     "trend": "下降基調",
-    "pos52": 3,
+    "pos52": 15,
     "spark": [
-     221.97,
      212.21,
      210.96,
      216.0,
@@ -666,14 +794,15 @@
      127.53,
      123.62,
      119.22,
-     123.28
+     123.28,
+     137.77
     ],
     "currency": "USD",
     "exchange_name": "NasdaqGS",
-    "market_open": true,
+    "market_open": false,
     "symbol": "NVDA",
     "source": "yahoo",
-    "fetched_at": "2026-12-17T18:49:17.323829+00:00"
+    "fetched_at": "2026-12-17T21:18:45.354267+00:00"
    }
   },
   {
@@ -702,27 +831,6 @@
      "timestamp": "30:03",
      "seconds": 1803,
      "confidence": "medium"
-    },
-    {
-     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-     "channel_name": "Trader's Lab",
-     "channel_short": "TL",
-     "slot": 1,
-     "video_id": "gGpzC1EKCTE",
-     "video_title": "【日経平均】 データセンター建設一時停止で暴落 下抜けリスク警戒 NVIDIA・サンディスク・キオクシア・アドバンテスト・東京エレクトロン・ソフトバンクグループ・ファーストリテイリング・リクルート・他",
-     "published": "2026-12-11T11:29:20+00:00",
-     "stance": "bearish",
-     "stance_note": "全ての移動平均線を下回り11月安値接近",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "5日や25日などの主要な移動平均線を全て下回っており、下落圧力が強まる厳しいチャート形状なため。",
-      "11月安値水準が迫っており、ここを割り込むと3月安値の2万円付近まで調整が進むリスクがあるため。"
-     ],
-     "timestamp": "31:52",
-     "seconds": 1912,
-     "confidence": "high"
     },
     {
      "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
@@ -841,407 +949,7 @@
     "market_open": false,
     "symbol": "6857.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-17T18:49:17.323829+00:00"
-   }
-  },
-  {
-   "key": "JP:5803",
-   "name": "フジクラ",
-   "name_en": "Fujikura Ltd.",
-   "ticker": "5803",
-   "market": "JP",
-   "mentions": [
-    {
-     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-     "channel_name": "Trader's Lab",
-     "channel_short": "TL",
-     "slot": 1,
-     "video_id": "-tZJ46OZ_Wo",
-     "video_title": "【日経平均】 謎の急反発 下げ基調は変わらず 意識するのはこれNVIDIA・サンディスク・キオクシア・アドバンテスト・東京エレクトロン・フジクラ",
-     "published": "2026-12-14T11:00:23+00:00",
-     "stance": "bearish",
-     "stance_note": "11月安値割れで下落圧力非常に強い",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "11月につけた安値を割り込んでおり、25日移動平均線も下向きで強烈な戻り売りに押されやすい厳しいチャート形状なため。",
-      "出来高のボリュームゾーンが1100円〜1200円台と遥か下方に位置するため、現在の2000円台で買えるテクニカル的根拠がない。"
-     ],
-     "timestamp": "31:08",
-     "seconds": 1868,
-     "confidence": "high"
-    },
-    {
-     "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-     "channel_name": "トレーダーTOMO",
-     "channel_short": "TOMO",
-     "slot": 2,
-     "video_id": "YrOdR-AzzX4",
-     "video_title": "日経平均終値ー2249円　全面安・・・今日の活況銘柄を見てみる！（キオクシア・フジクラ・古河電工・太陽誘電・イビデン・東京エレクトロン・アドバンテストなど）株式テクニカルチャート分析",
-     "published": "2026-12-11T07:40:14+00:00",
-     "stance": "neutral",
-     "stance_note": "2000円割れなど更なる押し目を待ち早まったポジション取りは控える",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "現在の株価位置は中途半端であり、上値には断続的なしこりが存在するため急いでポジションを取る必要がない状態。",
-      "2200円のラインはある程度機能するものの、一度2000円などの節目を割り込んだ方が底固めとしては強くなると分析。"
-     ],
-     "timestamp": "08:06",
-     "seconds": 486,
-     "confidence": "medium"
-    }
-   ],
-   "consensus": {
-    "bullish": 0,
-    "bearish": 1,
-    "neutral": 1
-   },
-   "voices": 2,
-   "split": false,
-   "last_mentioned": "2026-12-14T11:00:23+00:00",
-   "channel_ids": [
-    "UCdQdRRLoajrt-5TEaAxslxA",
-    "UCsaeHha7ai_NNX8or8Jyb-g"
-   ],
-   "price": {
-    "date": "2026-12-16",
-    "close": 2273.0,
-    "change_pct": 1.11,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
-    "volume": 50865900,
-    "volume_ratio": 0.85,
-    "rsi14": 35.4,
-    "rsi_zone": "中立",
-    "ma25": 2457.26,
-    "ma75": 3979.35,
-    "trend": "下降基調",
-    "pos52": 4,
-    "spark": [
-     4192.0,
-     4347.0,
-     4078.0,
-     4037.0,
-     3978.0,
-     4092.0,
-     4111.0,
-     4195.0,
-     3918.0,
-     3900.0,
-     3680.0,
-     3260.0,
-     2962.0,
-     3080.0,
-     3089.0,
-     3121.0,
-     3002.0,
-     2906.0,
-     2700.0,
-     2590.5,
-     2605.5,
-     2564.5,
-     2252.0,
-     2418.0,
-     2062.5,
-     2077.0,
-     2199.5,
-     2402.0,
-     2467.5,
-     2400.5,
-     2597.5,
-     2468.0,
-     2343.5,
-     2427.0,
-     2386.0,
-     2390.0,
-     2287.0,
-     2243.0,
-     2248.0,
-     2273.0
-    ],
-    "currency": "JPY",
-    "exchange_name": "Tokyo",
-    "market_open": false,
-    "symbol": "5803.T",
-    "source": "yahoo",
-    "fetched_at": "2026-12-17T18:49:17.323829+00:00"
-   }
-  },
-  {
-   "key": "JP:9984",
-   "name": "ソフトバンクグループ",
-   "name_en": "SoftBank Group Corp.",
-   "ticker": "9984",
-   "market": "JP",
-   "mentions": [
-    {
-     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-     "channel_name": "Trader's Lab",
-     "channel_short": "TL",
-     "slot": 1,
-     "video_id": "gGpzC1EKCTE",
-     "video_title": "【日経平均】 データセンター建設一時停止で暴落 下抜けリスク警戒 NVIDIA・サンディスク・キオクシア・アドバンテスト・東京エレクトロン・ソフトバンクグループ・ファーストリテイリング・リクルート・他",
-     "published": "2026-12-11T11:29:20+00:00",
-     "stance": "neutral",
-     "stance_note": "陽線で下げ渋るも根本的な下げ基調は不変",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "陽線を形成し若干の下げ渋り感は見せるものの、レンジ傾向の中で下落基調自体は否定できていないため。"
-     ],
-     "timestamp": "34:20",
-     "seconds": 2060,
-     "confidence": "medium"
-    },
-    {
-     "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-     "channel_name": "トレーダーTOMO",
-     "channel_short": "TOMO",
-     "slot": 2,
-     "video_id": "Low19wy5f8c",
-     "video_title": "今日のデイトレード振り返り（12/11日経暴落スタート相場）",
-     "published": "2026-12-11T11:00:26+00:00",
-     "stance": "neutral",
-     "stance_note": "3300円突破期待の先行買いも失敗",
-     "target_price": "",
-     "entry": "3289円",
-     "stop": "3275円",
-     "reasons": [
-      "3300円の大節目突破を想定し下ヒゲからの切り返しと高値更新を確認した3289円で先行エントリーした。",
-      "3300円を超えられずダラダラと下落する展開となったため11時に3275円で損切り手仕舞いした。"
-     ],
-     "timestamp": "05:07",
-     "seconds": 307,
-     "confidence": "high"
-    },
-    {
-     "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-     "channel_name": "トレーダーTOMO",
-     "channel_short": "TOMO",
-     "slot": 2,
-     "video_id": "YrOdR-AzzX4",
-     "video_title": "日経平均終値ー2249円　全面安・・・今日の活況銘柄を見てみる！（キオクシア・フジクラ・古河電工・太陽誘電・イビデン・東京エレクトロン・アドバンテストなど）株式テクニカルチャート分析",
-     "published": "2026-12-11T07:40:14+00:00",
-     "stance": "bullish",
-     "stance_note": "3300円超えからの上値3500円を目指す動きを週明け狙う",
-     "target_price": "3500円",
-     "entry": "3300円",
-     "stop": "",
-     "reasons": [
-      "意識される3300円のラインを突破できなかったものの横ばいで耐えた価値は高く週明けの再上振れが期待できる。",
-      "3300円を超えていければ上値3500円付近までは比較的株価の軽さが見込まれるため週明けの取引で狙う価値あり。"
-     ],
-     "timestamp": "08:38",
-     "seconds": 518,
-     "confidence": "medium"
-    }
-   ],
-   "consensus": {
-    "bullish": 0,
-    "bearish": 0,
-    "neutral": 2
-   },
-   "voices": 2,
-   "split": false,
-   "last_mentioned": "2026-12-11T11:29:20+00:00",
-   "channel_ids": [
-    "UCdQdRRLoajrt-5TEaAxslxA",
-    "UCsaeHha7ai_NNX8or8Jyb-g"
-   ],
-   "price": {
-    "date": "2026-12-16",
-    "close": 3766.0,
-    "change_pct": 7.23,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
-    "volume": 133857200,
-    "volume_ratio": 1.52,
-    "rsi14": 54.8,
-    "rsi_zone": "中立",
-    "ma25": 3316.6,
-    "ma75": 4701.11,
-    "trend": "戻り歩調",
-    "pos52": 18,
-    "spark": [
-     4554.0,
-     4622.0,
-     4305.0,
-     4276.0,
-     4263.0,
-     4474.0,
-     4682.0,
-     4765.0,
-     4481.0,
-     4410.0,
-     4269.0,
-     3980.0,
-     3549.0,
-     3400.0,
-     3872.0,
-     3855.0,
-     3738.0,
-     3547.0,
-     3416.0,
-     3281.0,
-     3383.0,
-     3537.0,
-     3025.0,
-     3166.0,
-     2696.5,
-     2894.0,
-     2984.5,
-     3089.0,
-     3235.0,
-     3135.0,
-     3409.0,
-     3169.0,
-     3127.0,
-     3362.0,
-     3300.0,
-     3458.0,
-     3318.0,
-     3512.0,
-     3512.0,
-     3766.0
-    ],
-    "currency": "JPY",
-    "exchange_name": "Tokyo",
-    "market_open": false,
-    "symbol": "9984.T",
-    "source": "yahoo",
-    "fetched_at": "2026-12-17T18:49:17.323829+00:00"
-   }
-  },
-  {
-   "key": "JP:4062",
-   "name": "イビデン",
-   "name_en": "Ibiden Co., Ltd.",
-   "ticker": "4062",
-   "market": "JP",
-   "mentions": [
-    {
-     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-     "channel_name": "Trader's Lab",
-     "channel_short": "TL",
-     "slot": 1,
-     "video_id": "gGpzC1EKCTE",
-     "video_title": "【日経平均】 データセンター建設一時停止で暴落 下抜けリスク警戒 NVIDIA・サンディスク・キオクシア・アドバンテスト・東京エレクトロン・ソフトバンクグループ・ファーストリテイリング・リクルート・他",
-     "published": "2026-12-11T11:29:20+00:00",
-     "stance": "bearish",
-     "stance_note": "25日線・直近安値を下回り下げ基調",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "25日線や5日移動平均線を下回り、直近安値も割れ込んで高値安値切り下げの悪い形状なため。"
-     ],
-     "timestamp": "35:05",
-     "seconds": 2105,
-     "confidence": "medium"
-    },
-    {
-     "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-     "channel_name": "トレーダーTOMO",
-     "channel_short": "TOMO",
-     "slot": 2,
-     "video_id": "YrOdR-AzzX4",
-     "video_title": "日経平均終値ー2249円　全面安・・・今日の活況銘柄を見てみる！（キオクシア・フジクラ・古河電工・太陽誘電・イビデン・東京エレクトロン・アドバンテストなど）株式テクニカルチャート分析",
-     "published": "2026-12-11T07:40:14+00:00",
-     "stance": "neutral",
-     "stance_note": "5400円でのデイトレリバ狙いは可も株価位置は中途半端",
-     "target_price": "",
-     "entry": "5400円",
-     "stop": "",
-     "reasons": [
-      "ギャップダウン後も出来高をこなし陽線を維持、ストップ高水準の5400円ラインが意識されデイトレのリバ狙いは可能。",
-      "株価の上方にはしこりが存在し、下方にも5000円割れや4800円までの下落余地があるため中長期では中途半端な位置。"
-     ],
-     "timestamp": "09:55",
-     "seconds": 595,
-     "confidence": "medium"
-    }
-   ],
-   "consensus": {
-    "bullish": 0,
-    "bearish": 1,
-    "neutral": 1
-   },
-   "voices": 2,
-   "split": false,
-   "last_mentioned": "2026-12-11T11:29:20+00:00",
-   "channel_ids": [
-    "UCdQdRRLoajrt-5TEaAxslxA",
-    "UCsaeHha7ai_NNX8or8Jyb-g"
-   ],
-   "price": {
-    "date": "2026-12-16",
-    "close": 5382.0,
-    "change_pct": -3.72,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
-    "volume": 33719100,
-    "volume_ratio": 1.1,
-    "rsi14": 41.7,
-    "rsi_zone": "中立",
-    "ma25": 5624.12,
-    "ma75": 8451.35,
-    "trend": "下降基調",
-    "pos52": 25,
-    "spark": [
-     9167.0,
-     9500.0,
-     8598.0,
-     8512.0,
-     8248.0,
-     8952.0,
-     9663.0,
-     9859.0,
-     8359.0,
-     8045.0,
-     8037.0,
-     6726.0,
-     6147.0,
-     5932.0,
-     6418.0,
-     6920.0,
-     6344.0,
-     6087.0,
-     5588.0,
-     5228.0,
-     5298.0,
-     5260.0,
-     4672.0,
-     5372.0,
-     4512.0,
-     4668.0,
-     5120.0,
-     5600.0,
-     5908.0,
-     6087.0,
-     6537.0,
-     6052.0,
-     5805.0,
-     5917.0,
-     5728.0,
-     5874.0,
-     5379.0,
-     5675.0,
-     5590.0,
-     5382.0
-    ],
-    "currency": "JPY",
-    "exchange_name": "Tokyo",
-    "market_open": false,
-    "symbol": "4062.T",
-    "source": "yahoo",
-    "fetched_at": "2026-12-17T18:49:17.323829+00:00"
+    "fetched_at": "2026-12-17T21:18:45.354267+00:00"
    }
   },
   {
@@ -1251,6 +959,27 @@
    "ticker": "7974",
    "market": "JP",
    "mentions": [
+    {
+     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+     "channel_name": "Sho's投資情報局",
+     "channel_short": "Sho",
+     "slot": 3,
+     "video_id": "8bEOSPW1jws",
+     "video_title": "12/16【日本株木っ端微塵‼️半導体株また騙し上げ⁉️】日経平均年末確定⁉️でバリュー株も安い。キオクシア往復ビンタ。ドル円161円。米国株、ナスダック、ハイテク株荒れる。仮想通貨BTC弱",
+     "published": "2026-12-16T14:38:20+00:00",
+     "stance": "bullish",
+     "stance_note": "下げ渋り足が見られ中長期での買い場探りや放置が有効な局面",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "長期移動平均線付近でボトムアップしやすく下ひげを伸ばして買い戻し圧力が確認されているため。",
+      "ゼルダ効果や来年のポケモン新作控えなどバックグラウンドが良く中長期目線での投資に適しているため。"
+     ],
+     "timestamp": "24:30",
+     "seconds": 1470,
+     "confidence": "medium"
+    },
     {
      "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
      "channel_name": "Sho's投資情報局",
@@ -1280,7 +1009,7 @@
    },
    "voices": 1,
    "split": false,
-   "last_mentioned": "2026-12-15T14:16:37+00:00",
+   "last_mentioned": "2026-12-16T14:38:20+00:00",
    "channel_ids": [
     "UCK9Pl6bbWqMC_x7IDca2tIg"
    ],
@@ -1346,7 +1075,7 @@
     "market_open": false,
     "symbol": "7974.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-17T18:49:17.323829+00:00"
+    "fetched_at": "2026-12-17T21:18:45.354267+00:00"
    }
   },
   {
@@ -1450,7 +1179,7 @@
     "market_open": false,
     "symbol": "5016.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-17T18:49:17.323829+00:00"
+    "fetched_at": "2026-12-17T21:18:45.354267+00:00"
    }
   },
   {
@@ -1554,7 +1283,7 @@
     "market_open": false,
     "symbol": "7011.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-17T18:49:17.323829+00:00"
+    "fetched_at": "2026-12-17T21:18:45.354267+00:00"
    }
   },
   {
@@ -1658,7 +1387,7 @@
     "market_open": false,
     "symbol": "6506.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-17T18:49:17.323829+00:00"
+    "fetched_at": "2026-12-17T21:18:45.354267+00:00"
    }
   },
   {
@@ -1763,7 +1492,7 @@
     "market_open": false,
     "symbol": "8766.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-17T18:49:17.323829+00:00"
+    "fetched_at": "2026-12-17T21:18:45.354267+00:00"
    }
   },
   {
@@ -1867,7 +1596,7 @@
     "market_open": false,
     "symbol": "3697.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-17T18:49:17.323829+00:00"
+    "fetched_at": "2026-12-17T21:18:45.354267+00:00"
    }
   },
   {
@@ -1971,7 +1700,112 @@
     "market_open": false,
     "symbol": "5411.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-17T18:49:17.323829+00:00"
+    "fetched_at": "2026-12-17T21:18:45.354267+00:00"
+   }
+  },
+  {
+   "key": "IDX:^N225",
+   "name": "日経平均",
+   "name_en": "Nikkei 225",
+   "ticker": "998407",
+   "market": "JP",
+   "mentions": [
+    {
+     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
+     "channel_name": "Trader's Lab",
+     "channel_short": "TL",
+     "slot": 1,
+     "video_id": "-tZJ46OZ_Wo",
+     "video_title": "【日経平均】 謎の急反発 下げ基調は変わらず 意識するのはこれNVIDIA・サンディスク・キオクシア・アドバンテスト・東京エレクトロン・フジクラ",
+     "published": "2026-12-14T11:00:23+00:00",
+     "stance": "bearish",
+     "stance_note": "下落N波動形成で戻り売り優勢の展開",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "先物ベースで直近高値からの下落N波動を形成しており、一時的な上昇も戻りの範囲内で下げ基調は変化していないため。",
+      "空売り比率が40%超で高止まりしており、裁定買い残も3兆2000億円と高水準なため解消売りに伴う下落リスクが存在する。"
+     ],
+     "timestamp": "09:47",
+     "seconds": 587,
+     "confidence": "high"
+    }
+   ],
+   "consensus": {
+    "bullish": 0,
+    "bearish": 1,
+    "neutral": 0
+   },
+   "voices": 1,
+   "split": false,
+   "last_mentioned": "2026-12-14T11:00:23+00:00",
+   "channel_ids": [
+    "UCsaeHha7ai_NNX8or8Jyb-g"
+   ],
+   "price": {
+    "date": "2026-12-16",
+    "close": 58033.11,
+    "change_pct": -0.28,
+    "live": null,
+    "live_change_pct": null,
+    "live_time": null,
+    "volume": 192900000,
+    "volume_ratio": 1.06,
+    "rsi14": 42.6,
+    "rsi_zone": "中立",
+    "ma25": 59296.1,
+    "ma75": 63124.04,
+    "trend": "下降基調",
+    "pos52": 39,
+    "spark": [
+     64075.42,
+     64621.24,
+     62907.84,
+     62693.16,
+     62189.65,
+     63268.37,
+     63954.19,
+     64659.47,
+     63290.11,
+     63081.86,
+     62188.63,
+     61077.9,
+     57434.77,
+     58775.5,
+     60459.58,
+     61248.59,
+     60819.36,
+     61142.35,
+     59662.02,
+     58860.43,
+     59024.28,
+     59444.21,
+     56436.65,
+     58644.63,
+     57011.62,
+     57499.16,
+     58711.11,
+     60070.75,
+     60355.85,
+     60632.73,
+     61609.9,
+     59944.73,
+     59623.36,
+     60012.33,
+     59354.99,
+     59814.04,
+     57564.61,
+     58683.56,
+     58198.21,
+     58033.11
+    ],
+    "currency": "JPY",
+    "exchange_name": "Osaka",
+    "market_open": false,
+    "symbol": "^N225",
+    "source": "yahoo",
+    "fetched_at": "2026-12-17T21:18:45.354267+00:00"
    }
   },
   {
@@ -2000,27 +1834,6 @@
      "timestamp": "26:50",
      "seconds": 1610,
      "confidence": "medium"
-    },
-    {
-     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-     "channel_name": "Trader's Lab",
-     "channel_short": "TL",
-     "slot": 1,
-     "video_id": "gGpzC1EKCTE",
-     "video_title": "【日経平均】 データセンター建設一時停止で暴落 下抜けリスク警戒 NVIDIA・サンディスク・キオクシア・アドバンテスト・東京エレクトロン・ソフトバンクグループ・ファーストリテイリング・リクルート・他",
-     "published": "2026-12-11T11:29:20+00:00",
-     "stance": "bearish",
-     "stance_note": "25日線にタッチ後戻り売りで下げ基調継続",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "25日移動平均線にタッチしたところで戻り売りに押されており、明確な下げ基調が継続しているため。",
-      "直近高値を超えない限りは下落トレンドが継続し、直近安値を再度探る可能性が高いチャート形状なため。"
-     ],
-     "timestamp": "27:40",
-     "seconds": 1660,
-     "confidence": "medium"
     }
    ],
    "consensus": {
@@ -2035,22 +1848,21 @@
     "UCsaeHha7ai_NNX8or8Jyb-g"
    ],
    "price": {
-    "date": "2026-12-16",
-    "close": 92.01,
-    "change_pct": 11.87,
-    "live": 97.58,
-    "live_change_pct": 6.05,
-    "live_time": 1797533390,
-    "volume": 105396200,
-    "volume_ratio": 0.91,
-    "rsi14": 44.6,
+    "date": "2026-12-17",
+    "close": 96.55,
+    "change_pct": 4.93,
+    "live": null,
+    "live_change_pct": null,
+    "live_time": null,
+    "volume": 102138029,
+    "volume_ratio": 0.89,
+    "rsi14": 47.6,
     "rsi_zone": "中立",
-    "ma25": 93.15,
-    "ma75": 154.24,
-    "trend": "下降基調",
-    "pos52": 25,
+    "ma25": 92.12,
+    "ma75": 152.97,
+    "trend": "戻り歩調",
+    "pos52": 26,
     "spark": [
-     172.28,
      157.62,
      154.75,
      156.95,
@@ -2089,14 +1901,15 @@
      85.59,
      86.2,
      82.25,
-     92.01
+     92.01,
+     96.55
     ],
     "currency": "USD",
     "exchange_name": "NasdaqGS",
-    "market_open": true,
+    "market_open": false,
     "symbol": "SNDK",
     "source": "yahoo",
-    "fetched_at": "2026-12-17T18:49:17.323829+00:00"
+    "fetched_at": "2026-12-17T21:18:45.354267+00:00"
    }
   },
   {
@@ -2201,7 +2014,7 @@
     "market_open": false,
     "symbol": "186A.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-17T18:49:17.323829+00:00"
+    "fetched_at": "2026-12-17T21:18:45.354267+00:00"
    }
   },
   {
@@ -2244,22 +2057,21 @@
     "UCt7qqCkTFFRfKjXzwqUXq4g"
    ],
    "price": {
-    "date": "2026-12-16",
-    "close": 112.42,
-    "change_pct": 3.79,
-    "live": 120.61,
-    "live_change_pct": 7.29,
-    "live_time": 1797533392,
-    "volume": 57177600,
-    "volume_ratio": 1.59,
-    "rsi14": 53.1,
+    "date": "2026-12-17",
+    "close": 120.01,
+    "change_pct": 6.75,
+    "live": null,
+    "live_change_pct": null,
+    "live_time": null,
+    "volume": 41223736,
+    "volume_ratio": 1.15,
+    "rsi14": 59.0,
     "rsi_zone": "中立",
-    "ma25": 108.46,
-    "ma75": 128.07,
+    "ma25": 108.12,
+    "ma75": 127.78,
     "trend": "戻り歩調",
-    "pos52": 11,
+    "pos52": 16,
     "spark": [
-     129.13,
      125.54,
      126.16,
      126.06,
@@ -2298,14 +2110,15 @@
      97.18,
      98.6,
      108.32,
-     112.42
+     112.42,
+     120.01
     ],
     "currency": "USD",
     "exchange_name": "NYSE",
-    "market_open": true,
+    "market_open": false,
     "symbol": "ORCL",
     "source": "yahoo",
-    "fetched_at": "2026-12-17T18:49:17.323829+00:00"
+    "fetched_at": "2026-12-17T21:18:45.354267+00:00"
    }
   },
   {
@@ -2348,22 +2161,21 @@
     "UCt7qqCkTFFRfKjXzwqUXq4g"
    ],
    "price": {
-    "date": "2026-12-16",
-    "close": 801.79,
-    "change_pct": 7.87,
-    "live": 836.05,
-    "live_change_pct": 4.27,
-    "live_time": 1797533395,
-    "volume": 42821100,
-    "volume_ratio": 1.12,
-    "rsi14": 55.7,
+    "date": "2026-12-17",
+    "close": 859.81,
+    "change_pct": 7.24,
+    "live": null,
+    "live_change_pct": null,
+    "live_time": null,
+    "volume": 45610765,
+    "volume_ratio": 1.19,
+    "rsi14": 60.2,
     "rsi_zone": "中立",
-    "ma25": 714.35,
-    "ma75": 873.43,
+    "ma25": 716.29,
+    "ma75": 872.45,
     "trend": "戻り歩調",
-    "pos52": 58,
+    "pos52": 63,
     "spark": [
-     913.67,
      856.49,
      877.55,
      903.7,
@@ -2402,14 +2214,15 @@
      756.75,
      739.65,
      743.26,
-     801.79
+     801.79,
+     859.81
     ],
     "currency": "USD",
     "exchange_name": "NasdaqGS",
-    "market_open": true,
+    "market_open": false,
     "symbol": "MU",
     "source": "yahoo",
-    "fetched_at": "2026-12-17T18:49:17.323829+00:00"
+    "fetched_at": "2026-12-17T21:18:45.354267+00:00"
    }
   },
   {
@@ -2513,321 +2326,7 @@
     "market_open": false,
     "symbol": "3038.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-17T18:49:17.323829+00:00"
-   }
-  },
-  {
-   "key": "JP:9983",
-   "name": "ファーストリテイリング",
-   "name_en": "Fast Retailing Co., Ltd.",
-   "ticker": "9983",
-   "market": "JP",
-   "mentions": [
-    {
-     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-     "channel_name": "Trader's Lab",
-     "channel_short": "TL",
-     "slot": 1,
-     "video_id": "gGpzC1EKCTE",
-     "video_title": "【日経平均】 データセンター建設一時停止で暴落 下抜けリスク警戒 NVIDIA・サンディスク・キオクシア・アドバンテスト・東京エレクトロン・ソフトバンクグループ・ファーストリテイリング・リクルート・他",
-     "published": "2026-12-11T11:29:20+00:00",
-     "stance": "bearish",
-     "stance_note": "11月からの上昇分を全て打ち消す大幅下落",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "11月からの上昇分を全打ち消しする大陰線となり、日経平均の下落寄与度首位として押し下げたため。",
-      "指数急落時に大きく売られており、半導体だけでなく内需寄与度上位銘柄にも崩れが発生しているため。"
-     ],
-     "timestamp": "35:56",
-     "seconds": 2156,
-     "confidence": "high"
-    }
-   ],
-   "consensus": {
-    "bullish": 0,
-    "bearish": 1,
-    "neutral": 0
-   },
-   "voices": 1,
-   "split": false,
-   "last_mentioned": "2026-12-11T11:29:20+00:00",
-   "channel_ids": [
-    "UCsaeHha7ai_NNX8or8Jyb-g"
-   ],
-   "price": {
-    "date": "2026-12-16",
-    "close": 75530.0,
-    "change_pct": -1.79,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
-    "volume": 1058700,
-    "volume_ratio": 0.84,
-    "rsi14": 39.7,
-    "rsi_zone": "中立",
-    "ma25": 81409.6,
-    "ma75": 75418.8,
-    "trend": "調整中",
-    "pos52": 61,
-    "spark": [
-     75360.0,
-     75210.0,
-     74700.0,
-     75880.0,
-     73980.0,
-     73760.0,
-     73520.0,
-     73800.0,
-     75340.0,
-     75360.0,
-     77370.0,
-     81020.0,
-     77950.0,
-     80810.0,
-     81570.0,
-     80480.0,
-     80190.0,
-     82120.0,
-     83740.0,
-     84400.0,
-     83040.0,
-     83370.0,
-     82220.0,
-     84040.0,
-     86170.0,
-     85500.0,
-     85330.0,
-     84900.0,
-     84640.0,
-     85500.0,
-     79000.0,
-     78890.0,
-     79500.0,
-     78300.0,
-     78810.0,
-     79840.0,
-     75270.0,
-     77550.0,
-     76910.0,
-     75530.0
-    ],
-    "currency": "JPY",
-    "exchange_name": "Tokyo",
-    "market_open": false,
-    "symbol": "9983.T",
-    "source": "yahoo",
-    "fetched_at": "2026-12-17T18:49:17.323829+00:00"
-   }
-  },
-  {
-   "key": "JP:6532",
-   "name": "ベイカレント",
-   "name_en": "BayCurrent Consulting, Inc.",
-   "ticker": "6532",
-   "market": "JP",
-   "mentions": [
-    {
-     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-     "channel_name": "Trader's Lab",
-     "channel_short": "TL",
-     "slot": 1,
-     "video_id": "gGpzC1EKCTE",
-     "video_title": "【日経平均】 データセンター建設一時停止で暴落 下抜けリスク警戒 NVIDIA・サンディスク・キオクシア・アドバンテスト・東京エレクトロン・ソフトバンクグループ・ファーストリテイリング・リクルート・他",
-     "published": "2026-12-11T11:29:20+00:00",
-     "stance": "neutral",
-     "stance_note": "一直線の上昇からの調整気味な展開",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "これまで一直線で上昇してきた反動により調整が入っているが、指数全体への影響度は限定的なため。"
-     ],
-     "timestamp": "36:34",
-     "seconds": 2194,
-     "confidence": "low"
-    }
-   ],
-   "consensus": {
-    "bullish": 0,
-    "bearish": 0,
-    "neutral": 1
-   },
-   "voices": 1,
-   "split": false,
-   "last_mentioned": "2026-12-11T11:29:20+00:00",
-   "channel_ids": [
-    "UCsaeHha7ai_NNX8or8Jyb-g"
-   ],
-   "price": {
-    "date": "2026-12-16",
-    "close": 14415.0,
-    "change_pct": 0.45,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
-    "volume": 1747700,
-    "volume_ratio": 0.92,
-    "rsi14": 60.2,
-    "rsi_zone": "中立",
-    "ma25": 13745.2,
-    "ma75": 10671.28,
-    "trend": "上昇基調",
-    "pos52": 90,
-    "spark": [
-     10845.0,
-     11025.0,
-     11440.0,
-     11500.0,
-     11500.0,
-     11625.0,
-     11330.0,
-     11630.0,
-     11825.0,
-     11630.0,
-     11605.0,
-     12270.0,
-     11735.0,
-     12765.0,
-     12415.0,
-     11970.0,
-     11660.0,
-     12325.0,
-     12640.0,
-     12780.0,
-     12630.0,
-     13015.0,
-     12780.0,
-     13295.0,
-     13315.0,
-     13790.0,
-     13725.0,
-     13865.0,
-     13885.0,
-     14455.0,
-     14560.0,
-     14765.0,
-     15035.0,
-     14875.0,
-     15525.0,
-     15525.0,
-     14285.0,
-     14165.0,
-     14350.0,
-     14415.0
-    ],
-    "currency": "JPY",
-    "exchange_name": "Tokyo",
-    "market_open": false,
-    "symbol": "6532.T",
-    "source": "yahoo",
-    "fetched_at": "2026-12-17T18:49:17.323829+00:00"
-   }
-  },
-  {
-   "key": "JP:6098",
-   "name": "リクルートホールディングス",
-   "name_en": "Recruit Holdings Co., Ltd.",
-   "ticker": "6098",
-   "market": "JP",
-   "mentions": [
-    {
-     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-     "channel_name": "Trader's Lab",
-     "channel_short": "TL",
-     "slot": 1,
-     "video_id": "gGpzC1EKCTE",
-     "video_title": "【日経平均】 データセンター建設一時停止で暴落 下抜けリスク警戒 NVIDIA・サンディスク・キオクシア・アドバンテスト・東京エレクトロン・ソフトバンクグループ・ファーストリテイリング・リクルート・他",
-     "published": "2026-12-11T11:29:20+00:00",
-     "stance": "bearish",
-     "stance_note": "直近安値を割り込み調整色が強まる",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "割れてはいけない直近の安値水準を明確に下回ってしまい、調整色が急速に強まっているため。",
-      "内需の主力銘柄としても売られており、半導体関連株とともに指数全体を下落させる要因となっているため。"
-     ],
-     "timestamp": "36:46",
-     "seconds": 2206,
-     "confidence": "medium"
-    }
-   ],
-   "consensus": {
-    "bullish": 0,
-    "bearish": 1,
-    "neutral": 0
-   },
-   "voices": 1,
-   "split": false,
-   "last_mentioned": "2026-12-11T11:29:20+00:00",
-   "channel_ids": [
-    "UCsaeHha7ai_NNX8or8Jyb-g"
-   ],
-   "price": {
-    "date": "2026-12-16",
-    "close": 16800.0,
-    "change_pct": 0.75,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
-    "volume": 3499500,
-    "volume_ratio": 0.81,
-    "rsi14": 46.4,
-    "rsi_zone": "中立",
-    "ma25": 17209.6,
-    "ma75": 17340.6,
-    "trend": "下降基調",
-    "pos52": 82,
-    "spark": [
-     18800.0,
-     18845.0,
-     19175.0,
-     19060.0,
-     19055.0,
-     18725.0,
-     18800.0,
-     18890.0,
-     19200.0,
-     17970.0,
-     17550.0,
-     18010.0,
-     17000.0,
-     17665.0,
-     17960.0,
-     17705.0,
-     16715.0,
-     17560.0,
-     17325.0,
-     18195.0,
-     17585.0,
-     17815.0,
-     16835.0,
-     17410.0,
-     17020.0,
-     17245.0,
-     16700.0,
-     17190.0,
-     17235.0,
-     17860.0,
-     17280.0,
-     16980.0,
-     16720.0,
-     17360.0,
-     17685.0,
-     17715.0,
-     16080.0,
-     16550.0,
-     16675.0,
-     16800.0
-    ],
-    "currency": "JPY",
-    "exchange_name": "Tokyo",
-    "market_open": false,
-    "symbol": "6098.T",
-    "source": "yahoo",
-    "fetched_at": "2026-12-17T18:49:17.323829+00:00"
+    "fetched_at": "2026-12-17T21:18:45.354267+00:00"
    }
   },
   {
@@ -2932,7 +2431,7 @@
     "market_open": false,
     "symbol": "7936.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-17T18:49:17.323829+00:00"
+    "fetched_at": "2026-12-17T21:18:45.354267+00:00"
    }
   },
   {
@@ -2976,13 +2475,13 @@
     "UCdQdRRLoajrt-5TEaAxslxA"
    ],
    "price": {
-    "date": "2026-12-15",
-    "close": 265.0,
-    "change_pct": 1.15,
+    "date": "2026-12-16",
+    "close": 251.0,
+    "change_pct": -5.28,
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 3565200,
+    "volume": 1521500,
     "volume_ratio": null,
     "rsi14": null,
     "rsi_zone": "",
@@ -2999,14 +2498,15 @@
      237.0,
      252.0,
      262.0,
-     265.0
+     265.0,
+     251.0
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
     "market_open": false,
     "symbol": "669A.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-15T21:57:58.189631+00:00"
+    "fetched_at": "2026-12-17T21:18:45.354267+00:00"
    }
   },
   {
@@ -3111,7 +2611,7 @@
     "market_open": false,
     "symbol": "7550.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-17T18:49:17.323829+00:00"
+    "fetched_at": "2026-12-17T21:18:45.354267+00:00"
    }
   },
   {
@@ -3237,7 +2737,112 @@
     "market_open": false,
     "symbol": "6976.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-17T18:49:17.323829+00:00"
+    "fetched_at": "2026-12-17T21:18:45.354267+00:00"
+   }
+  },
+  {
+   "key": "JP:4062",
+   "name": "イビデン",
+   "name_en": "IBIDEN CO., LTD.",
+   "ticker": "4062",
+   "market": "JP",
+   "mentions": [
+    {
+     "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
+     "channel_name": "トレーダーTOMO",
+     "channel_short": "TOMO",
+     "slot": 2,
+     "video_id": "YrOdR-AzzX4",
+     "video_title": "日経平均終値ー2249円　全面安・・・今日の活況銘柄を見てみる！（キオクシア・フジクラ・古河電工・太陽誘電・イビデン・東京エレクトロン・アドバンテストなど）株式テクニカルチャート分析",
+     "published": "2026-12-11T07:40:14+00:00",
+     "stance": "neutral",
+     "stance_note": "5400円でのデイトレリバ狙いは可も株価位置は中途半端",
+     "target_price": "",
+     "entry": "5400円",
+     "stop": "",
+     "reasons": [
+      "ギャップダウン後も出来高をこなし陽線を維持、ストップ高水準の5400円ラインが意識されデイトレのリバ狙いは可能。",
+      "株価の上方にはしこりが存在し、下方にも5000円割れや4800円までの下落余地があるため中長期では中途半端な位置。"
+     ],
+     "timestamp": "09:55",
+     "seconds": 595,
+     "confidence": "medium"
+    }
+   ],
+   "consensus": {
+    "bullish": 0,
+    "bearish": 0,
+    "neutral": 1
+   },
+   "voices": 1,
+   "split": false,
+   "last_mentioned": "2026-12-11T07:40:14+00:00",
+   "channel_ids": [
+    "UCdQdRRLoajrt-5TEaAxslxA"
+   ],
+   "price": {
+    "date": "2026-12-16",
+    "close": 5382.0,
+    "change_pct": -3.72,
+    "live": null,
+    "live_change_pct": null,
+    "live_time": null,
+    "volume": 33719100,
+    "volume_ratio": 1.1,
+    "rsi14": 41.7,
+    "rsi_zone": "中立",
+    "ma25": 5624.12,
+    "ma75": 8451.35,
+    "trend": "下降基調",
+    "pos52": 25,
+    "spark": [
+     9167.0,
+     9500.0,
+     8598.0,
+     8512.0,
+     8248.0,
+     8952.0,
+     9663.0,
+     9859.0,
+     8359.0,
+     8045.0,
+     8037.0,
+     6726.0,
+     6147.0,
+     5932.0,
+     6418.0,
+     6920.0,
+     6344.0,
+     6087.0,
+     5588.0,
+     5228.0,
+     5298.0,
+     5260.0,
+     4672.0,
+     5372.0,
+     4512.0,
+     4668.0,
+     5120.0,
+     5600.0,
+     5908.0,
+     6087.0,
+     6537.0,
+     6052.0,
+     5805.0,
+     5917.0,
+     5728.0,
+     5874.0,
+     5379.0,
+     5675.0,
+     5590.0,
+     5382.0
+    ],
+    "currency": "JPY",
+    "exchange_name": "Tokyo",
+    "market_open": false,
+    "symbol": "4062.T",
+    "source": "yahoo",
+    "fetched_at": "2026-12-17T21:18:45.354267+00:00"
    }
   },
   {
@@ -3342,7 +2947,7 @@
     "market_open": false,
     "symbol": "5801.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-17T18:49:17.323829+00:00"
+    "fetched_at": "2026-12-17T21:18:45.354267+00:00"
    }
   },
   {
@@ -3447,7 +3052,7 @@
     "market_open": false,
     "symbol": "9831.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-17T18:49:17.323829+00:00"
+    "fetched_at": "2026-12-17T21:18:45.354267+00:00"
    }
   },
   {
@@ -3551,7 +3156,7 @@
     "market_open": false,
     "symbol": "3774.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-17T18:49:17.323829+00:00"
+    "fetched_at": "2026-12-17T21:18:45.354267+00:00"
    }
   }
  ]

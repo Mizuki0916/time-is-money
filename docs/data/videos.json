@@ -1,6 +1,67 @@
 {
- "generated_at": "2026-12-18T03:50:21.673233+09:00",
+ "generated_at": "2026-12-18T06:19:51.982322+09:00",
  "videos": [
+  {
+   "video_id": "8bEOSPW1jws",
+   "title": "12/16【日本株木っ端微塵‼️半導体株また騙し上げ⁉️】日経平均年末確定⁉️でバリュー株も安い。キオクシア往復ビンタ。ドル円161円。米国株、ナスダック、ハイテク株荒れる。仮想通貨BTC弱",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "published": "2026-12-16T14:38:20+00:00",
+   "overview": "日経平均は前場の暴落からショートカバーを巻き込んで急反発したものの、年末特有の損益通算売りや需給悪化により半導体株やバリュー株全体で不安定な値動きが続いています。Sho氏は、安易な高値掴みを避けつつ、年末の投げ売りが一巡した優良銘柄を段階的に仕込む中長期戦略を推奨。個別ではソフトバンクグループやキオクシア、東京エレクトロンなどのテクニカル形状や需給動向を細かく分析・解説しています。",
+   "market_view": "前場の投げ売りから空売り比率高止まりに伴うショートカバーで急反発したが、依然として需給悪化や年末の損益通算売りが続いており、本格反転には警戒が必要。",
+   "market": "JP",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "ソフトバンクグループ",
+     "ticker": "9984",
+     "stance": "neutral",
+     "timestamp": "10:37"
+    },
+    {
+     "name": "キオクシアホールディングス",
+     "ticker": "285A",
+     "stance": "bearish",
+     "timestamp": "07:46"
+    },
+    {
+     "name": "東京エレクトロン",
+     "ticker": "8035",
+     "stance": "neutral",
+     "timestamp": "15:52"
+    },
+    {
+     "name": "フジクラ",
+     "ticker": "5803",
+     "stance": "bearish",
+     "timestamp": "20:04"
+    },
+    {
+     "name": "任天堂",
+     "ticker": "7974",
+     "stance": "bullish",
+     "timestamp": "24:30"
+    }
+   ]
+  },
+  {
+   "video_id": "ziy3N_agUcQ",
+   "title": "【日経平均】再び謎の反発 ショートカバーか？ 安易なエントリーはするな NVIDIA・サンディスク・キオクシア・ソフトバンクグループ・東京エレクトロン",
+   "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
+   "channel_name": "Trader's Lab",
+   "channel_short": "TL",
+   "slot": 1,
+   "published": "2026-12-16T11:16:37+00:00",
+   "overview": "",
+   "market_view": "",
+   "market": "",
+   "no_transcript": true,
+   "skip_reason": "この動画には字幕がありません",
+   "picks": []
+  },
   {
    "video_id": "fkGR-35Pcio",
    "title": "12/15【日本株空売り激減‼️半導体株投げ売り加速で日経平均再警戒。キオクシア暴落助からない⁉️ドル円161円。米国株、ナスダック、ハイテク株SQ荒れるか。仮想通貨BTC弱",
@@ -68,34 +129,6 @@
      "ticker": "5411",
      "stance": "neutral",
      "timestamp": "1:04:54"
-    }
-   ]
-  },
-  {
-   "video_id": "0X3S7IcW93c",
-   "title": "12/15【日本株空売り激減‼️半導体株投げ売り加速で日経平均再警戒。キオクシア暴落助からない⁉️ドル円161円。米国株、ナスダック、ハイテク株SQ荒れるか。仮想通貨BTC弱",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "published": "2026-12-15T09:15:01+00:00",
-   "overview": "日経平均株価は半導体株の投げ売りや需給悪化の影響を受け大幅下落しました。二市合計の信用売り残が8000億円を下回り上昇の燃料が枯渇する中、評価損益率の悪化や移動平均線のデッドクロスが下落圧力を強めています。解説者は2018年相場との類似性を指摘し、年末にかけて損益通算や信用期日に伴うさらなる投げ売りに警戒を促しています。",
-   "market_view": "信用買い残が膨らむ一方で売り残が激減しており、年末にかけて半導体株を中心に損益通算や期日到来に伴う投げ売りが出やすい地合いとなっています。",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "日経平均株価",
-     "ticker": "N225",
-     "stance": "bearish",
-     "timestamp": "01:03"
-    },
-    {
-     "name": "キオクシアホールディングス",
-     "ticker": "285A",
-     "stance": "bearish",
-     "timestamp": "34:12"
     }
    ]
   },
@@ -194,82 +227,6 @@
      "ticker": "3038",
      "stance": "neutral",
      "timestamp": "03:15"
-    }
-   ]
-  },
-  {
-   "video_id": "gGpzC1EKCTE",
-   "title": "【日経平均】 データセンター建設一時停止で暴落 下抜けリスク警戒 NVIDIA・サンディスク・キオクシア・アドバンテスト・東京エレクトロン・ソフトバンクグループ・ファーストリテイリング・リクルート・他",
-   "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-   "channel_name": "Trader's Lab",
-   "channel_short": "TL",
-   "slot": 1,
-   "published": "2026-12-11T11:29:20+00:00",
-   "overview": "日経平均や米国主要指数は全面安となり、AI半導体株にとどまらず内需株まで売られる質の悪い下落トレンドが続いています。チャート上は下落のN波動が継続しており、週明け以降も11月の安値を試すリスクへの警戒が必要です。動画内では下げ基調を利用したヘッジ売りや様子見を推奨しており、初心者による安易な押し目買い(新規ロング)は厳禁としています。",
-   "market_view": "日経平均や米主要指数は明確な下落トレンドが継続しており、11月安値を試すリスクが高まっています。全般的に売り圧力が強いため安易なリバウンド狙いの買いは控え、様子見かヘッジ売りで対処すべき相場環境です。",
-   "market": "MIX",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "NVIDIA",
-     "ticker": "NVDA",
-     "stance": "bearish",
-     "timestamp": "25:01"
-    },
-    {
-     "name": "サンディスク",
-     "ticker": "SNDK",
-     "stance": "bearish",
-     "timestamp": "27:40"
-    },
-    {
-     "name": "キオクシアホールディングス",
-     "ticker": "285A",
-     "stance": "neutral",
-     "timestamp": "29:02"
-    },
-    {
-     "name": "アドバンテスト",
-     "ticker": "6857",
-     "stance": "bearish",
-     "timestamp": "31:52"
-    },
-    {
-     "name": "東京エレクトロン",
-     "ticker": "8035",
-     "stance": "bearish",
-     "timestamp": "33:00"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "ticker": "9984",
-     "stance": "neutral",
-     "timestamp": "34:20"
-    },
-    {
-     "name": "イビデン",
-     "ticker": "4062",
-     "stance": "bearish",
-     "timestamp": "35:05"
-    },
-    {
-     "name": "ファーストリテイリング",
-     "ticker": "9983",
-     "stance": "bearish",
-     "timestamp": "35:56"
-    },
-    {
-     "name": "ベイカレント",
-     "ticker": "6532",
-     "stance": "neutral",
-     "timestamp": "36:34"
-    },
-    {
-     "name": "リクルートホールディングス",
-     "ticker": "6098",
-     "stance": "bearish",
-     "timestamp": "36:46"
     }
    ]
   },
