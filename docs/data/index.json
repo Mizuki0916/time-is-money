@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T12:48:51.157818+09:00",
+ "generated_at": "2026-12-19T13:45:43.196938+09:00",
  "channels": [
   {
    "id": "UCsaeHha7ai_NNX8or8Jyb-g",
@@ -35,12 +35,12 @@
   }
  ],
  "stats": {
-  "stocks": 24,
-  "videos": 7,
-  "videos_this_week": 6,
+  "stocks": 25,
+  "videos": 8,
+  "videos_this_week": 7,
   "bullish_lead": 15,
   "split": 4,
-  "skipped": 1
+  "skipped": 0
  },
  "stocks": [
   {
@@ -133,6 +133,27 @@
      ],
      "timestamp": "08:47",
      "seconds": 527,
+     "confidence": "high"
+    },
+    {
+     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
+     "channel_name": "Trader's Lab",
+     "channel_short": "TL",
+     "slot": 1,
+     "video_id": "ziy3N_agUcQ",
+     "video_title": "【日経平均】再び謎の反発 ショートカバーか？ 安易なエントリーはするな NVIDIA・サンディスク・キオクシア・ソフトバンクグループ・東京エレクトロン",
+     "published": "2026-12-16T11:16:37+00:00",
+     "stance": "neutral",
+     "stance_note": "好材料で急騰も下落トレンド内の戻りに留まる",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "AI関連の好材料で大幅高となったが直近高値を越えられず上値の重さが目立っている。",
+      "巨大な下落N波動の中の単なる戻りに過ぎず25日線や抵抗線が上値に待ち構えている。"
+     ],
+     "timestamp": "32:33",
+     "seconds": 1953,
      "confidence": "high"
     }
    ],
@@ -451,6 +472,27 @@
      "timestamp": "14:50",
      "seconds": 890,
      "confidence": "medium"
+    },
+    {
+     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
+     "channel_name": "Trader's Lab",
+     "channel_short": "TL",
+     "slot": 1,
+     "video_id": "ziy3N_agUcQ",
+     "video_title": "【日経平均】再び謎の反発 ショートカバーか？ 安易なエントリーはするな NVIDIA・サンディスク・キオクシア・ソフトバンクグループ・東京エレクトロン",
+     "published": "2026-12-16T11:16:37+00:00",
+     "stance": "bearish",
+     "stance_note": "反発も上値抵抗線が控え下げ基調は不変",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "急落後に一時戻したものの5日線や25日線に押さえ込まれており下げ基調の流れは継続している。",
+      "信用買い残が5000万株を超えており機関投資家の空売りも多いため需給悪化が懸念される。"
+     ],
+     "timestamp": "29:16",
+     "seconds": 1756,
+     "confidence": "high"
     }
    ],
    "consensus": {
@@ -959,6 +1001,27 @@
      "timestamp": "32:42",
      "seconds": 1962,
      "confidence": "medium"
+    },
+    {
+     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
+     "channel_name": "Trader's Lab",
+     "channel_short": "TL",
+     "slot": 1,
+     "video_id": "ziy3N_agUcQ",
+     "video_title": "【日経平均】再び謎の反発 ショートカバーか？ 安易なエントリーはするな NVIDIA・サンディスク・キオクシア・ソフトバンクグループ・東京エレクトロン",
+     "published": "2026-12-16T11:16:37+00:00",
+     "stance": "bearish",
+     "stance_note": "安値割れで調整局面が継続し上値が重い",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "11月20日につけた安値を明確に下回っておりAI半導体関連の減速懸念が解消されていない。",
+      "明確な買われる水準が見当たらず80ドル台後半から90ドル前後まで下落が続く可能性がある。"
+     ],
+     "timestamp": "26:53",
+     "seconds": 1613,
+     "confidence": "high"
     },
     {
      "channel_id": "UCt7qqCkTFFRfKjXzwqUXq4g",
@@ -1631,6 +1694,27 @@
      ],
      "timestamp": "35:36",
      "seconds": 2136,
+     "confidence": "medium"
+    },
+    {
+     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
+     "channel_name": "Trader's Lab",
+     "channel_short": "TL",
+     "slot": 1,
+     "video_id": "ziy3N_agUcQ",
+     "video_title": "【日経平均】再び謎の反発 ショートカバーか？ 安易なエントリーはするな NVIDIA・サンディスク・キオクシア・ソフトバンクグループ・東京エレクトロン",
+     "published": "2026-12-16T11:16:37+00:00",
+     "stance": "bearish",
+     "stance_note": "下落N波動形成で調整局面が長期化",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "25日移動平均線が下向きで推移しており戻り売りが効いているため下げ基調が継続している。",
+      "チャート上で下落のN波動を形成しておりどこで下げ止まるか分からず調整が長引く見通し。"
+     ],
+     "timestamp": "28:26",
+     "seconds": 1706,
      "confidence": "medium"
     }
    ],
@@ -2335,6 +2419,111 @@
     "symbol": "7261.T",
     "source": "yahoo",
     "fetched_at": "2026-12-19T03:48:51.212794+00:00"
+   }
+  },
+  {
+   "key": "JP:9501",
+   "name": "東京電力",
+   "name_en": "Tokyo Electric Power Company Holdings, Incorporated",
+   "ticker": "9501",
+   "market": "JP",
+   "mentions": [
+    {
+     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
+     "channel_name": "Trader's Lab",
+     "channel_short": "TL",
+     "slot": 1,
+     "video_id": "ziy3N_agUcQ",
+     "video_title": "【日経平均】再び謎の反発 ショートカバーか？ 安易なエントリーはするな NVIDIA・サンディスク・キオクシア・ソフトバンクグループ・東京エレクトロン",
+     "published": "2026-12-16T11:16:37+00:00",
+     "stance": "bearish",
+     "stance_note": "後場急騰も25日線下向きで下落トレンド継続",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "後場に急騰したものの25日移動平均線は下向きであり戻り売りで打ち返されるリスクが高い。",
+      "週足チャートも下落トレンドを示しており直近安値や7000円台の節目を割るとさらなる調整へ。"
+     ],
+     "timestamp": "34:41",
+     "seconds": 2081,
+     "confidence": "high"
+    }
+   ],
+   "consensus": {
+    "bullish": 0,
+    "bearish": 1,
+    "neutral": 0
+   },
+   "voices": 1,
+   "split": false,
+   "last_mentioned": "2026-12-16T11:16:37+00:00",
+   "channel_ids": [
+    "UCsaeHha7ai_NNX8or8Jyb-g"
+   ],
+   "price": {
+    "date": "2026-12-18",
+    "close": 482.9,
+    "change_pct": -0.72,
+    "live": null,
+    "live_change_pct": null,
+    "live_time": null,
+    "volume": 46315200,
+    "volume_ratio": 1.49,
+    "rsi14": 63.7,
+    "rsi_zone": "中立",
+    "ma25": 434.62,
+    "ma75": 486.51,
+    "trend": "戻り歩調",
+    "pos52": 21,
+    "spark": [
+     498.1,
+     500.0,
+     505.5,
+     496.9,
+     487.2,
+     495.1,
+     460.6,
+     453.0,
+     442.5,
+     446.2,
+     410.1,
+     427.4,
+     446.4,
+     448.3,
+     456.1,
+     451.7,
+     442.7,
+     424.5,
+     425.9,
+     418.2,
+     415.5,
+     415.3,
+     415.2,
+     422.2,
+     433.9,
+     434.3,
+     443.0,
+     440.3,
+     453.5,
+     421.8,
+     415.2,
+     413.9,
+     416.7,
+     411.8,
+     408.7,
+     441.1,
+     460.8,
+     470.0,
+     486.4,
+     482.9
+    ],
+    "currency": "JPY",
+    "exchange_name": "Tokyo",
+    "market_open": false,
+    "symbol": "9501.T",
+    "source": "yahoo",
+    "fetched_at": "2026-12-19T04:45:43.234897+00:00"
    }
   },
   {

@@ -412,13 +412,98 @@
    "channel_name": "Trader's Lab",
    "channel_short": "TL",
    "slot": 1,
-   "no_transcript": true,
-   "skip_reason": "この動画には字幕がありません",
-   "attempts": 1,
-   "overview": "",
-   "market_view": "",
-   "market": "",
-   "picks": []
+   "no_transcript": false,
+   "skip_reason": "",
+   "overview": "日経平均やTOPIXをはじめ、米国主要指数および注目個別銘柄のテクニカル分析を行っている動画です。相場全体は依然として下げ基調(下落トレンド)が続いており、後場の反発も単なるショートカバーに過ぎないと指摘しています。AI半導体関連株を中心に調整が長引く可能性が高いため、安易な買いエントリーを避け、現金比率を高めた短期売買軸の立ち回りを推奨しています。",
+   "market_view": "日経平均・TOPIXおよび米主要指数は依然として下げ基調が継続しており、反発は一時的なショートカバーに過ぎず、年明け以降も下押しリスクへの警戒が必要です。",
+   "market": "MIX",
+   "picks": [
+    {
+     "name": "エヌビディア",
+     "name_en": "NVIDIA Corporation",
+     "ticker": "NVDA",
+     "market": "US",
+     "stance": "bearish",
+     "stance_note": "安値割れで調整局面が継続し上値が重い",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "11月20日につけた安値を明確に下回っておりAI半導体関連の減速懸念が解消されていない。",
+      "明確な買われる水準が見当たらず80ドル台後半から90ドル前後まで下落が続く可能性がある。"
+     ],
+     "timestamp": "26:53",
+     "confidence": "high"
+    },
+    {
+     "name": "サンディスク",
+     "name_en": "SanDisk",
+     "ticker": "",
+     "market": "US",
+     "stance": "bearish",
+     "stance_note": "下落N波動形成で調整局面が長期化",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "25日移動平均線が下向きで推移しており戻り売りが効いているため下げ基調が継続している。",
+      "チャート上で下落のN波動を形成しておりどこで下げ止まるか分からず調整が長引く見通し。"
+     ],
+     "timestamp": "28:26",
+     "confidence": "medium"
+    },
+    {
+     "name": "キオクシア",
+     "name_en": "Kioxia Holdings Corporation",
+     "ticker": "285A",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "反発も上値抵抗線が控え下げ基調は不変",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "急落後に一時戻したものの5日線や25日線に押さえ込まれており下げ基調の流れは継続している。",
+      "信用買い残が5000万株を超えており機関投資家の空売りも多いため需給悪化が懸念される。"
+     ],
+     "timestamp": "29:16",
+     "confidence": "high"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "name_en": "SoftBank Group Corp.",
+     "ticker": "9984",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "好材料で急騰も下落トレンド内の戻りに留まる",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "AI関連の好材料で大幅高となったが直近高値を越えられず上値の重さが目立っている。",
+      "巨大な下落N波動の中の単なる戻りに過ぎず25日線や抵抗線が上値に待ち構えている。"
+     ],
+     "timestamp": "32:33",
+     "confidence": "high"
+    },
+    {
+     "name": "東京電力",
+     "name_en": "Tokyo Electric Power Company Holdings, Incorporated",
+     "ticker": "9501",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "後場急騰も25日線下向きで下落トレンド継続",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "後場に急騰したものの25日移動平均線は下向きであり戻り売りで打ち返されるリスクが高い。",
+      "週足チャートも下落トレンドを示しており直近安値や7000円台の節目を割るとさらなる調整へ。"
+     ],
+     "timestamp": "34:41",
+     "confidence": "high"
+    }
+   ]
   },
   {
    "video_id": "TpXJg1VsFn8",

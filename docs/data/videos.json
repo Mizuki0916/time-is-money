@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T12:49:48.631055+09:00",
+ "generated_at": "2026-12-19T13:45:44.258981+09:00",
  "videos": [
   {
    "video_id": "TpXJg1VsFn8",
@@ -281,12 +281,43 @@
    "channel_short": "TL",
    "slot": 1,
    "published": "2026-12-16T11:16:37+00:00",
-   "overview": "",
-   "market_view": "",
-   "market": "",
-   "no_transcript": true,
-   "skip_reason": "この動画には字幕がありません",
-   "picks": []
+   "overview": "日経平均やTOPIXをはじめ、米国主要指数および注目個別銘柄のテクニカル分析を行っている動画です。相場全体は依然として下げ基調(下落トレンド)が続いており、後場の反発も単なるショートカバーに過ぎないと指摘しています。AI半導体関連株を中心に調整が長引く可能性が高いため、安易な買いエントリーを避け、現金比率を高めた短期売買軸の立ち回りを推奨しています。",
+   "market_view": "日経平均・TOPIXおよび米主要指数は依然として下げ基調が継続しており、反発は一時的なショートカバーに過ぎず、年明け以降も下押しリスクへの警戒が必要です。",
+   "market": "MIX",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "エヌビディア",
+     "ticker": "NVDA",
+     "stance": "bearish",
+     "timestamp": "26:53"
+    },
+    {
+     "name": "サンディスク",
+     "ticker": "",
+     "stance": "bearish",
+     "timestamp": "28:26"
+    },
+    {
+     "name": "キオクシア",
+     "ticker": "285A",
+     "stance": "bearish",
+     "timestamp": "29:16"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "ticker": "9984",
+     "stance": "neutral",
+     "timestamp": "32:33"
+    },
+    {
+     "name": "東京電力",
+     "ticker": "9501",
+     "stance": "bearish",
+     "timestamp": "34:41"
+    }
+   ]
   },
   {
    "video_id": "Lav-vJQcjH8",
