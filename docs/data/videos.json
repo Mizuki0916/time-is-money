@@ -1,6 +1,226 @@
 {
- "generated_at": "2026-12-19T03:39:04.753418+09:00",
+ "generated_at": "2026-12-19T12:49:48.631055+09:00",
  "videos": [
+  {
+   "video_id": "TpXJg1VsFn8",
+   "title": "ソフトバンクグループ（9984）株式テクニカルチャート分析",
+   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
+   "channel_name": "トレーダーTOMO",
+   "channel_short": "TOMO",
+   "slot": 2,
+   "published": "2026-12-19T01:00:08+00:00",
+   "overview": "米国市場での株価上昇やナスダック高を受け、日本市場も上昇スタートが期待される地合いとなっています。動画内ではソフトバンクグループ(9984)を中心に分析し、出資先OpenAIのIPO観測や信用売りの増加に伴うショートカバー期待、良好なテクニカル形状から買い目を狙える銘柄として解説しています。その他、マイクロンやアンソロピック、日経平均のチャート動向についても触れられています。",
+   "market_view": "米国株の続伸を受けて日経平均も上昇スタートが見込まれ、4時間足での逆三尊完成による下落トレンド終焉と底打ち転換が期待される地合いです。",
+   "market": "MIX",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "ソフトバンクグループ",
+     "ticker": "9984",
+     "stance": "bullish",
+     "timestamp": "04:38"
+    },
+    {
+     "name": "日経平均株価",
+     "ticker": "998407",
+     "stance": "bullish",
+     "timestamp": "03:51"
+    },
+    {
+     "name": "マイクロン・テクノロジー",
+     "ticker": "MU",
+     "stance": "bullish",
+     "timestamp": "00:49"
+    },
+    {
+     "name": "アンソロピック",
+     "ticker": "",
+     "stance": "bullish",
+     "timestamp": "01:23"
+    }
+   ]
+  },
+  {
+   "video_id": "8-iGBOYFgfM",
+   "title": "12/18【日本株ついに急騰開始か⁉半導体株急騰で日経平均大幅高‼️】海外勢は日本株大量売却。キオクシア下落。ドル円162円。米国株、ナスダック、ハイテク株急伸。仮想通貨BTC弱",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "published": "2026-12-18T14:04:34+00:00",
+   "overview": "動画では、日経平均株価が716円高と大幅続進する中、年末特有の投げ売り一巡に伴う反発の動きや主要個別銘柄の動向が分析されています。マイクロン・テクノロジーの決算後の株価下落を受けたキオクシアの連安など反導体関連のまち待ちな動きに対し、投げ売りされていた銘柄の買い戻しや信用需給の改善が確認されています。配信者は目先の短期トレードではなく、来年に向けた中長期での仕込み時であると強調しています。",
+   "market_view": "日経平均は大幅高で年末のフライング上げが入った可能性があり、信用の投げ売りを吸収して上昇が持続するかが焦点。信用買い残減と空売り増による需給改善銘柄に注目。",
+   "market": "JP",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "キオクシア",
+     "ticker": "285A",
+     "stance": "bearish",
+     "timestamp": "02:48"
+    },
+    {
+     "name": "マイクロン・テクノロジー",
+     "ticker": "MU",
+     "stance": "bearish",
+     "timestamp": "04:28"
+    },
+    {
+     "name": "任天堂",
+     "ticker": "7974",
+     "stance": "bullish",
+     "timestamp": "12:38"
+    },
+    {
+     "name": "TDK",
+     "ticker": "6762",
+     "stance": "bullish",
+     "timestamp": "21:46"
+    },
+    {
+     "name": "東京エレクトロン",
+     "ticker": "8035",
+     "stance": "bullish",
+     "timestamp": "27:54"
+    },
+    {
+     "name": "イビデン",
+     "ticker": "4062",
+     "stance": "neutral",
+     "timestamp": "36:55"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "ticker": "9984",
+     "stance": "bullish",
+     "timestamp": "48:17"
+    }
+   ]
+  },
+  {
+   "video_id": "KXpKZ6Ni6mE",
+   "title": "【日経平均】モメチン&パチンコ相場 来年の値動きを見据えろ  NVIDIA・サンディスク・キオクシア・アドバンテスト・ソフトバンクグループ・東京エレクトロン・セグエ・オンコリスバイオ",
+   "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
+   "channel_name": "Trader's Lab",
+   "channel_short": "TL",
+   "slot": 1,
+   "published": "2026-12-18T11:55:15+00:00",
+   "overview": "年内相場は日銀会合を通過して大きな動向がなく、年末に向けて6万円から6万2000円台のレンジ相場が続くと分析しています。米国市場や国内の主力半導体株は対局で下落基調の戻り売り局面にあり、年明け以降の更なる下落へ警戒を呼びかけています。全体地合いが乱高下する中でも上位足で上昇トレンドを保つセキュリティやバイオ株など一部の個別銘柄を評価しています。",
+   "market_view": "日経平均は年内レンジ推移が見込まれるが、6万2000円を明確に超えない限り下落基調は否定できず、年明け以降の調整リスクに警戒が必要である。",
+   "market": "MIX",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "NVIDIA",
+     "ticker": "NVDA",
+     "stance": "bearish",
+     "timestamp": "32:42"
+    },
+    {
+     "name": "サンディスク",
+     "ticker": "SNDK",
+     "stance": "bearish",
+     "timestamp": "35:36"
+    },
+    {
+     "name": "キオクシアホールディングス",
+     "ticker": "285A",
+     "stance": "neutral",
+     "timestamp": "36:34"
+    },
+    {
+     "name": "アドバンテスト",
+     "ticker": "6857",
+     "stance": "neutral",
+     "timestamp": "37:44"
+    },
+    {
+     "name": "東京エレクトロン",
+     "ticker": "8035",
+     "stance": "bearish",
+     "timestamp": "38:58"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "ticker": "9984",
+     "stance": "bearish",
+     "timestamp": "40:14"
+    },
+    {
+     "name": "セグエグループ",
+     "ticker": "3968",
+     "stance": "bullish",
+     "timestamp": "42:08"
+    },
+    {
+     "name": "オンコリスバイオファーマ",
+     "ticker": "4588",
+     "stance": "bullish",
+     "timestamp": "42:35"
+    }
+   ]
+  },
+  {
+   "video_id": "zjj6Davh8UY",
+   "title": "今日の活況銘柄を見てみる！（キオクシア・ソフトバンクグループ・フジクラ・イビデン・アドバンテスト・任天堂・ソニーなど）株式テクニカルチャート分析",
+   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
+   "channel_name": "トレーダーTOMO",
+   "channel_short": "TOMO",
+   "slot": 2,
+   "published": "2026-12-18T07:54:45+00:00",
+   "overview": "本動画では、日銀金融政策決定会合や米国市場の動向を踏まえ、東京市場の活況銘柄に対するテクニカル分析を行っています。半導体関連のキオクシアやアドバンテストは節目価格や需給環境に着目した分析がなされ、ソフトバンクグループの底堅さや、メモリ価格失速が追い風となる任天堂・ソニーの見通しについて解説されています。",
+   "market_view": "日銀の利上げ実施は市場の想定通りであり、来週に向けクリスマスラリーによる上昇が期待される局面です。",
+   "market": "JP",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "キオクシア",
+     "ticker": "285A",
+     "stance": "bullish",
+     "timestamp": "06:53"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "ticker": "9984",
+     "stance": "bullish",
+     "timestamp": "08:47"
+    },
+    {
+     "name": "フジクラ",
+     "ticker": "5803",
+     "stance": "neutral",
+     "timestamp": "10:19"
+    },
+    {
+     "name": "イビデン",
+     "ticker": "4062",
+     "stance": "neutral",
+     "timestamp": "11:05"
+    },
+    {
+     "name": "アドバンテスト",
+     "ticker": "6857",
+     "stance": "bullish",
+     "timestamp": "11:32"
+    },
+    {
+     "name": "任天堂",
+     "ticker": "7974",
+     "stance": "bullish",
+     "timestamp": "13:45"
+    },
+    {
+     "name": "ソニーグループ",
+     "ticker": "6758",
+     "stance": "bullish",
+     "timestamp": "15:06"
+    }
+   ]
+  },
   {
    "video_id": "bGUX_ofzGd8",
    "title": "12/17【日本株ついに急騰開始か⁉半導体株急騰で日経平均大幅高‼️】海外勢は日本株大量売却。キオクシア急騰。ドル円162円。米国株、ナスダック、ハイテク株急伸。仮想通貨BTC弱",
@@ -54,46 +274,6 @@
    ]
   },
   {
-   "video_id": "WqmpY8s7iTg",
-   "title": "12/17【日本株ついに急騰開始か⁉半導体株急騰で日経平均大幅高‼️】海外勢は日本株大量売却。キオクシア急騰。ドル円162円。米国株、ナスダック、ハイテク株急伸。仮想通貨BTC弱",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "published": "2026-12-17T09:15:01+00:00",
-   "overview": "日経平均株価が1732円高と大幅に急反発する中、9時半から10時台の下げ渋りを確認して新規にポジションを取った状況を解説しています。一方で、信用の空売り燃料の枯渇や評価損益率の悪化、海外投資家の日本株売り越しなど、10月からの暴落条件は完全には解消されていません。マイクロン決算や年末特有の投げ売り需要も控える中、今回の反発がフライング上げである可能性も考慮し、キャッシュ余力を残した慎重な立ち回りが求められています。",
-   "market_view": "日経平均はPER15倍台を回復し急反発したものの、空売り残高の不足からショートカバーの持続性には懸念が残ります。PER16倍ラインが強固な上値抵抗となるほか、海外勢の売り越しや年末の損益通算売りを踏まえると、年明けにかけて乱高下への警戒が必要です。",
-   "market": "MIX",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "日経平均株価",
-     "ticker": "",
-     "stance": "neutral",
-     "timestamp": "01:20"
-    },
-    {
-     "name": "キオクシア",
-     "ticker": "285A",
-     "stance": "neutral",
-     "timestamp": "32:30"
-    },
-    {
-     "name": "アドバンテスト",
-     "ticker": "6857",
-     "stance": "neutral",
-     "timestamp": "31:39"
-    },
-    {
-     "name": "イビデン",
-     "ticker": "6920",
-     "stance": "neutral",
-     "timestamp": "33:20"
-    }
-   ]
-  },
-  {
    "video_id": "ziy3N_agUcQ",
    "title": "【日経平均】再び謎の反発 ショートカバーか？ 安易なエントリーはするな NVIDIA・サンディスク・キオクシア・ソフトバンクグループ・東京エレクトロン",
    "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
@@ -107,64 +287,6 @@
    "no_transcript": true,
    "skip_reason": "この動画には字幕がありません",
    "picks": []
-  },
-  {
-   "video_id": "-tZJ46OZ_Wo",
-   "title": "【日経平均】 謎の急反発 下げ基調は変わらず 意識するのはこれNVIDIA・サンディスク・キオクシア・アドバンテスト・東京エレクトロン・フジクラ",
-   "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-   "channel_name": "Trader's Lab",
-   "channel_short": "TL",
-   "slot": 1,
-   "published": "2026-12-14T11:00:23+00:00",
-   "overview": "日経平均は週明けに一時的な急反発を見せたものの、依然として25日移動平均線を下回る下落基調が継続していると解説。空売り比率や裁定買い残の高止まり、イベント控えによる上値の重さが指摘されています。個別銘柄でもNVIDIAやフジクラなど主力・AI関連株のテクニカル悪化が顕著であり、全体として戻り売り警戒の姿勢が示されています。",
-   "market_view": "日銀政策金利発表などのイベント通過待ちで短期はもみ合いやすいが、テクニカル的には下落トレンド継続中で戻り売り圧力が強い展開。",
-   "market": "MIX",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "日経平均",
-     "ticker": "998407",
-     "stance": "bearish",
-     "timestamp": "09:47"
-    },
-    {
-     "name": "NVIDIA",
-     "ticker": "NVDA",
-     "stance": "bearish",
-     "timestamp": "25:28"
-    },
-    {
-     "name": "サンディスク",
-     "ticker": "SNDK",
-     "stance": "bearish",
-     "timestamp": "26:50"
-    },
-    {
-     "name": "キオクシア",
-     "ticker": "285A",
-     "stance": "neutral",
-     "timestamp": "27:36"
-    },
-    {
-     "name": "アドバンテスト",
-     "ticker": "6857",
-     "stance": "bearish",
-     "timestamp": "30:03"
-    },
-    {
-     "name": "東京エレクトロン",
-     "ticker": "8035",
-     "stance": "bearish",
-     "timestamp": "30:48"
-    },
-    {
-     "name": "フジクラ",
-     "ticker": "5803",
-     "stance": "bearish",
-     "timestamp": "31:08"
-    }
-   ]
   },
   {
    "video_id": "Lav-vJQcjH8",
@@ -203,122 +325,6 @@
      "ticker": "3038",
      "stance": "neutral",
      "timestamp": "03:15"
-    }
-   ]
-  },
-  {
-   "video_id": "Low19wy5f8c",
-   "title": "今日のデイトレード振り返り（12/11日経暴落スタート相場）",
-   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-   "channel_name": "トレーダーTOMO",
-   "channel_short": "TOMO",
-   "slot": 2,
-   "published": "2026-12-11T11:00:26+00:00",
-   "overview": "大幅ギャップダウンとメジャーSQが重なった相場におけるデイトレードの実戦結果を振り返る動画です。アシックスやアドバンテスト、ソフトバンクグループ等の売買例を挙げ、節目のラインや板状況に応じたエントリー判断、根拠が崩れた際の迅速な損切りと利確の徹底について解説しています。また地合いが重い局面では無駄なエントリーを避ける重要性を強調しています。",
-   "market_view": "メジャーSQや先物安による大幅ギャップダウンでスタートし、後場にかけても買い上がりの勢いや出来高が乏しく上値の重い相場環境でした。",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "アシックス",
-     "ticker": "7936",
-     "stance": "neutral",
-     "timestamp": "01:05"
-    },
-    {
-     "name": "アドバンテスト",
-     "ticker": "6857",
-     "stance": "bullish",
-     "timestamp": "02:09"
-    },
-    {
-     "name": "M&Aロイヤルアドバイザリー",
-     "ticker": "669A",
-     "stance": "neutral",
-     "timestamp": "02:58"
-    },
-    {
-     "name": "ゼンショーホールディングス",
-     "ticker": "7550",
-     "stance": "neutral",
-     "timestamp": "04:03"
-    },
-    {
-     "name": "太陽誘電",
-     "ticker": "6976",
-     "stance": "neutral",
-     "timestamp": "04:34"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "ticker": "9984",
-     "stance": "neutral",
-     "timestamp": "05:07"
-    }
-   ]
-  },
-  {
-   "video_id": "YrOdR-AzzX4",
-   "title": "日経平均終値ー2249円　全面安・・・今日の活況銘柄を見てみる！（キオクシア・フジクラ・古河電工・太陽誘電・イビデン・東京エレクトロン・アドバンテストなど）株式テクニカルチャート分析",
-   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-   "channel_name": "トレーダーTOMO",
-   "channel_short": "TOMO",
-   "slot": 2,
-   "published": "2026-12-11T07:40:14+00:00",
-   "overview": "日経平均が2,249円安の全面安となった相場環境について解説。米国のデータセンター建設一時停止ニュースや高止まりするCPIインフレ率、メジャーSQや週末に伴うポジション解消などが下落要因として挙げられています。主要活況銘柄のチャートや需給を分析し、日経平均をはじめ足型崩壊が目立つため無理なリバウンド狙いは控え、現金比率を高めつつ損切りラインの確認と資金管理の徹底を推奨しています。",
-   "market_view": "日経平均のチャート足型が崩れており早期の急回復は容易ではないため、無理なリバウンド狙いを避け足型回復まで現金比率を高めてポジション管理を徹底すべきとの見解。",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "キオクシア",
-     "ticker": "285A",
-     "stance": "neutral",
-     "timestamp": "06:31"
-    },
-    {
-     "name": "フジクラ",
-     "ticker": "5803",
-     "stance": "neutral",
-     "timestamp": "08:06"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "ticker": "9984",
-     "stance": "bullish",
-     "timestamp": "08:38"
-    },
-    {
-     "name": "太陽誘電",
-     "ticker": "6976",
-     "stance": "neutral",
-     "timestamp": "09:24"
-    },
-    {
-     "name": "イビデン",
-     "ticker": "4062",
-     "stance": "neutral",
-     "timestamp": "09:55"
-    },
-    {
-     "name": "古河電気工業",
-     "ticker": "5801",
-     "stance": "bearish",
-     "timestamp": "10:43"
-    },
-    {
-     "name": "東京エレクトロン",
-     "ticker": "8035",
-     "stance": "neutral",
-     "timestamp": "11:50"
-    },
-    {
-     "name": "アドバンテスト",
-     "ticker": "6857",
-     "stance": "bearish",
-     "timestamp": "13:09"
     }
    ]
   },
