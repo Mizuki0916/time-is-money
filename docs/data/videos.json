@@ -1,6 +1,100 @@
 {
- "generated_at": "2026-12-20T10:05:05.720055+09:00",
+ "generated_at": "2026-12-20T11:09:10.882232+09:00",
  "videos": [
+  {
+   "video_id": "wqbt9qvGs3U",
+   "title": "ついにクリスマスラリースタート！？明日注目の銘柄を見ていく！（キオクシア・アドバンテスト・太陽誘電・サイバーセキュリティクラウド・セキュアヴェイル・任天堂など）株式テクニカルチャート分析",
+   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
+   "channel_name": "トレーダーTOMO",
+   "channel_short": "TOMO",
+   "slot": 2,
+   "published": "2026-12-20T01:10:10+00:00",
+   "overview": "動画では、クリスマスラリーに向けた日経平均の展望と翌営業日に注目すべき銘柄のテクニカル・需給分析が解説されています。指数寄与度の高いアドバンテスト等の半導体株をはじめ、信用期日の通過に伴う需給改善が期待されるフィジカルAI関連、サイバーセキュリティ関連、任天堂やソニーなどの受け皿銘柄について、出来高や信用残を踏まえたデイ・短期スイング視点での戦略が提示されています。",
+   "market_view": "日経225は6万2000円付近の逆三尊完成・ネックライン抜けが焦点。年末ラリーに向けて機関投資家の買い戻しが期待されるが、デイトレを基本とした短期スイング戦略を推奨。",
+   "market": "JP",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "ソフトバンクグループ",
+     "ticker": "9984",
+     "stance": "bullish",
+     "timestamp": "03:35"
+    },
+    {
+     "name": "アドバンテスト",
+     "ticker": "6857",
+     "stance": "bullish",
+     "timestamp": "04:05"
+    },
+    {
+     "name": "キオクシアホールディングス",
+     "ticker": "285A",
+     "stance": "bullish",
+     "timestamp": "06:30"
+    },
+    {
+     "name": "安川電機",
+     "ticker": "6506",
+     "stance": "neutral",
+     "timestamp": "08:11"
+    },
+    {
+     "name": "ハーモニック・ドライブ・システムズ",
+     "ticker": "6324",
+     "stance": "neutral",
+     "timestamp": "09:35"
+    },
+    {
+     "name": "ミネベアミツミ",
+     "ticker": "6479",
+     "stance": "bullish",
+     "timestamp": "10:20"
+    },
+    {
+     "name": "太陽誘電",
+     "ticker": "6976",
+     "stance": "neutral",
+     "timestamp": "11:09"
+    },
+    {
+     "name": "任天堂",
+     "ticker": "7974",
+     "stance": "bullish",
+     "timestamp": "12:45"
+    },
+    {
+     "name": "ソニーグループ",
+     "ticker": "6758",
+     "stance": "bullish",
+     "timestamp": "13:30"
+    },
+    {
+     "name": "サイバートラスト",
+     "ticker": "4498",
+     "stance": "neutral",
+     "timestamp": "14:22"
+    },
+    {
+     "name": "サイバーセキュリティクラウド",
+     "ticker": "4493",
+     "stance": "bullish",
+     "timestamp": "15:05"
+    },
+    {
+     "name": "セキュアヴェイル",
+     "ticker": "3042",
+     "stance": "bullish",
+     "timestamp": "16:16"
+    },
+    {
+     "name": "HENNGE",
+     "ticker": "4475",
+     "stance": "bullish",
+     "timestamp": "18:18"
+    }
+   ]
+  },
   {
    "video_id": "TpXJg1VsFn8",
    "title": "ソフトバンクグループ（9984）株式テクニカルチャート分析",
@@ -160,64 +254,6 @@
      "ticker": "4588",
      "stance": "bullish",
      "timestamp": "42:35"
-    }
-   ]
-  },
-  {
-   "video_id": "zjj6Davh8UY",
-   "title": "今日の活況銘柄を見てみる！（キオクシア・ソフトバンクグループ・フジクラ・イビデン・アドバンテスト・任天堂・ソニーなど）株式テクニカルチャート分析",
-   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-   "channel_name": "トレーダーTOMO",
-   "channel_short": "TOMO",
-   "slot": 2,
-   "published": "2026-12-18T07:54:45+00:00",
-   "overview": "本動画では、日銀金融政策決定会合や米国市場の動向を踏まえ、東京市場の活況銘柄に対するテクニカル分析を行っています。半導体関連のキオクシアやアドバンテストは節目価格や需給環境に着目した分析がなされ、ソフトバンクグループの底堅さや、メモリ価格失速が追い風となる任天堂・ソニーの見通しについて解説されています。",
-   "market_view": "日銀の利上げ実施は市場の想定通りであり、来週に向けクリスマスラリーによる上昇が期待される局面です。",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "キオクシア",
-     "ticker": "285A",
-     "stance": "bullish",
-     "timestamp": "06:53"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "ticker": "9984",
-     "stance": "bullish",
-     "timestamp": "08:47"
-    },
-    {
-     "name": "フジクラ",
-     "ticker": "5803",
-     "stance": "neutral",
-     "timestamp": "10:19"
-    },
-    {
-     "name": "イビデン",
-     "ticker": "4062",
-     "stance": "neutral",
-     "timestamp": "11:05"
-    },
-    {
-     "name": "アドバンテスト",
-     "ticker": "6857",
-     "stance": "bullish",
-     "timestamp": "11:32"
-    },
-    {
-     "name": "任天堂",
-     "ticker": "7974",
-     "stance": "bullish",
-     "timestamp": "13:45"
-    },
-    {
-     "name": "ソニーグループ",
-     "ticker": "6758",
-     "stance": "bullish",
-     "timestamp": "15:06"
     }
    ]
   },

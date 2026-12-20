@@ -506,6 +506,244 @@
    ]
   },
   {
+   "video_id": "wqbt9qvGs3U",
+   "title": "ついにクリスマスラリースタート！？明日注目の銘柄を見ていく！（キオクシア・アドバンテスト・太陽誘電・サイバーセキュリティクラウド・セキュアヴェイル・任天堂など）株式テクニカルチャート分析",
+   "published": "2026-12-20T01:10:10+00:00",
+   "description": "🔽日本株オンラインサロン（現在募集停止中）\nエンジョイプランはいつでも初月無料★\n→　https://yoor.jp/door/tradertomo\n\n※ 参加プラン別のサービス内容はこちらの動画で解説しています。\n→https://youtu.be/AGZetFvA-Xk?si=Qy_ctky7kW1QSOHX\n\n株好きが集まる楽しいサロンを目指してます♪\n初心者歓迎です～ご参加お待ちしています！\n\n🔽７つの参加特典\n\n参加特典1 しこり玉　基礎編\n\n参加特典2 重要ローソク足パターン\n\n参加特典3 超重要チャートパターン\n\n参加特典4 期待値プラスでも破産する理由（資金管理の重要性）\n\n参加特典5 デイトレ・スイング銘柄の判断基準\n\n参加特典6 長期保有銘柄紹介（26年11月更新）\n\n参加特典7 ゼロから知る日本の半導体セクター\n\n\n🔽サブチャンネルもやってます＾＾\nhttps://w",
+   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
+   "channel_name": "トレーダーTOMO",
+   "channel_short": "TOMO",
+   "slot": 2,
+   "no_transcript": false,
+   "skip_reason": "",
+   "overview": "動画では、クリスマスラリーに向けた日経平均の展望と翌営業日に注目すべき銘柄のテクニカル・需給分析が解説されています。指数寄与度の高いアドバンテスト等の半導体株をはじめ、信用期日の通過に伴う需給改善が期待されるフィジカルAI関連、サイバーセキュリティ関連、任天堂やソニーなどの受け皿銘柄について、出来高や信用残を踏まえたデイ・短期スイング視点での戦略が提示されています。",
+   "market_view": "日経225は6万2000円付近の逆三尊完成・ネックライン抜けが焦点。年末ラリーに向けて機関投資家の買い戻しが期待されるが、デイトレを基本とした短期スイング戦略を推奨。",
+   "market": "JP",
+   "picks": [
+    {
+     "name": "ソフトバンクグループ",
+     "name_en": "SoftBank Group Corp.",
+     "ticker": "9984",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "日経寄与度が高く注目筆頭",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "翌営業日の注目銘柄として筆頭に挙げられており、市場全体を引っ張る展開が期待されるため。",
+      "日経平均への寄与度が高く、指数全体の上昇局面において先行指標として機能しやすいため。"
+     ],
+     "timestamp": "03:35",
+     "confidence": "medium"
+    },
+    {
+     "name": "アドバンテスト",
+     "name_en": "Advantest Corporation",
+     "ticker": "6857",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "3万円節目突破と踏み上げ期待",
+     "target_price": "30000",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "NVIDIAの上昇を受けてギャップアップスタートが濃厚であり、ダブルボトム形状から3万円の重要な節目突破を狙える位置にあるため。",
+      "信用売りの平均建値付近に位置しており、3万円を超えて上昇すると売り方の踏み上げ(ショートカバー)が発生しやすい需給状況であるため。"
+     ],
+     "timestamp": "04:05",
+     "confidence": "high"
+    },
+    {
+     "name": "キオクシアホールディングス",
+     "name_en": "Kioxia Holdings Corporation",
+     "ticker": "285A",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "高出来高維持で1万円突破狙い",
+     "target_price": "11000",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "前日のマイクロン下落の影響は織り込み済みと見られ、1億6000万株の高い出来高を維持して前場から攻めやすい環境にあるため。",
+      "9600円や9800円のラインを意識しつつ、1万円の節目を上抜けられれば1万1000円付近まで上昇する視野が入るため。"
+     ],
+     "timestamp": "06:30",
+     "confidence": "high"
+    },
+    {
+     "name": "安川電機",
+     "name_en": "Yaskawa Electric Corporation",
+     "ticker": "6506",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "信用期日通過による需給改善待ち",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "4〜5月の高値で捕まっていた制度信用買いの6ヶ月期日通過が進んでおり、需給面の改善が見込まれるため。",
+      "下落過程で買った信用買いも残存しているため、一本調子で強く上昇するのは難しくネックライン突破を確認する必要があるため。"
+     ],
+     "timestamp": "08:11",
+     "confidence": "medium"
+    },
+    {
+     "name": "ハーモニック・ドライブ・システムズ",
+     "name_en": "Harmonic Drive Systems Inc.",
+     "ticker": "6324",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "セクター最強も空売り追加に警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "フィジカルAI関連の中で最も強い動きを見せており、6000円ラインを上抜けて下値支持線を守っているため続伸が期待できるため。",
+      "信用買い残は少なくこなせる水準である一方、機関投資家(モルガン)による空売り追加が見られるため一時的な天井形成に警戒が必要なため。"
+     ],
+     "timestamp": "09:35",
+     "confidence": "medium"
+    },
+    {
+     "name": "ミネベアミツミ",
+     "name_en": "MinebeaMitsumi Inc.",
+     "ticker": "6479",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "シコり解消で3400円抜け期待",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "6月上旬の高値で買った個人投資家の投げ売り・期日通過が一巡し、需給面の悪影響が薄れているため。",
+      "節目である3400円付近で上ヒゲ陰線を出しているもののチャート形状は良好であり、引き続き上値を目指せる足型となっているため。"
+     ],
+     "timestamp": "10:20",
+     "confidence": "medium"
+    },
+    {
+     "name": "太陽誘電",
+     "name_en": "Taiyo Yuden Co., Ltd.",
+     "ticker": "6976",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "出来高減少と9000円の壁に注意",
+     "target_price": "8500",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "高値で捕まっていた信用買いの解消が進んでいるものの、直近の出来高が減少傾向にありデイ投資家の関心が薄れている点が懸念されるため。",
+      "8000円抜けから8500円を目指す動きは想定できるが、9000円付近の出来高だまりをこなせるかが今後の重要なポイントになるため。"
+     ],
+     "timestamp": "11:09",
+     "confidence": "medium"
+    },
+    {
+     "name": "任天堂",
+     "name_en": "Nintendo Co., Ltd.",
+     "ticker": "7974",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "半導体資金の受け皿として9000円狙い",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "メモリ価格の落ち着きがポジティブ要素となり、半導体・AI関連が伸び悩む際の資金の受け皿として買われやすい位置にあるため。",
+      "8800円後半から8900円付近を固めつつ、9000円の大台抜けを狙っていく展開が期待できるため。"
+     ],
+     "timestamp": "12:45",
+     "confidence": "medium"
+    },
+    {
+     "name": "ソニーグループ",
+     "name_en": "Sony Group Corporation",
+     "ticker": "6758",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "4000円線を支持線に押し目買い",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "株価水準がまだ割安であり、トレンドライン上の4000円付近がしっかりとした支持線として機能しているため。",
+      "過去に信用買いが急増した経緯があるため足型崩れには警戒が必要だが、短期的には上を目指せるチャート形状を維持しているため。"
+     ],
+     "timestamp": "13:30",
+     "confidence": "medium"
+    },
+    {
+     "name": "サイバートラスト",
+     "name_en": "Cybertrust Japan Co., Ltd.",
+     "ticker": "4498",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "出来高不足でギャップアップ陰線警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "前日に大陽線を形成したものの、出来高が約400万株にとどまっており上値を突破するエネルギーとしては物足りないため。",
+      "2600円付近で過去に作られたシコり玉が重く、ギャップアップスタートしても陰線を叩きやすい形状であるため。"
+     ],
+     "timestamp": "14:22",
+     "confidence": "medium"
+    },
+    {
+     "name": "サイバーセキュリティクラウド",
+     "name_en": "Cyber Security Cloud, Inc.",
+     "ticker": "4493",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "大幅調整後のシコり軽さから3000円狙い",
+     "target_price": "3000",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "高値4400円から1/3水準まで大幅調整したことで高値掴みの投げ売りが完了し、上値のシコりが限定的であるため。",
+      "信用買い残も100万株程度と軽く、出来高が400万〜500万株に増加すれば節目2600円を抜けて3000円手前までの続伸が見込めるため。"
+     ],
+     "timestamp": "15:05",
+     "confidence": "medium"
+    },
+    {
+     "name": "セキュアヴェイル",
+     "name_en": "Secureveil Inc.",
+     "ticker": "3042",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "出来高急増と売り方の踏み上げ狙い",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "500万株の出来高を伴って横ばい保ち合いから上放れており、チャート足型が非常に良好であるため。",
+      "貸借銘柄で信用売りが多く入っており機関の空売り動向も含め踏み上げが期待できること、ストップ高の値幅制限的にも狙いやすいため。"
+     ],
+     "timestamp": "16:16",
+     "confidence": "high"
+    },
+    {
+     "name": "HENNGE",
+     "name_en": "HENNGE K.K.",
+     "ticker": "4475",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "安値切り上げの好足型で更なる上値狙い",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "安値切り上げ・高値更新の美しいチャートパターンを形成しており、上値のシコり残りが少ないため。",
+      "信用買い残に対して同等程度の信用売りが入っており、需給バランスの良さからさらなるアップサイドが期待できるため。"
+     ],
+     "timestamp": "18:18",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
    "video_id": "TpXJg1VsFn8",
    "title": "ソフトバンクグループ（9984）株式テクニカルチャート分析",
    "published": "2026-12-19T01:00:08+00:00",
@@ -586,140 +824,6 @@
       "一時の公募価格割れから上昇に転じ、155ドルの上場来高値を抜けて引けておりダブルバガーも狙える勢いである。"
      ],
      "timestamp": "01:23",
-     "confidence": "low"
-    }
-   ]
-  },
-  {
-   "video_id": "zjj6Davh8UY",
-   "title": "今日の活況銘柄を見てみる！（キオクシア・ソフトバンクグループ・フジクラ・イビデン・アドバンテスト・任天堂・ソニーなど）株式テクニカルチャート分析",
-   "published": "2026-12-18T07:54:45+00:00",
-   "description": "🔽日本株オンラインサロン（現在募集停止中）\nエンジョイプランはいつでも初月無料★\n→　https://yoor.jp/door/tradertomo\n\n※ 参加プラン別のサービス内容はこちらの動画で解説しています。\n→https://youtu.be/AGZetFvA-Xk?si=Qy_ctky7kW1QSOHX\n\n株好きが集まる楽しいサロンを目指してます♪\n初心者歓迎です～ご参加お待ちしています！\n\n🔽７つの参加特典\n\n参加特典1 しこり玉　基礎編\n\n参加特典2 重要ローソク足パターン\n\n参加特典3 超重要チャートパターン\n\n参加特典4 期待値プラスでも破産する理由（資金管理の重要性）\n\n参加特典5 デイトレ・スイング銘柄の判断基準\n\n参加特典6 長期保有銘柄紹介（26年11月更新）\n\n参加特典7 ゼロから知る日本の半導体セクター\n\n\n🔽サブチャンネルもやってます＾＾\nhttps://w",
-   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-   "channel_name": "トレーダーTOMO",
-   "channel_short": "TOMO",
-   "slot": 2,
-   "no_transcript": false,
-   "skip_reason": "",
-   "overview": "本動画では、日銀金融政策決定会合や米国市場の動向を踏まえ、東京市場の活況銘柄に対するテクニカル分析を行っています。半導体関連のキオクシアやアドバンテストは節目価格や需給環境に着目した分析がなされ、ソフトバンクグループの底堅さや、メモリ価格失速が追い風となる任天堂・ソニーの見通しについて解説されています。",
-   "market_view": "日銀の利上げ実施は市場の想定通りであり、来週に向けクリスマスラリーによる上昇が期待される局面です。",
-   "market": "JP",
-   "picks": [
-    {
-     "name": "キオクシア",
-     "name_en": "Kioxia Holdings Corporation",
-     "ticker": "285A",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "1万円突破を目指す陽線形成に注目",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "NAND見通し横ばいから売り先行となるもギャップダウン後に陽線で引け悪くない推移。",
-      "1万円手前の売りをこなしつつ来週以降の買いイベント背景に1万円突破を目指す。"
-     ],
-     "timestamp": "06:53",
-     "confidence": "high"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "name_en": "SoftBank Group Corp.",
-     "ticker": "9984",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "4300円上抜けと信用改善を期待",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "前日安値4200円のサポートラインをしっかり死守し安値を切り上げ底固く推移。",
-      "信用買い残が3300万株まで減少しており個人信用売りの買い戻しも期待できる。"
-     ],
-     "timestamp": "08:47",
-     "confidence": "high"
-    },
-    {
-     "name": "フジクラ",
-     "name_en": "Fujikura Ltd.",
-     "ticker": "5803",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "上値が非常に重く積極的な保有は手控え",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "2400円の節目ラインは死守しているものの戻り売り圧力が非常に強く上値が重い。"
-     ],
-     "timestamp": "10:19",
-     "confidence": "medium"
-    },
-    {
-     "name": "イビデン",
-     "name_en": "Ibiden Co., Ltd.",
-     "ticker": "4062",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "7000円超えを確認するまで静観",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "米エヌビディア株の上昇にも関わらず寄り付きから板が弱く伸び悩む展開が続く。",
-      "7000円の手前に戻り売りが集中しており上抜けるまで慎重な立ち回りが必須。"
-     ],
-     "timestamp": "11:05",
-     "confidence": "medium"
-    },
-    {
-     "name": "アドバンテスト",
-     "name_en": "Advantest Corporation",
-     "ticker": "6857",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "3万円上抜けによる踏み上げ期待",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "2万8500円の支持線から反発し戻り売りを吸収しながら3万円手前まで上昇。",
-      "信用売りの踏み上げ期待があり3万円上抜けで3万2000円方向へ加速の可能性。"
-     ],
-     "timestamp": "11:32",
-     "confidence": "high"
-    },
-    {
-     "name": "任天堂",
-     "name_en": "Nintendo Co., Ltd.",
-     "ticker": "7974",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "部材コスト改善と思惑で9000円上抜け期待",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "NANDメモリ価格の失速が同社ゲーム機の部材コスト改善に有利に働くとの思惑。",
-      "チャート上で安値を順調に切り上げる形となり節目9000円の上抜けを狙う展開。"
-     ],
-     "timestamp": "13:45",
-     "confidence": "medium"
-    },
-    {
-     "name": "ソニーグループ",
-     "name_en": "Sony Group Corporation",
-     "ticker": "6758",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "メモリ安によるPS5等のコスト改善期待",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "任天堂と同様にメモリ価格失速に伴うPS5等の部材コスト改善期待が好材料。"
-     ],
-     "timestamp": "15:06",
      "confidence": "low"
     }
    ]
