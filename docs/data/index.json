@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T05:15:58.127770+09:00",
+ "generated_at": "2026-12-22T06:07:51.804214+09:00",
  "channels": [
   {
    "id": "UCsaeHha7ai_NNX8or8Jyb-g",
@@ -1496,22 +1496,21 @@
     "UCt7qqCkTFFRfKjXzwqUXq4g"
    ],
    "price": {
-    "date": "2026-12-18",
-    "close": 141.22,
-    "change_pct": 2.5,
-    "live": 140.76,
-    "live_change_pct": -0.32,
-    "live_time": 1797883672,
-    "volume": 377201600,
-    "volume_ratio": 1.12,
-    "rsi14": 46.1,
+    "date": "2026-12-21",
+    "close": 141.44,
+    "change_pct": 0.16,
+    "live": null,
+    "live_change_pct": null,
+    "live_time": null,
+    "volume": 228332702,
+    "volume_ratio": 0.69,
+    "rsi14": 46.2,
     "rsi_zone": "中立",
-    "ma25": 142.37,
-    "ma75": 191.43,
+    "ma25": 141.51,
+    "ma75": 190.27,
     "trend": "下降基調",
-    "pos52": 18,
+    "pos52": 19,
     "spark": [
-     210.96,
      216.0,
      217.94,
      215.38,
@@ -1550,14 +1549,15 @@
      119.22,
      123.28,
      137.77,
-     141.22
+     141.22,
+     141.44
     ],
     "currency": "USD",
     "exchange_name": "NasdaqGS",
-    "market_open": true,
+    "market_open": false,
     "symbol": "NVDA",
     "source": "yahoo",
-    "fetched_at": "2026-12-21T20:07:53.213991+00:00"
+    "fetched_at": "2026-12-21T21:07:51.859198+00:00"
    }
   },
   {
@@ -4049,22 +4049,21 @@
     "UCsaeHha7ai_NNX8or8Jyb-g"
    ],
    "price": {
-    "date": "2026-12-18",
-    "close": 92.32,
-    "change_pct": -4.38,
-    "live": 91.14,
-    "live_change_pct": -1.27,
-    "live_time": 1797883674,
-    "volume": 136144900,
-    "volume_ratio": 1.18,
-    "rsi14": 45.1,
+    "date": "2026-12-21",
+    "close": 91.85,
+    "change_pct": -0.51,
+    "live": null,
+    "live_change_pct": null,
+    "live_time": null,
+    "volume": 94585049,
+    "volume_ratio": 0.82,
+    "rsi14": 44.9,
     "rsi_zone": "中立",
-    "ma25": 91.13,
-    "ma75": 151.61,
+    "ma25": 90.38,
+    "ma75": 150.25,
     "trend": "戻り歩調",
     "pos52": 24,
     "spark": [
-     154.75,
      156.95,
      163.1,
      175.6,
@@ -4103,14 +4102,15 @@
      82.25,
      92.01,
      96.55,
-     92.32
+     92.32,
+     91.85
     ],
     "currency": "USD",
     "exchange_name": "NasdaqGS",
-    "market_open": true,
+    "market_open": false,
     "symbol": "SNDK",
     "source": "yahoo",
-    "fetched_at": "2026-12-21T20:07:53.213991+00:00"
+    "fetched_at": "2026-12-21T21:07:51.859198+00:00"
    }
   },
   {
@@ -4573,22 +4573,21 @@
     "UCt7qqCkTFFRfKjXzwqUXq4g"
    ],
    "price": {
-    "date": "2026-12-18",
-    "close": 120.46,
-    "change_pct": 0.37,
-    "live": 120.9,
-    "live_change_pct": 0.37,
-    "live_time": 1797883677,
-    "volume": 44912400,
-    "volume_ratio": 1.21,
-    "rsi14": 59.3,
+    "date": "2026-12-21",
+    "close": 121.01,
+    "change_pct": 0.46,
+    "live": null,
+    "live_change_pct": null,
+    "live_time": null,
+    "volume": 24209684,
+    "volume_ratio": 0.65,
+    "rsi14": 59.7,
     "rsi_zone": "中立",
-    "ma25": 107.86,
-    "ma75": 127.45,
+    "ma25": 107.68,
+    "ma75": 127.01,
     "trend": "戻り歩調",
     "pos52": 17,
     "spark": [
-     126.16,
      126.06,
      130.53,
      144.54,
@@ -4627,14 +4626,15 @@
      108.32,
      112.42,
      120.01,
-     120.46
+     120.46,
+     121.01
     ],
     "currency": "USD",
     "exchange_name": "NYSE",
-    "market_open": true,
+    "market_open": false,
     "symbol": "ORCL",
     "source": "yahoo",
-    "fetched_at": "2026-12-21T20:07:53.213991+00:00"
+    "fetched_at": "2026-12-21T21:07:51.859198+00:00"
    }
   },
   {
@@ -4677,22 +4677,21 @@
     "UCt7qqCkTFFRfKjXzwqUXq4g"
    ],
    "price": {
-    "date": "2026-12-18",
-    "close": 806.37,
-    "change_pct": -6.22,
-    "live": 793.36,
-    "live_change_pct": -1.61,
-    "live_time": 1797883678,
-    "volume": 69951600,
-    "volume_ratio": 1.73,
-    "rsi14": 54.7,
+    "date": "2026-12-21",
+    "close": 800.0,
+    "change_pct": -0.79,
+    "live": null,
+    "live_change_pct": null,
+    "live_time": null,
+    "volume": 28077015,
+    "volume_ratio": 0.69,
+    "rsi14": 54.1,
     "rsi_zone": "中立",
-    "ma25": 716.61,
-    "ma75": 870.45,
+    "ma25": 717.47,
+    "ma75": 868.34,
     "trend": "戻り歩調",
-    "pos52": 57,
+    "pos52": 56,
     "spark": [
-     877.55,
      903.7,
      928.76,
      983.23,
@@ -4731,14 +4730,15 @@
      743.26,
      801.79,
      859.81,
-     806.37
+     806.37,
+     800.0
     ],
     "currency": "USD",
     "exchange_name": "NasdaqGS",
-    "market_open": true,
+    "market_open": false,
     "symbol": "MU",
     "source": "yahoo",
-    "fetched_at": "2026-12-21T20:07:53.213991+00:00"
+    "fetched_at": "2026-12-21T21:07:51.859198+00:00"
    }
   },
   {
