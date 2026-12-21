@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T23:19:06.279165+09:00",
+ "generated_at": "2026-12-22T00:09:01.305216+09:00",
  "channels": [
   {
    "id": "UCsaeHha7ai_NNX8or8Jyb-g",
@@ -1499,9 +1499,9 @@
     "date": "2026-12-18",
     "close": 141.22,
     "change_pct": 2.5,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 141.6,
+    "live_change_pct": 0.27,
+    "live_time": 1797865741,
     "volume": 377201600,
     "volume_ratio": 1.12,
     "rsi14": 46.1,
@@ -1554,10 +1554,10 @@
     ],
     "currency": "USD",
     "exchange_name": "NasdaqGS",
-    "market_open": false,
+    "market_open": true,
     "symbol": "NVDA",
     "source": "yahoo",
-    "fetched_at": "2026-12-21T14:19:06.362259+00:00"
+    "fetched_at": "2026-12-21T15:09:01.413679+00:00"
    }
   },
   {
@@ -4052,9 +4052,9 @@
     "date": "2026-12-18",
     "close": 92.32,
     "change_pct": -4.38,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 88.25,
+    "live_change_pct": -4.41,
+    "live_time": 1797865743,
     "volume": 136144900,
     "volume_ratio": 1.18,
     "rsi14": 45.1,
@@ -4107,10 +4107,10 @@
     ],
     "currency": "USD",
     "exchange_name": "NasdaqGS",
-    "market_open": false,
+    "market_open": true,
     "symbol": "SNDK",
     "source": "yahoo",
-    "fetched_at": "2026-12-21T14:19:06.362259+00:00"
+    "fetched_at": "2026-12-21T15:09:01.413679+00:00"
    }
   },
   {
@@ -4576,9 +4576,9 @@
     "date": "2026-12-18",
     "close": 120.46,
     "change_pct": 0.37,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 121.75,
+    "live_change_pct": 1.07,
+    "live_time": 1797865745,
     "volume": 44912400,
     "volume_ratio": 1.21,
     "rsi14": 59.3,
@@ -4631,10 +4631,10 @@
     ],
     "currency": "USD",
     "exchange_name": "NYSE",
-    "market_open": false,
+    "market_open": true,
     "symbol": "ORCL",
     "source": "yahoo",
-    "fetched_at": "2026-12-21T14:19:06.362259+00:00"
+    "fetched_at": "2026-12-21T15:09:01.413679+00:00"
    }
   },
   {
@@ -4680,9 +4680,9 @@
     "date": "2026-12-18",
     "close": 806.37,
     "change_pct": -6.22,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 788.0,
+    "live_change_pct": -2.28,
+    "live_time": 1797865748,
     "volume": 69951600,
     "volume_ratio": 1.73,
     "rsi14": 54.7,
@@ -4735,10 +4735,10 @@
     ],
     "currency": "USD",
     "exchange_name": "NasdaqGS",
-    "market_open": false,
+    "market_open": true,
     "symbol": "MU",
     "source": "yahoo",
-    "fetched_at": "2026-12-21T14:19:06.362259+00:00"
+    "fetched_at": "2026-12-21T15:09:01.413679+00:00"
    }
   },
   {
