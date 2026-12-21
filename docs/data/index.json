@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T16:13:14.033875+09:00",
+ "generated_at": "2026-12-21T21:46:43.974475+09:00",
  "channels": [
   {
    "id": "UCsaeHha7ai_NNX8or8Jyb-g",
@@ -1620,7 +1620,7 @@
     "market_open": false,
     "symbol": "MU",
     "source": "yahoo",
-    "fetched_at": "2026-12-21T00:21:59.989774+00:00"
+    "fetched_at": "2026-12-21T12:46:43.985920+00:00"
    }
   },
   {
@@ -1767,7 +1767,7 @@
     "market_open": false,
     "symbol": "NVDA",
     "source": "yahoo",
-    "fetched_at": "2026-12-21T00:21:59.989774+00:00"
+    "fetched_at": "2026-12-21T12:46:43.985920+00:00"
    }
   },
   {
@@ -4530,7 +4530,7 @@
     "market_open": false,
     "symbol": "SNDK",
     "source": "yahoo",
-    "fetched_at": "2026-12-21T00:21:59.989774+00:00"
+    "fetched_at": "2026-12-21T12:46:43.985920+00:00"
    }
   },
   {
@@ -5054,7 +5054,7 @@
     "market_open": false,
     "symbol": "ORCL",
     "source": "yahoo",
-    "fetched_at": "2026-12-21T00:21:59.989774+00:00"
+    "fetched_at": "2026-12-21T12:46:43.985920+00:00"
    }
   },
   {
