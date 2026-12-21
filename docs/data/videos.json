@@ -1,6 +1,21 @@
 {
- "generated_at": "2026-12-21T21:46:50.638544+09:00",
+ "generated_at": "2026-12-21T22:41:13.466534+09:00",
  "videos": [
+  {
+   "video_id": "mQSTuQ73KIE",
+   "title": "12/21【日本株稼ぎ時や‼あの銘柄にチャンス‼】日経平均956円急騰。キオクシア自社株買いどこ行った⁉バリュー株も大幅高！ドル円161円。米国株、ナスダック、ハイテク株急伸。仮想通貨BTC弱",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "published": "2026-12-21T11:57:28+00:00",
+   "overview": "",
+   "market_view": "",
+   "market": "",
+   "no_transcript": true,
+   "skip_reason": "この動画には字幕がありません",
+   "picks": []
+  },
   {
    "video_id": "vjAfpyMpl2k",
    "title": "12/20【日本株ついに急騰開始か⁉半導体株急騰で日経平均大幅高‼️】海外勢は日本株大量売却。キオクシア下落。ドル円162円。米国株、ナスダック、ハイテク株急伸。仮想通貨BTC弱",
@@ -304,64 +319,6 @@
      "ticker": "4475",
      "stance": "bullish",
      "timestamp": "18:18"
-    }
-   ]
-  },
-  {
-   "video_id": "8-iGBOYFgfM",
-   "title": "12/18【日本株ついに急騰開始か⁉半導体株急騰で日経平均大幅高‼️】海外勢は日本株大量売却。キオクシア下落。ドル円162円。米国株、ナスダック、ハイテク株急伸。仮想通貨BTC弱",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "published": "2026-12-18T14:04:34+00:00",
-   "overview": "動画では、日経平均株価が716円高と大幅続進する中、年末特有の投げ売り一巡に伴う反発の動きや主要個別銘柄の動向が分析されています。マイクロン・テクノロジーの決算後の株価下落を受けたキオクシアの連安など反導体関連のまち待ちな動きに対し、投げ売りされていた銘柄の買い戻しや信用需給の改善が確認されています。配信者は目先の短期トレードではなく、来年に向けた中長期での仕込み時であると強調しています。",
-   "market_view": "日経平均は大幅高で年末のフライング上げが入った可能性があり、信用の投げ売りを吸収して上昇が持続するかが焦点。信用買い残減と空売り増による需給改善銘柄に注目。",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "キオクシア",
-     "ticker": "285A",
-     "stance": "bearish",
-     "timestamp": "02:48"
-    },
-    {
-     "name": "マイクロン・テクノロジー",
-     "ticker": "MU",
-     "stance": "bearish",
-     "timestamp": "04:28"
-    },
-    {
-     "name": "任天堂",
-     "ticker": "7974",
-     "stance": "bullish",
-     "timestamp": "12:38"
-    },
-    {
-     "name": "TDK",
-     "ticker": "6762",
-     "stance": "bullish",
-     "timestamp": "21:46"
-    },
-    {
-     "name": "東京エレクトロン",
-     "ticker": "8035",
-     "stance": "bullish",
-     "timestamp": "27:54"
-    },
-    {
-     "name": "イビデン",
-     "ticker": "4062",
-     "stance": "neutral",
-     "timestamp": "36:55"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "ticker": "9984",
-     "stance": "bullish",
-     "timestamp": "48:17"
     }
    ]
   },

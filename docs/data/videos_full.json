@@ -1,6 +1,23 @@
 {
  "videos": [
   {
+   "video_id": "mQSTuQ73KIE",
+   "title": "12/21【日本株稼ぎ時や‼あの銘柄にチャンス‼】日経平均956円急騰。キオクシア自社株買いどこ行った⁉バリュー株も大幅高！ドル円161円。米国株、ナスダック、ハイテク株急伸。仮想通貨BTC弱",
+   "published": "2026-12-21T11:57:28+00:00",
+   "description": "◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n◆爆益戦略\n①https://youtu.be/oYvsDRcrXdw\n②https://youtu.be/GIkbz__uwn0\n③https",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "no_transcript": true,
+   "skip_reason": "この動画には字幕がありません",
+   "attempts": 1,
+   "overview": "",
+   "market_view": "",
+   "market": "",
+   "picks": []
+  },
+  {
    "video_id": "vjAfpyMpl2k",
    "title": "12/20【日本株ついに急騰開始か⁉半導体株急騰で日経平均大幅高‼️】海外勢は日本株大量売却。キオクシア下落。ドル円162円。米国株、ナスダック、ハイテク株急伸。仮想通貨BTC弱",
    "published": "2026-12-20T14:19:07+00:00",
@@ -320,142 +337,6 @@
       "RSI上値ライン突破に加えて逆ヘッドアンドショルダーのネックライン上抜けが明確化しており、信用買い残の整理とともに上昇継続が見込めるため。"
      ],
      "timestamp": "1:07:14",
-     "confidence": "medium"
-    }
-   ]
-  },
-  {
-   "video_id": "8-iGBOYFgfM",
-   "title": "12/18【日本株ついに急騰開始か⁉半導体株急騰で日経平均大幅高‼️】海外勢は日本株大量売却。キオクシア下落。ドル円162円。米国株、ナスダック、ハイテク株急伸。仮想通貨BTC弱",
-   "published": "2026-12-18T14:04:34+00:00",
-   "description": "◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n◆爆益戦略\n①https://youtu.be/oYvsDRcrXdw\n②https://youtu.be/GIkbz__uwn0\n③https",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "no_transcript": false,
-   "skip_reason": "",
-   "overview": "動画では、日経平均株価が716円高と大幅続進する中、年末特有の投げ売り一巡に伴う反発の動きや主要個別銘柄の動向が分析されています。マイクロン・テクノロジーの決算後の株価下落を受けたキオクシアの連安など反導体関連のまち待ちな動きに対し、投げ売りされていた銘柄の買い戻しや信用需給の改善が確認されています。配信者は目先の短期トレードではなく、来年に向けた中長期での仕込み時であると強調しています。",
-   "market_view": "日経平均は大幅高で年末のフライング上げが入った可能性があり、信用の投げ売りを吸収して上昇が持続するかが焦点。信用買い残減と空売り増による需給改善銘柄に注目。",
-   "market": "JP",
-   "picks": [
-    {
-     "name": "キオクシア",
-     "name_en": "Kioxia Holdings",
-     "ticker": "285A",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "マイクロン決算受けNAND見通し弱く下落",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "マイクロンの決算発表でNANDフラッシュメモリの需給見通しが弱かった影響を受けて株価が連安している。",
-      "前日に10%以上急騰した反動に加え信用買い残が3000万株残っており需給改善が限定的となっている。"
-     ],
-     "timestamp": "02:48",
-     "confidence": "high"
-    },
-    {
-     "name": "マイクロン・テクノロジー",
-     "name_en": "Micron Technology",
-     "ticker": "MU",
-     "market": "US",
-     "stance": "bearish",
-     "stance_note": "好決算も事前期待の反動で時間外下落",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "決算自体は市場予想を上回ったものの事前の期待先行で買われていた反動により時間外取引で下落している。",
-      "NANDフラッシュメモリの長期的な需給見通しコメントがネガティブ視され時間外で50ドル相当下がっている。"
-     ],
-     "timestamp": "04:28",
-     "confidence": "medium"
-    },
-    {
-     "name": "任天堂",
-     "name_en": "Nintendo",
-     "ticker": "7974",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "投げ売り反動やリバランスで急反発",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "年末に向けた投げ売りで売られていた反動やFTSEの定期リバランスによる資金流入で株価が力強く上昇した。",
-      "特段の悪材料がない中で売り叩かれていたため売られすぎからの反動高が入り元の水準に急速に戻している。"
-     ],
-     "timestamp": "12:38",
-     "confidence": "medium"
-    },
-    {
-     "name": "TDK",
-     "name_en": "TDK",
-     "ticker": "6762",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "テクニカル好転で200日線目指す",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "パラボリックが上昇トレンドを形成し5日移動平均線と50日線のゴールデンクロス形成により200日線を目指す展開。",
-      "信用買い残が減少して信用売りが増加するなど、需給バランスの改善傾向が確認されている。"
-     ],
-     "timestamp": "21:46",
-     "confidence": "medium"
-    },
-    {
-     "name": "東京エレクトロン",
-     "name_en": "Tokyo Electron",
-     "ticker": "8035",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "ダイバージェンス発動で上抜け連投",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "RSIの上値抵抗線を上抜けて逆ダイバージェンス効果が発動し日足チャートで2日連続の連投を見せている。",
-      "100日線と200日線のデッドクロス形成が完了し上値追いのテクニカル形状が整ってきている。"
-     ],
-     "timestamp": "27:54",
-     "confidence": "high"
-    },
-    {
-     "name": "イビデン",
-     "name_en": "Ibiden",
-     "ticker": "4062",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "NVIDIA高で反発もデッドクロス懸念",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "NVIDIAの急伸を受けて短期的に反発しているものの今後に複数のデッドクロス形成が控えており警戒が必要。",
-      "断続的なデッドクロスが今後発生することで上値で売り圧力に晒される可能性が懸念される。"
-     ],
-     "timestamp": "36:55",
-     "confidence": "medium"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "name_en": "SoftBank Group",
-     "ticker": "9984",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "信用減・空売り増で需給改善しGC形成",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "信用買い残が150万株減少した一方で空売りが66万株増加し需給バランスが大きく改善している。",
-      "5日移動平均線と50日移動平均線のゴールデンクロス形成が入ることでテクニカル的な買戻しが期待される。"
-     ],
-     "timestamp": "48:17",
      "confidence": "medium"
     }
    ]
