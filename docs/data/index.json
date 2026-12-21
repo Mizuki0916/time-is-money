@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T01:16:02.904067+09:00",
+ "generated_at": "2026-12-22T02:07:50.667329+09:00",
  "channels": [
   {
    "id": "UCsaeHha7ai_NNX8or8Jyb-g",
@@ -1499,9 +1499,9 @@
     "date": "2026-12-18",
     "close": 141.22,
     "change_pct": 2.5,
-    "live": 142.58,
-    "live_change_pct": 0.96,
-    "live_time": 1797869277,
+    "live": 141.61,
+    "live_change_pct": 0.28,
+    "live_time": 1797872864,
     "volume": 377201600,
     "volume_ratio": 1.12,
     "rsi14": 46.1,
@@ -1557,7 +1557,7 @@
     "market_open": true,
     "symbol": "NVDA",
     "source": "yahoo",
-    "fetched_at": "2026-12-21T16:07:58.686608+00:00"
+    "fetched_at": "2026-12-21T17:07:50.758014+00:00"
    }
   },
   {
@@ -4052,9 +4052,9 @@
     "date": "2026-12-18",
     "close": 92.32,
     "change_pct": -4.38,
-    "live": 88.92,
-    "live_change_pct": -3.68,
-    "live_time": 1797869280,
+    "live": 89.47,
+    "live_change_pct": -3.09,
+    "live_time": 1797872871,
     "volume": 136144900,
     "volume_ratio": 1.18,
     "rsi14": 45.1,
@@ -4110,7 +4110,7 @@
     "market_open": true,
     "symbol": "SNDK",
     "source": "yahoo",
-    "fetched_at": "2026-12-21T16:07:58.686608+00:00"
+    "fetched_at": "2026-12-21T17:07:50.758014+00:00"
    }
   },
   {
@@ -4576,9 +4576,9 @@
     "date": "2026-12-18",
     "close": 120.46,
     "change_pct": 0.37,
-    "live": 121.43,
-    "live_change_pct": 0.81,
-    "live_time": 1797869282,
+    "live": 121.61,
+    "live_change_pct": 0.95,
+    "live_time": 1797872873,
     "volume": 44912400,
     "volume_ratio": 1.21,
     "rsi14": 59.3,
@@ -4634,7 +4634,7 @@
     "market_open": true,
     "symbol": "ORCL",
     "source": "yahoo",
-    "fetched_at": "2026-12-21T16:07:58.686608+00:00"
+    "fetched_at": "2026-12-21T17:07:50.758014+00:00"
    }
   },
   {
@@ -4680,9 +4680,9 @@
     "date": "2026-12-18",
     "close": 806.37,
     "change_pct": -6.22,
-    "live": 798.74,
-    "live_change_pct": -0.95,
-    "live_time": 1797869284,
+    "live": 796.64,
+    "live_change_pct": -1.21,
+    "live_time": 1797872869,
     "volume": 69951600,
     "volume_ratio": 1.73,
     "rsi14": 54.7,
@@ -4738,7 +4738,7 @@
     "market_open": true,
     "symbol": "MU",
     "source": "yahoo",
-    "fetched_at": "2026-12-21T16:07:58.686608+00:00"
+    "fetched_at": "2026-12-21T17:07:50.758014+00:00"
    }
   },
   {
