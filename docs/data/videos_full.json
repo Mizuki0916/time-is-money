@@ -1,6 +1,330 @@
 {
  "videos": [
   {
+   "video_id": "vjAfpyMpl2k",
+   "title": "12/20【日本株ついに急騰開始か⁉半導体株急騰で日経平均大幅高‼️】海外勢は日本株大量売却。キオクシア下落。ドル円162円。米国株、ナスダック、ハイテク株急伸。仮想通貨BTC弱",
+   "published": "2026-12-20T14:19:07+00:00",
+   "description": "◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n◆爆益戦略\n①https://youtu.be/oYvsDRcrXdw\n②https://youtu.be/GIkbz__uwn0\n③https",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "no_transcript": false,
+   "skip_reason": "",
+   "overview": "日経平均先物の大幅上昇や半導体株の急騰を背景に日本株市場で反発の初動が見られる中、年末特有の需給要因で売られ過ぎた銘柄の反発を狙う投資戦略を解説しています。RSIの上値ライン上抜けやMACDのゴールデンクロスなどのテクニカル指標を用い、個別銘柄のチャート形状や信用需給の改善状況を分析しながら、買いの優先度や中長期的な見通しを詳しく提示しています。",
+   "market_view": "日経平均は200日移動平均線を目指す力強い反発の初動が見られるものの、PER等の水準から年内の上値は64,000円近辺が意識されます。年末の信用投げ売りが一巡した銘柄から順次反発が始まっています。",
+   "market": "JP",
+   "picks": [
+    {
+     "name": "JX金属",
+     "name_en": "JX Advanced Metals",
+     "ticker": "5016",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "ダブルボトム形成や受給改善で初動を捉える",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "高値から約7割下落後にダブルボトムを形成し、RSI上値ライン突破やMACDゴールデンクロスなど上昇トレンドの初動を示唆。",
+      "信用買いの投げ売りが一巡して需給が改善傾向にあり、年末に向けた売られ過ぎからの反発が期待できるため。"
+     ],
+     "timestamp": "01:36",
+     "confidence": "high"
+    },
+    {
+     "name": "任天堂",
+     "name_en": "Nintendo",
+     "ticker": "7974",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "移動平均線のゴールデンクロス形成で続進に期待",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "各移動平均線がゴールデンクロスを形成しており、RSIやストキャスティクスに過熱感がなく高値更新での続進が狙えるため。",
+      "アメリカでのブラックフライデーにおけるハード販売シェアが高く、他社に比べハードの普及余地が残されているため。"
+     ],
+     "timestamp": "04:01",
+     "confidence": "high"
+    },
+    {
+     "name": "キオクシア",
+     "name_en": "Kioxia Holdings",
+     "ticker": "285A",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "高値の信用期日接近やメモリー株の弱さに警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "高値で買った信用取引の期日到来が接近していることに加え、米国市場におけるメモリー関連株の株価推移が低調であるため。"
+     ],
+     "timestamp": "05:24",
+     "confidence": "medium"
+    },
+    {
+     "name": "東京エレクトロン",
+     "name_en": "Tokyo Electron",
+     "ticker": "8035",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "ゴールデンクロス形成とRSI突破で初動捉える",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "5日と25日移動平均線のゴールデンクロス形成や、RSIの上値ライン上抜けによって上昇トレンドの初動が確認されたため。"
+     ],
+     "timestamp": "06:30",
+     "confidence": "high"
+    },
+    {
+     "name": "三菱UFJフィナンシャル・グループ",
+     "name_en": "Mitsubishi UFJ Financial Group",
+     "ticker": "8306",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "デッドクロス懸念や売られ過ぎ感の薄さから優先度低い",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "50日と200日移動平均線のデッドクロスが懸念される上、年末に狙うべき大幅調整を受けたディスカウント銘柄ではないため。"
+     ],
+     "timestamp": "12:08",
+     "confidence": "low"
+    },
+    {
+     "name": "住友林業",
+     "name_en": "Sumitomo Forestry",
+     "ticker": "1911",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "割安なバリュエーションと高配当で中長期放置",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "米国の利上げ観測や住宅関連指標悪化で押されているが、PBR0.6倍の割安水準と高配当利回りを背景に長期保有が狙えるため。"
+     ],
+     "timestamp": "15:09",
+     "confidence": "medium"
+    },
+    {
+     "name": "サンリオ",
+     "name_en": "Sanrio",
+     "ticker": "8136",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "RSI上値ライン未突破のためトレンド発生を待つ",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "MACDはゴールデンクロスしているが、RSI上値ラインを上抜けておらず明確なトレンドの初動が確認できていないため。",
+      "信用買い残が売買高と同等以上に重く積み上がっており、初動が確認できるまではテクニカル的な優先度が低いと判断されるため。"
+     ],
+     "timestamp": "17:10",
+     "confidence": "medium"
+    },
+    {
+     "name": "積水ハウス",
+     "name_en": "Sekisui House",
+     "ticker": "1928",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "バンドウォーク中の調整と来月の配当取りに注目",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "下落方向にバンドウォーク中であり調整が続いているが、来月の配当落ちに向けた配当取りの動きで株価底打ち反発が期待できるため。"
+     ],
+     "timestamp": "19:56",
+     "confidence": "medium"
+    },
+    {
+     "name": "三井化学",
+     "name_en": "Mitsui Chemicals",
+     "ticker": "4183",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "高配当とPBR割安を背景に中長期での株価回復を狙う",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "PBR0.6倍台の割安なバリュエーションと4%超の高配当利回りを備えており、中長期的な株価の戻りを狙える状態にあるため。"
+     ],
+     "timestamp": "22:35",
+     "confidence": "medium"
+    },
+    {
+     "name": "太陽誘電",
+     "name_en": "Taiyo Yuden",
+     "ticker": "6976",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "RSI突破で初動入るも9200円付近は戻り売り警戒",
+     "target_price": "9200",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "RSIの上値ラインを上抜けてトレンドが発生したものの、過去の出来高や200日線が存在する9200円近辺は戻り売りが重い。"
+     ],
+     "timestamp": "26:05",
+     "confidence": "medium"
+    },
+    {
+     "name": "東京海上ホールディングス",
+     "name_en": "Tokio Marine Holdings",
+     "ticker": "8766",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "年末の売られ過ぎ拾い対象ではないため見送り",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "年末の需給悪化などで大きく投げ売りされている銘柄ではなく、現時点であえて買いを入れる優先度が極めて低いため。"
+     ],
+     "timestamp": "28:51",
+     "confidence": "low"
+    },
+    {
+     "name": "ミネベアミツミ",
+     "name_en": "MinebeaMitsumi",
+     "ticker": "6479",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "ボリバン+4シグマ超えからの修正波とGCを注視",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "5日線と75日線のゴールデンクロス形成が接近する一方、ボリンジャーバンドの+4シグマ到達により短期的な修正安に警戒を要するため。"
+     ],
+     "timestamp": "30:01",
+     "confidence": "medium"
+    },
+    {
+     "name": "ソニーグループ",
+     "name_en": "Sony Group",
+     "ticker": "6758",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "バンドウォーク日柄調整から中央線への修正波待ち",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "バンドウォークからの日柄調整が進みパラボリック反転に伴う25日線への起動修正が期待できるがPS5普及一巡で好材料が出にくいため。"
+     ],
+     "timestamp": "34:54",
+     "confidence": "medium"
+    },
+    {
+     "name": "イオン",
+     "name_en": "Aeon",
+     "ticker": "8267",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "年末の需給悪化による投げ売り後の反発を狙う",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "信用倍率が悪化し年末の節税売りや投げ売りで株価が叩かれているため、損益通算通過後の買い戻し反発が狙えるため。"
+     ],
+     "timestamp": "42:50",
+     "confidence": "medium"
+    },
+    {
+     "name": "住友電気工業",
+     "name_en": "Sumitomo Electric Industries",
+     "ticker": "5802",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "RSI突破や逆ヘッドアンドショルダーで初動捉える",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "RSIの上値ラインを抜けてチャート上に逆ヘッドアンドショルダーが視認でき、移動平均線のゴールデンクロスを伴う上昇初動が見込めるため。"
+     ],
+     "timestamp": "46:31",
+     "confidence": "medium"
+    },
+    {
+     "name": "フジクラ",
+     "name_en": "Fujikura",
+     "ticker": "5803",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "RSI上値突破で反発の初動発生に期待",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "RSIの上値ライン突破により下落トレンドからの転換初動が確認され、25日移動平均線超えに向けた自律反発が期待できるため。"
+     ],
+     "timestamp": "51:02",
+     "confidence": "medium"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "name_en": "SoftBank Group",
+     "ticker": "9984",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "バンドウォーク継続で放置も15200円付近は重い",
+     "target_price": "15200",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "上昇トレンドのバンドウォークが続いており良好な形状を維持しているが、15,200円付近は戻り売り圧力が意識されるため。"
+     ],
+     "timestamp": "59:34",
+     "confidence": "medium"
+    },
+    {
+     "name": "パナソニック ホールディングス",
+     "name_en": "Panasonic Holdings",
+     "ticker": "6752",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "移動平均線のデッドクロス懸念で買い優先度低い",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "将来的に50日線や75日線と200日線のデッドクロス形成が予想されるテクニカル形状であり、他の初動銘柄と比較して優先度が低いため。"
+     ],
+     "timestamp": "1:00:55",
+     "confidence": "medium"
+    },
+    {
+     "name": "三菱重工業",
+     "name_en": "Mitsubishi Heavy Industries",
+     "ticker": "7011",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "逆ヘッドアンドショルダー上抜けで上値追い期待",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "RSI上値ライン突破に加えて逆ヘッドアンドショルダーのネックライン上抜けが明確化しており、信用買い残の整理とともに上昇継続が見込めるため。"
+     ],
+     "timestamp": "1:07:14",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
    "video_id": "8-iGBOYFgfM",
    "title": "12/18【日本株ついに急騰開始か⁉半導体株急騰で日経平均大幅高‼️】海外勢は日本株大量売却。キオクシア下落。ドル円162円。米国株、ナスダック、ハイテク株急伸。仮想通貨BTC弱",
    "published": "2026-12-18T14:04:34+00:00",
@@ -133,120 +457,6 @@
      ],
      "timestamp": "48:17",
      "confidence": "medium"
-    }
-   ]
-  },
-  {
-   "video_id": "bGUX_ofzGd8",
-   "title": "12/17【日本株ついに急騰開始か⁉半導体株急騰で日経平均大幅高‼️】海外勢は日本株大量売却。キオクシア急騰。ドル円162円。米国株、ナスダック、ハイテク株急伸。仮想通貨BTC弱",
-   "published": "2026-12-17T14:11:27+00:00",
-   "description": "◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n◆爆益戦略\n①https://youtu.be/oYvsDRcrXdw\n②https://youtu.be/GIkbz__uwn0\n③https",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "no_transcript": false,
-   "skip_reason": "",
-   "overview": "日経平均が急騰する中、単なる半導体株高にとどまらず年末に向けて投げ売られていた出遅れ銘柄全般に急反発の動き(フライング上げ)が入った相場環境を解説。配信者自身もRSIの上値ライン抜けといったテクニカル初動サインを確認して買いを入れたことを明かし、米マイクロンの決算や今後の地合いを注視する姿勢を示している。",
-   "market_view": "半導体株のみならず年末にかけて売られていた投げ売り銘柄全般に買い戻しが入っているが、フライング上げの可能性や米マイクロンの決算による乱高下には引き続き警戒が必要である。",
-   "market": "JP",
-   "picks": [
-    {
-     "name": "野村マイクロ・サイエンス",
-     "name_en": "Nomura Micro Science Co., Ltd.",
-     "ticker": "6254",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "テクニカルの反転サイン点灯で急反発",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "直近で売られていた銘柄だが、RSIの上値ライン抜けや逆ダイバージェンス効果が確認されテクニカル面での反転上昇サインが出ているため。",
-      "フィボナッチ361.8%水準からの反転上昇を見せており、投げ売りからの強力な買い戻しが入っているため。"
-     ],
-     "timestamp": "10:17",
-     "confidence": "medium"
-    },
-    {
-     "name": "フジクラ",
-     "name_en": "Fujikura Ltd.",
-     "ticker": "5803",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "RSIライン上抜けによるトレンド発生",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "RSIの上値トレンドラインを上抜けし、MACDの下値切り上がりを伴う逆ダイバージェンスからの上昇トレンドが発生しているため。"
-     ],
-     "timestamp": "11:23",
-     "confidence": "medium"
-    },
-    {
-     "name": "キオクシアホールディングス",
-     "name_en": "Kioxia Holdings Corporation",
-     "ticker": "285A",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "信用買い残の重さがある中で急反発",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "信用評価損益率の悪化原因とされるほど信用買い残が多く戻り売りが懸念されるものの、当日は10%超の大きな急反発を見せたため。"
-     ],
-     "timestamp": "14:50",
-     "confidence": "medium"
-    },
-    {
-     "name": "古河電気工業",
-     "name_en": "Furukawa Electric Co., Ltd.",
-     "ticker": "5801",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "売られすぎからの初動買い戻し",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "高値から大幅に売られていたが、午前中の9時半から10時にかけて下がりきらない強さを見せ、初動のような買いが入ったため。"
-     ],
-     "timestamp": "28:52",
-     "confidence": "medium"
-    },
-    {
-     "name": "イビデン",
-     "name_en": "IBIDEN CO., LTD.",
-     "ticker": "4062",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "投げ売り状態からの急反発",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "年末にかけて調整が続いていた投げ売り銘柄群の中で、当日は約10%の急騰を見せるなど買い戻しの手が強く入っているため。"
-     ],
-     "timestamp": "34:58",
-     "confidence": "medium"
-    },
-    {
-     "name": "マツダ",
-     "name_en": "Mazda Motor Corporation",
-     "ticker": "7261",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "短期的下落だが中長期で高配当狙い",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "自動車株全般の急落に伴い1,000円を割り込んで急落しているが、中長期目線で配当を受け取りながら安値を拾うスタンスをとれるため。"
-     ],
-     "timestamp": "13:30",
-     "confidence": "low"
     }
    ]
   },
@@ -506,6 +716,210 @@
    ]
   },
   {
+   "video_id": "jxDgqzd8bxA",
+   "title": "来週の相場に備えて！　日本株チャート分析LIVE　12/20　19時迄",
+   "published": "2026-12-20T10:19:36+00:00",
+   "description": "🔽「株オンラインサロン」新規メンバー募集中\n→　https://yoor.jp/door/tradertomo\n\n※ 参加プラン別のサービス内容はこちらの動画で解説しています。\n→https://youtu.be/LtXywHzgOHs?si=G3UipVQW0JsWkv5t\n\n株好きが集まる楽しいサロンを目指してます♪\n初心者歓迎です～ご参加お待ちしています！",
+   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
+   "channel_name": "トレーダーTOMO",
+   "channel_short": "TOMO",
+   "slot": 2,
+   "no_transcript": false,
+   "skip_reason": "",
+   "overview": "来週の日本株相場に向けたLIVE分析動画です。重要イベントを通過し機関投資家が休暇に入るため、意地悪な売り崩しが少なく素直な年末ラリーが期待できる環境と解説しています。日経先物のネックライン6万2000円超えを注視しつつ、アドバンテストや三菱重工、ベイカレントなど足型の良い大型株を中心に需給面とチャート形状から買い場・売り場を分析しています。",
+   "market_view": "重要イベント通過によりリスクイベントがなくなり素直な上昇が期待できます。日経先物が4時間足のネックライン6万2000円を上抜ければ年末ラリーの狙い目となります。",
+   "market": "JP",
+   "picks": [
+    {
+     "name": "JX金属",
+     "name_en": "JX Advanced Metals Corporation",
+     "ticker": "5016",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "ダブルボトム形成で2000円超え期待",
+     "target_price": "",
+     "entry": "1800円付近",
+     "stop": "",
+     "reasons": [
+      "1700円底値からダブルボトムを形成して上昇しており、2000円のしこりをこなせば2200円や2400円を目指せる形なため。",
+      "銅価格との連動性が高く信用買い残の整理が進む中、出来高を伴った上昇で個人空売りの踏み上げ期待も持てるため。"
+     ],
+     "timestamp": "03:35",
+     "confidence": "medium"
+    },
+    {
+     "name": "安川電機",
+     "name_en": "Yaskawa Electric Corporation",
+     "ticker": "6506",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "逆三尊も戻り売りに抑えられ少年場",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "出来高を伴って逆三尊のネックラインを抜けたが、信用期日通過によるギブアップ売りで需給が改善傾向なため。",
+      "チャート全体では高値切り下げの下落トレンド内であり、ネックラインの上髭に抑えられまだ戻り売りの警戒が残るため。"
+     ],
+     "timestamp": "08:21",
+     "confidence": "medium"
+    },
+    {
+     "name": "ディスコ",
+     "name_en": "DISCO Corporation",
+     "ticker": "6146",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "短期反発期待も1月規制懸念で様子見",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "4万4000円付近で下値を固める動きを見せており、短期的な反発上昇を拾いに行く分には狙い目なため。",
+      "1月以降の米議会で対中規制の具体化による半導体全体の連安リスクがあり、長期的な買い狙いには時期尚早なため。"
+     ],
+     "timestamp": "09:32",
+     "confidence": "medium"
+    },
+    {
+     "name": "KOKUSAI ELECTRIC",
+     "name_en": "KOKUSAI ELECTRIC CORPORATION",
+     "ticker": "6525",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "中国規制リスク直撃で戻りが鈍い",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "日本の製造装置銘柄の中で最も中国売上比率が高く、米国の対中規制強化の影響を正面から受ける位置付けなため。",
+      "規制内容が確定するまでは戻り売りが優勢になりやすく、アドバンテスト等と比べても優先して触る理由が薄いため。"
+     ],
+     "timestamp": "17:10",
+     "confidence": "medium"
+    },
+    {
+     "name": "アドバンテスト",
+     "name_en": "ADVANTEST CORPORATION",
+     "ticker": "6857",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "対中規制影響少なく3万円上抜け期待",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "中国向け規制の影響を受けづらく、信用買いと売りのバランス改善により上値を追いやすい環境が整っているため。",
+      "底値からの反発足が非常に力強く、3万円の大台突破を狙える綺麗なチャート形状を作っているため。"
+     ],
+     "timestamp": "18:07",
+     "confidence": "medium"
+    },
+    {
+     "name": "野村総合研究所",
+     "name_en": "Nomura Research Institute, Ltd.",
+     "ticker": "4307",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "7000円サポート化とサイバー材料で好形",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "7000円の大台ラインが意識されており、レジサポ転換の形でサポートとして機能する良好な足型なため。",
+      "単なるITコンサルだけでなくサイバーセキュリティ関連としてのテーマ性も評価され上値追いが期待できるため。"
+     ],
+     "timestamp": "18:50",
+     "confidence": "medium"
+    },
+    {
+     "name": "三菱重工業",
+     "name_en": "Mitsubishi Heavy Industries, Ltd.",
+     "ticker": "7011",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "3000円下固めで3600円目標の短期買い",
+     "target_price": "3600円",
+     "entry": "",
+     "stop": "3000円",
+     "reasons": [
+      "3000円の大台を固めており、信用買い残が1700万株まで減少して売りを吸収できる需給環境に改善したため。",
+      "3000円を撤退ラインとしつつ、上値抵抗となる3600円付近の上昇を狙う短期スイングの好機に見えるため。"
+     ],
+     "timestamp": "25:18",
+     "confidence": "medium"
+    },
+    {
+     "name": "高島屋",
+     "name_en": "Takashimaya Company, Limited",
+     "ticker": "8233",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "月次低迷と下落トレンドで決算前撤退推す",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "高値切り下げと安値更新の強い下落トレンドが続いており、12/25の決算通過前に一旦切るべき足型なため。",
+      "11月の既存店売上やインバウンド免税単価・件数が大きく低下しており決算に向けた警戒感が強いため。"
+     ],
+     "timestamp": "27:56",
+     "confidence": "medium"
+    },
+    {
+     "name": "ベイカレント",
+     "name_en": "BayCurrent Consulting, Inc.",
+     "ticker": "4377",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "空売り踏み上げ継続で高値抜け狙い",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "空売りの踏み上げが継続しており、きれいな右肩上がりのチャートと場中の強い買いで高値更新が期待できるため。",
+      "信用買い残の急増など明確な需給悪化傾向が出るまではデイトレ・スイングともに上目線を維持できるため。"
+     ],
+     "timestamp": "30:20",
+     "confidence": "medium"
+    },
+    {
+     "name": "アシックス",
+     "name_en": "ASICS Corporation",
+     "ticker": "7936",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "4000円割れも価格形成が乱れ様子見",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "4000円割れで割安感は出ているものの、急落後のチャート形状が汚くどこが支持線になるか分かりづらいため。",
+      "信用買い残がまだ230万株と重く、2月の決算に向けて底打ちラインが明確に決まるまで焦って入る必要がないため。"
+     ],
+     "timestamp": "48:58",
+     "confidence": "medium"
+    },
+    {
+     "name": "ニデック",
+     "name_en": "Nidec Corporation",
+     "ticker": "6594",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "出来高伴う強気陽線で上目線継続",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "想定以上に好決算で1200万株の出来高を伴う強い陽線が出ており素直に上目線を継続できる足型なため。",
+      "信用買い残が600万株程度まで減少しており、現在の出来高があれば売りを十分こなして上値を試せるため。"
+     ],
+     "timestamp": "1:07:30",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
    "video_id": "wqbt9qvGs3U",
    "title": "ついにクリスマスラリースタート！？明日注目の銘柄を見ていく！（キオクシア・アドバンテスト・太陽誘電・サイバーセキュリティクラウド・セキュアヴェイル・任天堂など）株式テクニカルチャート分析",
    "published": "2026-12-20T01:10:10+00:00",
@@ -740,91 +1154,6 @@
      ],
      "timestamp": "18:18",
      "confidence": "medium"
-    }
-   ]
-  },
-  {
-   "video_id": "TpXJg1VsFn8",
-   "title": "ソフトバンクグループ（9984）株式テクニカルチャート分析",
-   "published": "2026-12-19T01:00:08+00:00",
-   "description": "🔽日本株オンラインサロン（現在募集停止中）\nエンジョイプランはいつでも初月無料★\n→　https://yoor.jp/door/tradertomo\n\n※ 参加プラン別のサービス内容はこちらの動画で解説しています。\n→https://youtu.be/AGZetFvA-Xk?si=Qy_ctky7kW1QSOHX\n\n株好きが集まる楽しいサロンを目指してます♪\n初心者歓迎です～ご参加お待ちしています！\n\n🔽７つの参加特典\n\n参加特典1 しこり玉　基礎編\n\n参加特典2 重要ローソク足パターン\n\n参加特典3 超重要チャートパターン\n\n参加特典4 期待値プラスでも破産する理由（資金管理の重要性）\n\n参加特典5 デイトレ・スイング銘柄の判断基準\n\n参加特典6 長期保有銘柄紹介（26年11月更新）\n\n参加特典7 ゼロから知る日本の半導体セクター\n\n\n🔽サブチャンネルもやってます＾＾\nhttps://w",
-   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-   "channel_name": "トレーダーTOMO",
-   "channel_short": "TOMO",
-   "slot": 2,
-   "no_transcript": false,
-   "skip_reason": "",
-   "overview": "米国市場での株価上昇やナスダック高を受け、日本市場も上昇スタートが期待される地合いとなっています。動画内ではソフトバンクグループ(9984)を中心に分析し、出資先OpenAIのIPO観測や信用売りの増加に伴うショートカバー期待、良好なテクニカル形状から買い目を狙える銘柄として解説しています。その他、マイクロンやアンソロピック、日経平均のチャート動向についても触れられています。",
-   "market_view": "米国株の続伸を受けて日経平均も上昇スタートが見込まれ、4時間足での逆三尊完成による下落トレンド終焉と底打ち転換が期待される地合いです。",
-   "market": "MIX",
-   "picks": [
-    {
-     "name": "ソフトバンクグループ",
-     "name_en": "SoftBank Group Corp.",
-     "ticker": "9984",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "需給改善とOpenAI上場観測を背景に4200円支持で続伸狙い",
-     "target_price": "",
-     "entry": "4200円のラインを支持線に",
-     "stop": "",
-     "reasons": [
-      "OpenAIの来年春IPO申請書類公表の報道があり、出資する同社への評価高まりが好材料視されている。",
-      "信用買い残が減少し信用売り残が急増しており、ショートカバーが入って株価が上昇しやすい需給環境である。",
-      "テクニカル面では週足3週連続陽線となり、4200円付近で売りをこなしつつ安値を切り上げる強い形状である。"
-     ],
-     "timestamp": "04:38",
-     "confidence": "high"
-    },
-    {
-     "name": "日経平均株価",
-     "name_en": "Nikkei 225",
-     "ticker": "998407",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "逆三尊形成で62000円上抜けによる下落トレンド終焉期待",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "4時間足チャートで逆三尊の右肩が完成しかかっており5万6000円台後半で底打ちして上昇トレンドに入っている。",
-      "今後6万2000円のネックラインを上抜けてくると10月からの下落トレンドが一旦終焉に向かうと期待できる。"
-     ],
-     "timestamp": "03:51",
-     "confidence": "medium"
-    },
-    {
-     "name": "マイクロン・テクノロジー",
-     "name_en": "Micron Technology, Inc.",
-     "ticker": "MU",
-     "market": "US",
-     "stance": "bullish",
-     "stance_note": "決算後の下落も下ヒゲで巻き返し再上昇が期待できる足型",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "決算後に6%超下落したものの下ヒゲで巻き返す動きを見せており週末利確やSQによる持ち高調整の範囲内である。",
-      "新陳代謝が一定進んだことで過熱感が和らぎ、チャート上は再び上を目指していける悪くない形状となっている。"
-     ],
-     "timestamp": "00:49",
-     "confidence": "medium"
-    },
-    {
-     "name": "アンソロピック",
-     "name_en": "Anthropic",
-     "ticker": "",
-     "market": "US",
-     "stance": "bullish",
-     "stance_note": "上場来高値155ドルを突破しダブルバガー狙える上昇勢い",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "一時の公募価格割れから上昇に転じ、155ドルの上場来高値を抜けて引けておりダブルバガーも狙える勢いである。"
-     ],
-     "timestamp": "01:23",
-     "confidence": "low"
     }
    ]
   },

@@ -1,6 +1,218 @@
 {
- "generated_at": "2026-12-20T14:06:01.979854+09:00",
+ "generated_at": "2026-12-21T09:23:57.797628+09:00",
  "videos": [
+  {
+   "video_id": "vjAfpyMpl2k",
+   "title": "12/20【日本株ついに急騰開始か⁉半導体株急騰で日経平均大幅高‼️】海外勢は日本株大量売却。キオクシア下落。ドル円162円。米国株、ナスダック、ハイテク株急伸。仮想通貨BTC弱",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "published": "2026-12-20T14:19:07+00:00",
+   "overview": "日経平均先物の大幅上昇や半導体株の急騰を背景に日本株市場で反発の初動が見られる中、年末特有の需給要因で売られ過ぎた銘柄の反発を狙う投資戦略を解説しています。RSIの上値ライン上抜けやMACDのゴールデンクロスなどのテクニカル指標を用い、個別銘柄のチャート形状や信用需給の改善状況を分析しながら、買いの優先度や中長期的な見通しを詳しく提示しています。",
+   "market_view": "日経平均は200日移動平均線を目指す力強い反発の初動が見られるものの、PER等の水準から年内の上値は64,000円近辺が意識されます。年末の信用投げ売りが一巡した銘柄から順次反発が始まっています。",
+   "market": "JP",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "JX金属",
+     "ticker": "5016",
+     "stance": "bullish",
+     "timestamp": "01:36"
+    },
+    {
+     "name": "任天堂",
+     "ticker": "7974",
+     "stance": "bullish",
+     "timestamp": "04:01"
+    },
+    {
+     "name": "キオクシア",
+     "ticker": "285A",
+     "stance": "bearish",
+     "timestamp": "05:24"
+    },
+    {
+     "name": "東京エレクトロン",
+     "ticker": "8035",
+     "stance": "bullish",
+     "timestamp": "06:30"
+    },
+    {
+     "name": "三菱UFJフィナンシャル・グループ",
+     "ticker": "8306",
+     "stance": "bearish",
+     "timestamp": "12:08"
+    },
+    {
+     "name": "住友林業",
+     "ticker": "1911",
+     "stance": "bullish",
+     "timestamp": "15:09"
+    },
+    {
+     "name": "サンリオ",
+     "ticker": "8136",
+     "stance": "neutral",
+     "timestamp": "17:10"
+    },
+    {
+     "name": "積水ハウス",
+     "ticker": "1928",
+     "stance": "neutral",
+     "timestamp": "19:56"
+    },
+    {
+     "name": "三井化学",
+     "ticker": "4183",
+     "stance": "bullish",
+     "timestamp": "22:35"
+    },
+    {
+     "name": "太陽誘電",
+     "ticker": "6976",
+     "stance": "bullish",
+     "timestamp": "26:05"
+    },
+    {
+     "name": "東京海上ホールディングス",
+     "ticker": "8766",
+     "stance": "bearish",
+     "timestamp": "28:51"
+    },
+    {
+     "name": "ミネベアミツミ",
+     "ticker": "6479",
+     "stance": "neutral",
+     "timestamp": "30:01"
+    },
+    {
+     "name": "ソニーグループ",
+     "ticker": "6758",
+     "stance": "neutral",
+     "timestamp": "34:54"
+    },
+    {
+     "name": "イオン",
+     "ticker": "8267",
+     "stance": "bullish",
+     "timestamp": "42:50"
+    },
+    {
+     "name": "住友電気工業",
+     "ticker": "5802",
+     "stance": "bullish",
+     "timestamp": "46:31"
+    },
+    {
+     "name": "フジクラ",
+     "ticker": "5803",
+     "stance": "bullish",
+     "timestamp": "51:02"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "ticker": "9984",
+     "stance": "bullish",
+     "timestamp": "59:34"
+    },
+    {
+     "name": "パナソニック ホールディングス",
+     "ticker": "6752",
+     "stance": "bearish",
+     "timestamp": "1:00:55"
+    },
+    {
+     "name": "三菱重工業",
+     "ticker": "7011",
+     "stance": "bullish",
+     "timestamp": "1:07:14"
+    }
+   ]
+  },
+  {
+   "video_id": "jxDgqzd8bxA",
+   "title": "来週の相場に備えて！　日本株チャート分析LIVE　12/20　19時迄",
+   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
+   "channel_name": "トレーダーTOMO",
+   "channel_short": "TOMO",
+   "slot": 2,
+   "published": "2026-12-20T10:19:36+00:00",
+   "overview": "来週の日本株相場に向けたLIVE分析動画です。重要イベントを通過し機関投資家が休暇に入るため、意地悪な売り崩しが少なく素直な年末ラリーが期待できる環境と解説しています。日経先物のネックライン6万2000円超えを注視しつつ、アドバンテストや三菱重工、ベイカレントなど足型の良い大型株を中心に需給面とチャート形状から買い場・売り場を分析しています。",
+   "market_view": "重要イベント通過によりリスクイベントがなくなり素直な上昇が期待できます。日経先物が4時間足のネックライン6万2000円を上抜ければ年末ラリーの狙い目となります。",
+   "market": "JP",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "JX金属",
+     "ticker": "5016",
+     "stance": "bullish",
+     "timestamp": "03:35"
+    },
+    {
+     "name": "安川電機",
+     "ticker": "6506",
+     "stance": "neutral",
+     "timestamp": "08:21"
+    },
+    {
+     "name": "ディスコ",
+     "ticker": "6146",
+     "stance": "neutral",
+     "timestamp": "09:32"
+    },
+    {
+     "name": "KOKUSAI ELECTRIC",
+     "ticker": "6525",
+     "stance": "bearish",
+     "timestamp": "17:10"
+    },
+    {
+     "name": "アドバンテスト",
+     "ticker": "6857",
+     "stance": "bullish",
+     "timestamp": "18:07"
+    },
+    {
+     "name": "野村総合研究所",
+     "ticker": "4307",
+     "stance": "bullish",
+     "timestamp": "18:50"
+    },
+    {
+     "name": "三菱重工業",
+     "ticker": "7011",
+     "stance": "bullish",
+     "timestamp": "25:18"
+    },
+    {
+     "name": "高島屋",
+     "ticker": "8233",
+     "stance": "bearish",
+     "timestamp": "27:56"
+    },
+    {
+     "name": "ベイカレント",
+     "ticker": "4377",
+     "stance": "bullish",
+     "timestamp": "30:20"
+    },
+    {
+     "name": "アシックス",
+     "ticker": "7936",
+     "stance": "neutral",
+     "timestamp": "48:58"
+    },
+    {
+     "name": "ニデック",
+     "ticker": "6594",
+     "stance": "bullish",
+     "timestamp": "1:07:30"
+    }
+   ]
+  },
   {
    "video_id": "wqbt9qvGs3U",
    "title": "ついにクリスマスラリースタート！？明日注目の銘柄を見ていく！（キオクシア・アドバンテスト・太陽誘電・サイバーセキュリティクラウド・セキュアヴェイル・任天堂など）株式テクニカルチャート分析",
@@ -92,46 +304,6 @@
      "ticker": "4475",
      "stance": "bullish",
      "timestamp": "18:18"
-    }
-   ]
-  },
-  {
-   "video_id": "TpXJg1VsFn8",
-   "title": "ソフトバンクグループ（9984）株式テクニカルチャート分析",
-   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-   "channel_name": "トレーダーTOMO",
-   "channel_short": "TOMO",
-   "slot": 2,
-   "published": "2026-12-19T01:00:08+00:00",
-   "overview": "米国市場での株価上昇やナスダック高を受け、日本市場も上昇スタートが期待される地合いとなっています。動画内ではソフトバンクグループ(9984)を中心に分析し、出資先OpenAIのIPO観測や信用売りの増加に伴うショートカバー期待、良好なテクニカル形状から買い目を狙える銘柄として解説しています。その他、マイクロンやアンソロピック、日経平均のチャート動向についても触れられています。",
-   "market_view": "米国株の続伸を受けて日経平均も上昇スタートが見込まれ、4時間足での逆三尊完成による下落トレンド終焉と底打ち転換が期待される地合いです。",
-   "market": "MIX",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "ソフトバンクグループ",
-     "ticker": "9984",
-     "stance": "bullish",
-     "timestamp": "04:38"
-    },
-    {
-     "name": "日経平均株価",
-     "ticker": "998407",
-     "stance": "bullish",
-     "timestamp": "03:51"
-    },
-    {
-     "name": "マイクロン・テクノロジー",
-     "ticker": "MU",
-     "stance": "bullish",
-     "timestamp": "00:49"
-    },
-    {
-     "name": "アンソロピック",
-     "ticker": "",
-     "stance": "bullish",
-     "timestamp": "01:23"
     }
    ]
   },
@@ -254,58 +426,6 @@
      "ticker": "4588",
      "stance": "bullish",
      "timestamp": "42:35"
-    }
-   ]
-  },
-  {
-   "video_id": "bGUX_ofzGd8",
-   "title": "12/17【日本株ついに急騰開始か⁉半導体株急騰で日経平均大幅高‼️】海外勢は日本株大量売却。キオクシア急騰。ドル円162円。米国株、ナスダック、ハイテク株急伸。仮想通貨BTC弱",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "published": "2026-12-17T14:11:27+00:00",
-   "overview": "日経平均が急騰する中、単なる半導体株高にとどまらず年末に向けて投げ売られていた出遅れ銘柄全般に急反発の動き(フライング上げ)が入った相場環境を解説。配信者自身もRSIの上値ライン抜けといったテクニカル初動サインを確認して買いを入れたことを明かし、米マイクロンの決算や今後の地合いを注視する姿勢を示している。",
-   "market_view": "半導体株のみならず年末にかけて売られていた投げ売り銘柄全般に買い戻しが入っているが、フライング上げの可能性や米マイクロンの決算による乱高下には引き続き警戒が必要である。",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "野村マイクロ・サイエンス",
-     "ticker": "6254",
-     "stance": "bullish",
-     "timestamp": "10:17"
-    },
-    {
-     "name": "フジクラ",
-     "ticker": "5803",
-     "stance": "bullish",
-     "timestamp": "11:23"
-    },
-    {
-     "name": "キオクシアホールディングス",
-     "ticker": "285A",
-     "stance": "neutral",
-     "timestamp": "14:50"
-    },
-    {
-     "name": "古河電気工業",
-     "ticker": "5801",
-     "stance": "bullish",
-     "timestamp": "28:52"
-    },
-    {
-     "name": "イビデン",
-     "ticker": "4062",
-     "stance": "bullish",
-     "timestamp": "34:58"
-    },
-    {
-     "name": "マツダ",
-     "ticker": "7261",
-     "stance": "neutral",
-     "timestamp": "13:30"
     }
    ]
   },
