@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T09:16:13.541372+09:00",
+ "generated_at": "2026-12-22T10:08:02.668475+09:00",
  "channels": [
   {
    "id": "UCsaeHha7ai_NNX8or8Jyb-g",
@@ -151,9 +151,9 @@
     "date": "2026-12-21",
     "close": 9296.0,
     "change_pct": -3.4,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 9322.0,
+    "live_change_pct": 0.28,
+    "live_time": 1797900781,
     "volume": 130004400,
     "volume_ratio": 0.86,
     "rsi14": 47.2,
@@ -206,10 +206,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "285A.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -320,9 +320,9 @@
     "date": "2026-12-21",
     "close": 4520.0,
     "change_pct": 6.88,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 4519.0,
+    "live_change_pct": -0.02,
+    "live_time": 1797900783,
     "volume": 115570400,
     "volume_ratio": 1.24,
     "rsi14": 66.7,
@@ -375,10 +375,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "9984.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -447,9 +447,9 @@
     "date": "2026-12-21",
     "close": 1967.0,
     "change_pct": 0.61,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 1937.5,
+    "live_change_pct": -1.5,
+    "live_time": 1797900787,
     "volume": 15482600,
     "volume_ratio": 0.72,
     "rsi14": 43.2,
@@ -502,10 +502,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "5016.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -574,9 +574,9 @@
     "date": "2026-12-21",
     "close": 9260.0,
     "change_pct": 2.89,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 9092.0,
+    "live_change_pct": -1.81,
+    "live_time": 1797900790,
     "volume": 11968300,
     "volume_ratio": 1.09,
     "rsi14": 60.4,
@@ -629,10 +629,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "7974.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -700,9 +700,9 @@
     "date": "2026-12-21",
     "close": 8545.0,
     "change_pct": -0.71,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 8259.0,
+    "live_change_pct": -3.35,
+    "live_time": 1797900798,
     "volume": 18376000,
     "volume_ratio": 0.84,
     "rsi14": 49.4,
@@ -755,10 +755,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "8035.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -826,9 +826,9 @@
     "date": "2026-12-21",
     "close": 7825.0,
     "change_pct": -1.35,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 7673.0,
+    "live_change_pct": -1.94,
+    "live_time": 1797900801,
     "volume": 13469300,
     "volume_ratio": 0.65,
     "rsi14": 54.5,
@@ -881,10 +881,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "6976.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -952,9 +952,9 @@
     "date": "2026-12-21",
     "close": 3547.0,
     "change_pct": 4.38,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 3480.0,
+    "live_change_pct": -1.89,
+    "live_time": 1797900801,
     "volume": 5214700,
     "volume_ratio": 0.95,
     "rsi14": 71.9,
@@ -1007,10 +1007,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "6479.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -1078,9 +1078,9 @@
     "date": "2026-12-21",
     "close": 4200.0,
     "change_pct": 2.84,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 4284.0,
+    "live_change_pct": 2.0,
+    "live_time": 1797900804,
     "volume": 12280900,
     "volume_ratio": 0.7,
     "rsi14": 51.2,
@@ -1133,10 +1133,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "6758.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -1204,9 +1204,9 @@
     "date": "2026-12-21",
     "close": 3410.0,
     "change_pct": 7.84,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 3476.0,
+    "live_change_pct": 1.94,
+    "live_time": 1797900808,
     "volume": 30096200,
     "volume_ratio": 1.3,
     "rsi14": 67.8,
@@ -1259,10 +1259,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "7011.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -1352,9 +1352,9 @@
     "date": "2026-12-21",
     "close": 29975.0,
     "change_pct": 2.36,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 29360.0,
+    "live_change_pct": -2.05,
+    "live_time": 1797900810,
     "volume": 16149300,
     "volume_ratio": 0.73,
     "rsi14": 55.7,
@@ -1407,10 +1407,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "6857.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -1603,9 +1603,9 @@
     "date": "2026-12-21",
     "close": 3046.0,
     "change_pct": 1.62,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 3039.0,
+    "live_change_pct": -0.23,
+    "live_time": 1797900811,
     "volume": 28980700,
     "volume_ratio": 0.77,
     "rsi14": 41.6,
@@ -1658,10 +1658,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "8306.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -1707,9 +1707,9 @@
     "date": "2026-12-21",
     "close": 1060.0,
     "change_pct": 2.17,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 1073.5,
+    "live_change_pct": 1.27,
+    "live_time": 1797900811,
     "volume": 7416400,
     "volume_ratio": 1.13,
     "rsi14": 37.5,
@@ -1762,10 +1762,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "1911.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -1812,9 +1812,9 @@
     "date": "2026-12-21",
     "close": 984.9,
     "change_pct": 1.81,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 975.2,
+    "live_change_pct": -0.98,
+    "live_time": 1797900809,
     "volume": 9079100,
     "volume_ratio": 0.76,
     "rsi14": 39.4,
@@ -1867,10 +1867,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "8136.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -1916,9 +1916,9 @@
     "date": "2026-12-21",
     "close": 3204.0,
     "change_pct": -0.12,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 3248.0,
+    "live_change_pct": 1.37,
+    "live_time": 1797900813,
     "volume": 3485600,
     "volume_ratio": 1.05,
     "rsi14": 35.5,
@@ -1971,10 +1971,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "1928.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -2020,9 +2020,9 @@
     "date": "2026-12-21",
     "close": 1744.0,
     "change_pct": 1.75,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 1769.0,
+    "live_change_pct": 1.43,
+    "live_time": 1797900796,
     "volume": 3766200,
     "volume_ratio": 1.09,
     "rsi14": 51.5,
@@ -2075,10 +2075,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "4183.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -2124,9 +2124,9 @@
     "date": "2026-12-21",
     "close": 571.3,
     "change_pct": 1.87,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 577.5,
+    "live_change_pct": 1.09,
+    "live_time": 1797900822,
     "volume": 78911700,
     "volume_ratio": 0.93,
     "rsi14": 48.3,
@@ -2179,10 +2179,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "8766.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -2228,9 +2228,9 @@
     "date": "2026-12-21",
     "close": 1127.5,
     "change_pct": 2.41,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 1124.5,
+    "live_change_pct": -0.27,
+    "live_time": 1797900826,
     "volume": 9749900,
     "volume_ratio": 0.91,
     "rsi14": 42.9,
@@ -2283,10 +2283,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "8267.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -2332,9 +2332,9 @@
     "date": "2026-12-21",
     "close": 1563.0,
     "change_pct": 2.83,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 1555.5,
+    "live_change_pct": -0.48,
+    "live_time": 1797900827,
     "volume": 12936500,
     "volume_ratio": 0.5,
     "rsi14": 54.2,
@@ -2387,10 +2387,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "5802.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -2436,9 +2436,9 @@
     "date": "2026-12-21",
     "close": 2470.0,
     "change_pct": 2.28,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 2443.0,
+    "live_change_pct": -1.09,
+    "live_time": 1797900829,
     "volume": 57887500,
     "volume_ratio": 0.96,
     "rsi14": 44.1,
@@ -2491,10 +2491,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "5803.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -2540,9 +2540,9 @@
     "date": "2026-12-21",
     "close": 3000.0,
     "change_pct": 1.73,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 2960.5,
+    "live_change_pct": -1.32,
+    "live_time": 1797900832,
     "volume": 7087900,
     "volume_ratio": 0.57,
     "rsi14": 46.5,
@@ -2595,10 +2595,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "6752.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -2666,9 +2666,9 @@
     "date": "2026-12-21",
     "close": 4412.0,
     "change_pct": 7.85,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 4360.0,
+    "live_change_pct": -1.18,
+    "live_time": 1797900834,
     "volume": 6632700,
     "volume_ratio": 1.79,
     "rsi14": 68.8,
@@ -2721,10 +2721,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "6506.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -2771,9 +2771,9 @@
     "date": "2026-12-21",
     "close": 47590.0,
     "change_pct": 2.06,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 46300.0,
+    "live_change_pct": -2.71,
+    "live_time": 1797900836,
     "volume": 1834100,
     "volume_ratio": 0.84,
     "rsi14": 54.1,
@@ -2826,10 +2826,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "6146.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -2876,9 +2876,9 @@
     "date": "2026-12-21",
     "close": 5097.0,
     "change_pct": -4.71,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 4968.0,
+    "live_change_pct": -2.53,
+    "live_time": 1797900837,
     "volume": 11995400,
     "volume_ratio": 1.1,
     "rsi14": 45.7,
@@ -2931,10 +2931,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "6525.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -2981,9 +2981,9 @@
     "date": "2026-12-21",
     "close": 7430.0,
     "change_pct": 4.03,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 7376.0,
+    "live_change_pct": -0.73,
+    "live_time": 1797900840,
     "volume": 2543600,
     "volume_ratio": 0.9,
     "rsi14": 67.1,
@@ -3036,10 +3036,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "4307.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -3086,9 +3086,9 @@
     "date": "2026-12-21",
     "close": 1977.5,
     "change_pct": 1.07,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 2003.0,
+    "live_change_pct": 1.29,
+    "live_time": 1797900830,
     "volume": 1587000,
     "volume_ratio": 1.05,
     "rsi14": 36.4,
@@ -3141,10 +3141,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "8233.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -3191,9 +3191,9 @@
     "date": "2026-12-21",
     "close": 2694.0,
     "change_pct": 4.54,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 2655.0,
+    "live_change_pct": -1.45,
+    "live_time": 1797900708,
     "volume": 46100,
     "volume_ratio": 0.7,
     "rsi14": 62.4,
@@ -3246,10 +3246,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "4377.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -3296,9 +3296,9 @@
     "date": "2026-12-21",
     "close": 3932.0,
     "change_pct": 0.03,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 3917.0,
+    "live_change_pct": -0.38,
+    "live_time": 1797900839,
     "volume": 3368200,
     "volume_ratio": 0.56,
     "rsi14": 38.5,
@@ -3351,10 +3351,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "7936.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -3401,9 +3401,9 @@
     "date": "2026-12-21",
     "close": 2105.0,
     "change_pct": 0.0,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 2125.0,
+    "live_change_pct": 0.95,
+    "live_time": 1797900845,
     "volume": 6465600,
     "volume_ratio": 0.77,
     "rsi14": 72.9,
@@ -3456,10 +3456,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "6594.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -3506,9 +3506,9 @@
     "date": "2026-12-21",
     "close": 6593.0,
     "change_pct": 10.25,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 6326.0,
+    "live_change_pct": -4.05,
+    "live_time": 1797900852,
     "volume": 6424500,
     "volume_ratio": 2.71,
     "rsi14": 74.2,
@@ -3561,10 +3561,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "6324.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -3611,9 +3611,9 @@
     "date": "2026-12-21",
     "close": 2726.0,
     "change_pct": 17.25,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 3030.0,
+    "live_change_pct": 11.15,
+    "live_time": 1797900852,
     "volume": 5110700,
     "volume_ratio": 1.16,
     "rsi14": 68.0,
@@ -3666,10 +3666,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "4498.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -3716,9 +3716,9 @@
     "date": "2026-12-21",
     "close": 2785.0,
     "change_pct": 7.07,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 2789.0,
+    "live_change_pct": 0.14,
+    "live_time": 1797900853,
     "volume": 3771000,
     "volume_ratio": 2.82,
     "rsi14": 67.3,
@@ -3771,10 +3771,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "4493.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -3821,9 +3821,9 @@
     "date": "2026-12-21",
     "close": 948.0,
     "change_pct": 12.46,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 941.0,
+    "live_change_pct": -0.74,
+    "live_time": 1797900852,
     "volume": 12031700,
     "volume_ratio": 4.21,
     "rsi14": 62.7,
@@ -3876,10 +3876,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "3042.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -3926,9 +3926,9 @@
     "date": "2026-12-21",
     "close": 3615.0,
     "change_pct": 3.43,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 3675.0,
+    "live_change_pct": 1.66,
+    "live_time": 1797900854,
     "volume": 1527200,
     "volume_ratio": 1.04,
     "rsi14": 72.0,
@@ -3981,10 +3981,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "4475.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -4157,9 +4157,9 @@
     "date": "2026-12-21",
     "close": 1027.0,
     "change_pct": 2.7,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 1055.0,
+    "live_change_pct": 2.73,
+    "live_time": 1797900858,
     "volume": 1052100,
     "volume_ratio": 1.35,
     "rsi14": 72.3,
@@ -4212,10 +4212,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "3968.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -4262,9 +4262,9 @@
     "date": "2026-12-21",
     "close": 8950.0,
     "change_pct": -7.35,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 8680.0,
+    "live_change_pct": -3.02,
+    "live_time": 1797900859,
     "volume": 1332300,
     "volume_ratio": 0.89,
     "rsi14": 51.0,
@@ -4317,10 +4317,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "4588.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -4367,9 +4367,9 @@
     "date": "2026-12-21",
     "close": 474.4,
     "change_pct": -1.76,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 481.3,
+    "live_change_pct": 1.45,
+    "live_time": 1797900868,
     "volume": 28317000,
     "volume_ratio": 0.9,
     "rsi14": 59.8,
@@ -4422,10 +4422,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "9501.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -4472,9 +4472,9 @@
     "date": "2026-12-21",
     "close": 937.0,
     "change_pct": 8.7,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 971.0,
+    "live_change_pct": 3.63,
+    "live_time": 1797900849,
     "volume": 3179800,
     "volume_ratio": 1.32,
     "rsi14": 54.6,
@@ -4527,10 +4527,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "186A.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -4784,9 +4784,9 @@
     "date": "2026-12-21",
     "close": 2787.5,
     "change_pct": -0.68,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 2783.5,
+    "live_change_pct": -0.14,
+    "live_time": 1797900855,
     "volume": 1439800,
     "volume_ratio": 0.76,
     "rsi14": 42.6,
@@ -4839,10 +4839,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "3038.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -4889,9 +4889,9 @@
     "date": "2026-12-21",
     "close": 828.6,
     "change_pct": -0.05,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 840.0,
+    "live_change_pct": 1.38,
+    "live_time": 1797900861,
     "volume": 3210400,
     "volume_ratio": 0.72,
     "rsi14": 54.3,
@@ -4944,10 +4944,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "9831.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   },
   {
@@ -4993,9 +4993,9 @@
     "date": "2026-12-21",
     "close": 4304.0,
     "change_pct": 0.65,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
+    "live": 4280.0,
+    "live_change_pct": -0.56,
+    "live_time": 1797900875,
     "volume": 720100,
     "volume_ratio": 0.93,
     "rsi14": 64.1,
@@ -5048,10 +5048,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": false,
+    "market_open": true,
     "symbol": "3774.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-22T00:08:05.494027+00:00"
+    "fetched_at": "2026-12-22T01:08:02.717856+00:00"
    }
   }
  ]
