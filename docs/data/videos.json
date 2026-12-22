@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T00:07:58.055940+09:00",
+ "generated_at": "2026-12-23T01:09:30.790968+09:00",
  "videos": [
   {
    "video_id": "MAfR-hP0sBk",
@@ -94,6 +94,70 @@
    "no_transcript": true,
    "skip_reason": "この動画には字幕がありません",
    "picks": []
+  },
+  {
+   "video_id": "Y1PWV0tgMEs",
+   "title": "【日経平均】年末ラリーか 見るべき値動きは〇〇 サイバー関連が熱い？  NVIDIA・サンディスク・キオクシア・ソフトバンクグループ・サイバートラスト・ユビキタス・hijojo",
+   "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
+   "channel_name": "Trader's Lab",
+   "channel_short": "TL",
+   "slot": 1,
+   "published": "2026-12-21T11:45:56+00:00",
+   "overview": "この動画では、年末を迎えた日経平均および主要指数と個別銘柄のチャート分析・地合い解説が行われています。日経平均や主要指数はショートカバーによる自律反発を見せているものの、上値には移動平均線や雲などの抵抗が控えており、本格的な上昇転換にはダウ理論に基づく高値更新が必要と解説されます。個別株ではサイバーセキュリティ関連が新たなテーマ株として浮上する一方、半導体や大手株は戻り売りに警戒が促されています。",
+   "market_view": "年末にかけて自律反発の動きが見られるものの、指数・主要銘柄ともに本格的な上昇転換のシグナルは出ておらず、短期売買が中心の難易度が高い地合いが続いています。",
+   "market": "MIX",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "日経平均",
+     "ticker": "N225",
+     "stance": "neutral",
+     "timestamp": "07:56"
+    },
+    {
+     "name": "NVIDIA",
+     "ticker": "NVDA",
+     "stance": "bearish",
+     "timestamp": "27:07"
+    },
+    {
+     "name": "サンディスク",
+     "ticker": "",
+     "stance": "bearish",
+     "timestamp": "27:56"
+    },
+    {
+     "name": "キオクシア",
+     "ticker": "285A",
+     "stance": "neutral",
+     "timestamp": "29:32"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "ticker": "9984",
+     "stance": "neutral",
+     "timestamp": "32:16"
+    },
+    {
+     "name": "サイバートラスト",
+     "ticker": "4498",
+     "stance": "bullish",
+     "timestamp": "35:11"
+    },
+    {
+     "name": "ユビキタスAI",
+     "ticker": "3858",
+     "stance": "neutral",
+     "timestamp": "38:08"
+    },
+    {
+     "name": "Hijojo Partners",
+     "ticker": "",
+     "stance": "bullish",
+     "timestamp": "38:45"
+    }
+   ]
   },
   {
    "video_id": "jxDgqzd8bxA",
@@ -238,52 +302,6 @@
      "ticker": "4588",
      "stance": "bullish",
      "timestamp": "42:35"
-    }
-   ]
-  },
-  {
-   "video_id": "ziy3N_agUcQ",
-   "title": "【日経平均】再び謎の反発 ショートカバーか？ 安易なエントリーはするな NVIDIA・サンディスク・キオクシア・ソフトバンクグループ・東京エレクトロン",
-   "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-   "channel_name": "Trader's Lab",
-   "channel_short": "TL",
-   "slot": 1,
-   "published": "2026-12-16T11:16:37+00:00",
-   "overview": "日経平均やTOPIXをはじめ、米国主要指数および注目個別銘柄のテクニカル分析を行っている動画です。相場全体は依然として下げ基調(下落トレンド)が続いており、後場の反発も単なるショートカバーに過ぎないと指摘しています。AI半導体関連株を中心に調整が長引く可能性が高いため、安易な買いエントリーを避け、現金比率を高めた短期売買軸の立ち回りを推奨しています。",
-   "market_view": "日経平均・TOPIXおよび米主要指数は依然として下げ基調が継続しており、反発は一時的なショートカバーに過ぎず、年明け以降も下押しリスクへの警戒が必要です。",
-   "market": "MIX",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "エヌビディア",
-     "ticker": "NVDA",
-     "stance": "bearish",
-     "timestamp": "26:53"
-    },
-    {
-     "name": "サンディスク",
-     "ticker": "",
-     "stance": "bearish",
-     "timestamp": "28:26"
-    },
-    {
-     "name": "キオクシア",
-     "ticker": "285A",
-     "stance": "bearish",
-     "timestamp": "29:16"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "ticker": "9984",
-     "stance": "neutral",
-     "timestamp": "32:33"
-    },
-    {
-     "name": "東京電力",
-     "ticker": "9501",
-     "stance": "bearish",
-     "timestamp": "34:41"
     }
    ]
   },
