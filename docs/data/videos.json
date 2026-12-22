@@ -1,6 +1,70 @@
 {
- "generated_at": "2026-12-22T17:08:10.299528+09:00",
+ "generated_at": "2026-12-22T18:09:56.862001+09:00",
  "videos": [
+  {
+   "video_id": "cD00wOHJiSo",
+   "title": "日経平均終値425円安　対中半導体規制に中国が反発！株式テクニカルチャート分析",
+   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
+   "channel_name": "トレーダーTOMO",
+   "channel_short": "TOMO",
+   "slot": 2,
+   "published": "2026-12-22T07:22:16+00:00",
+   "overview": "米国の対中半導体輸出規制法案の可決報道を受けて半導体関連銘柄が軒並み下落し、日経平均は425円安となりました。一方で、EU・英国のEV関税適用延期により自動車株が上昇したほか、防衛関連や底打ち感のある建設セクター、任天堂などが買われるなど二極化が進んでいます。動画では地合いの懸念点とともに個別銘柄のチャート分析が詳しく解説されています。",
+   "market_view": "日経平均は4時間足の逆三尊完成目前の62,000円手前で折れる展開となっており、短期的なレンジ移行を警戒すべき局面です。対中規制の動向による急変に注意しつつ、テーマ性のある個別株へ目線を移すことが推奨されています。",
+   "market": "JP",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "キオクシアホールディングス",
+     "ticker": "285A",
+     "stance": "neutral",
+     "timestamp": "06:38"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "ticker": "9984",
+     "stance": "bullish",
+     "timestamp": "07:58"
+    },
+    {
+     "name": "フジクラ",
+     "ticker": "5803",
+     "stance": "neutral",
+     "timestamp": "08:54"
+    },
+    {
+     "name": "イビデン",
+     "ticker": "4062",
+     "stance": "neutral",
+     "timestamp": "09:20"
+    },
+    {
+     "name": "アドバンテスト",
+     "ticker": "6857",
+     "stance": "neutral",
+     "timestamp": "09:51"
+    },
+    {
+     "name": "IHI",
+     "ticker": "7013",
+     "stance": "bullish",
+     "timestamp": "10:54"
+    },
+    {
+     "name": "任天堂",
+     "ticker": "7974",
+     "stance": "bullish",
+     "timestamp": "11:58"
+    },
+    {
+     "name": "大林組",
+     "ticker": "1802",
+     "stance": "bullish",
+     "timestamp": "13:50"
+    }
+   ]
+  },
   {
    "video_id": "mQSTuQ73KIE",
    "title": "12/21【日本株稼ぎ時や‼あの銘柄にチャンス‼】日経平均956円急騰。キオクシア自社株買いどこ行った⁉バリュー株も大幅高！ドル円161円。米国株、ナスダック、ハイテク株急伸。仮想通貨BTC弱",
@@ -225,100 +289,6 @@
      "ticker": "6594",
      "stance": "bullish",
      "timestamp": "1:07:30"
-    }
-   ]
-  },
-  {
-   "video_id": "wqbt9qvGs3U",
-   "title": "ついにクリスマスラリースタート！？明日注目の銘柄を見ていく！（キオクシア・アドバンテスト・太陽誘電・サイバーセキュリティクラウド・セキュアヴェイル・任天堂など）株式テクニカルチャート分析",
-   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-   "channel_name": "トレーダーTOMO",
-   "channel_short": "TOMO",
-   "slot": 2,
-   "published": "2026-12-20T01:10:10+00:00",
-   "overview": "動画では、クリスマスラリーに向けた日経平均の展望と翌営業日に注目すべき銘柄のテクニカル・需給分析が解説されています。指数寄与度の高いアドバンテスト等の半導体株をはじめ、信用期日の通過に伴う需給改善が期待されるフィジカルAI関連、サイバーセキュリティ関連、任天堂やソニーなどの受け皿銘柄について、出来高や信用残を踏まえたデイ・短期スイング視点での戦略が提示されています。",
-   "market_view": "日経225は6万2000円付近の逆三尊完成・ネックライン抜けが焦点。年末ラリーに向けて機関投資家の買い戻しが期待されるが、デイトレを基本とした短期スイング戦略を推奨。",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "ソフトバンクグループ",
-     "ticker": "9984",
-     "stance": "bullish",
-     "timestamp": "03:35"
-    },
-    {
-     "name": "アドバンテスト",
-     "ticker": "6857",
-     "stance": "bullish",
-     "timestamp": "04:05"
-    },
-    {
-     "name": "キオクシアホールディングス",
-     "ticker": "285A",
-     "stance": "bullish",
-     "timestamp": "06:30"
-    },
-    {
-     "name": "安川電機",
-     "ticker": "6506",
-     "stance": "neutral",
-     "timestamp": "08:11"
-    },
-    {
-     "name": "ハーモニック・ドライブ・システムズ",
-     "ticker": "6324",
-     "stance": "neutral",
-     "timestamp": "09:35"
-    },
-    {
-     "name": "ミネベアミツミ",
-     "ticker": "6479",
-     "stance": "bullish",
-     "timestamp": "10:20"
-    },
-    {
-     "name": "太陽誘電",
-     "ticker": "6976",
-     "stance": "neutral",
-     "timestamp": "11:09"
-    },
-    {
-     "name": "任天堂",
-     "ticker": "7974",
-     "stance": "bullish",
-     "timestamp": "12:45"
-    },
-    {
-     "name": "ソニーグループ",
-     "ticker": "6758",
-     "stance": "bullish",
-     "timestamp": "13:30"
-    },
-    {
-     "name": "サイバートラスト",
-     "ticker": "4498",
-     "stance": "neutral",
-     "timestamp": "14:22"
-    },
-    {
-     "name": "サイバーセキュリティクラウド",
-     "ticker": "4493",
-     "stance": "bullish",
-     "timestamp": "15:05"
-    },
-    {
-     "name": "セキュアヴェイル",
-     "ticker": "3042",
-     "stance": "bullish",
-     "timestamp": "16:16"
-    },
-    {
-     "name": "HENNGE",
-     "ticker": "4475",
-     "stance": "bullish",
-     "timestamp": "18:18"
     }
    ]
   },
