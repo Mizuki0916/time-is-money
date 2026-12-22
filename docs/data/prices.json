@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T18:07:50.879249+00:00",
+ "updated_at": "2026-12-22T19:07:51.319482+00:00",
  "symbols": {
   "JP:1111": {
    "date": "2026-08-17",
@@ -1093,9 +1093,9 @@
    "date": "2026-12-21",
    "close": 91.85,
    "change_pct": -0.51,
-   "live": 84.85,
-   "live_change_pct": -7.62,
-   "live_time": 1797962882,
+   "live": 86.19,
+   "live_change_pct": -6.16,
+   "live_time": 1797966471,
    "volume": 95852600,
    "volume_ratio": 0.83,
    "rsi14": 44.9,
@@ -1151,7 +1151,7 @@
    "market_open": true,
    "symbol": "SNDK",
    "source": "yahoo",
-   "fetched_at": "2026-12-22T18:07:50.879249+00:00"
+   "fetched_at": "2026-12-22T19:07:51.319482+00:00"
   },
   "JP:5985": {
    "date": "2026-09-25",
@@ -4165,9 +4165,9 @@
    "date": "2026-12-21",
    "close": 141.44,
    "change_pct": 0.16,
-   "live": 134.53,
-   "live_change_pct": -4.89,
-   "live_time": 1797962875,
+   "live": 135.6,
+   "live_change_pct": -4.13,
+   "live_time": 1797966469,
    "volume": 235451500,
    "volume_ratio": 0.71,
    "rsi14": 46.2,
@@ -4223,7 +4223,7 @@
    "market_open": true,
    "symbol": "NVDA",
    "source": "yahoo",
-   "fetched_at": "2026-12-22T18:07:50.879249+00:00"
+   "fetched_at": "2026-12-22T19:07:51.319482+00:00"
   },
   "JP:593A": {
    "date": "2026-09-08",
@@ -6975,9 +6975,9 @@
    "date": "2026-12-21",
    "close": 800.0,
    "change_pct": -0.79,
-   "live": 766.25,
-   "live_change_pct": -4.22,
-   "live_time": 1797962923,
+   "live": 772.52,
+   "live_change_pct": -3.43,
+   "live_time": 1797966475,
    "volume": 28538800,
    "volume_ratio": 0.71,
    "rsi14": 54.1,
@@ -7033,7 +7033,7 @@
    "market_open": true,
    "symbol": "MU",
    "source": "yahoo",
-   "fetched_at": "2026-12-22T18:07:50.879249+00:00"
+   "fetched_at": "2026-12-22T19:07:51.319482+00:00"
   },
   "US:ADBE": {
    "date": "2026-09-04",
@@ -8319,9 +8319,9 @@
    "date": "2026-12-21",
    "close": 120.98,
    "change_pct": 0.43,
-   "live": 116.76,
-   "live_change_pct": -3.49,
-   "live_time": 1797962912,
+   "live": 117.5,
+   "live_change_pct": -2.88,
+   "live_time": 1797966470,
    "volume": 27067300,
    "volume_ratio": 0.73,
    "rsi14": 59.7,
@@ -8377,7 +8377,7 @@
    "market_open": true,
    "symbol": "ORCL",
    "source": "yahoo",
-   "fetched_at": "2026-12-22T18:07:50.879249+00:00"
+   "fetched_at": "2026-12-22T19:07:51.319482+00:00"
   },
   "JP:1605": {
    "date": "2026-12-03",
