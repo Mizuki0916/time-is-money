@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T18:09:23.182957+09:00",
+ "generated_at": "2026-12-23T19:05:32.585212+09:00",
  "channels": [
   {
    "id": "UCsaeHha7ai_NNX8or8Jyb-g",
@@ -23,7 +23,7 @@
    "short": "Sho",
    "slot": 3,
    "video_count": 2,
-   "latest": "2026-12-22T14:07:26+00:00"
+   "latest": "2026-12-23T09:15:01+00:00"
   },
   {
    "id": "UCt7qqCkTFFRfKjXzwqUXq4g",
@@ -50,6 +50,27 @@
    "ticker": "285A",
    "market": "JP",
    "mentions": [
+    {
+     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+     "channel_name": "Sho's投資情報局",
+     "channel_short": "Sho",
+     "slot": 3,
+     "video_id": "x-mwgUBlQo0",
+     "video_title": "12/23【日本株急落に異変‼】AI半導体株が輸出規制で急落再開。日経平均816円安でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイテク株荒れる。仮想通貨BTC弱い",
+     "published": "2026-12-23T09:15:01+00:00",
+     "stance": "bearish",
+     "stance_note": "寄り付きのショートカバー後に売り押される展開",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "朝方の寄り付き後に瞬間的なショートカバーで上昇したものの、9時半頃を天井に下落へ転じる動きとなったため。",
+      "受給悪化が継続する半導体関連銘柄であり、戻り高値では売りが重く元に押し戻される展開が続いているため。"
+     ],
+     "timestamp": "13:07",
+     "seconds": 787,
+     "confidence": "medium"
+    },
     {
      "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
      "channel_name": "トレーダーTOMO",
@@ -91,27 +112,6 @@
      "timestamp": "05:09",
      "seconds": 309,
      "confidence": "high"
-    },
-    {
-     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-     "channel_name": "Sho's投資情報局",
-     "channel_short": "Sho",
-     "slot": 3,
-     "video_id": "ZvK4SM9wML0",
-     "video_title": "12/22【日本株空売り爆増足りない‼半導体株が輸出規制で急落再開‼】日経平均425円安。キオクシアまた急落か⁉ドル円１６１円、米国株、ナスダック、ハイテク株荒れる？仮想通貨BTU弱い",
-     "published": "2026-12-22T09:15:01+00:00",
-     "stance": "bearish",
-     "stance_note": "投げ売りと輸出規制問題で下落継続",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "米国による対中AI半導体輸出規制や中国側の影響評価などのネガティブな報道が相次いでいるため。",
-      "12月22日に1.57%下落し、12月16日のボトムからの反発分を打ち消して戻り売りに押されているため。"
-     ],
-     "timestamp": "26:52",
-     "seconds": 1612,
-     "confidence": "medium"
     },
     {
      "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
@@ -184,7 +184,7 @@
    },
    "voices": 3,
    "split": false,
-   "last_mentioned": "2026-12-23T07:24:44+00:00",
+   "last_mentioned": "2026-12-23T09:15:01+00:00",
    "channel_ids": [
     "UCK9Pl6bbWqMC_x7IDca2tIg",
     "UCdQdRRLoajrt-5TEaAxslxA",
@@ -441,6 +441,134 @@
     "exchange_name": "Tokyo",
     "market_open": true,
     "symbol": "9984.T",
+    "source": "yahoo",
+    "fetched_at": "2026-12-23T06:07:53.696166+00:00"
+   }
+  },
+  {
+   "key": "IDX:^N225",
+   "name": "日経平均",
+   "name_en": "Nikkei 225",
+   "ticker": "N225",
+   "market": "JP",
+   "mentions": [
+    {
+     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+     "channel_name": "Sho's投資情報局",
+     "channel_short": "Sho",
+     "slot": 3,
+     "video_id": "x-mwgUBlQo0",
+     "video_title": "12/23【日本株急落に異変‼】AI半導体株が輸出規制で急落再開。日経平均816円安でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイテク株荒れる。仮想通貨BTC弱い",
+     "published": "2026-12-23T09:15:01+00:00",
+     "stance": "bearish",
+     "stance_note": "PR16倍上限とデッドクロス形成による下落警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "PER16倍の理論株価62,982円付近が目先の上限ラインとして意識されており、上昇余力は限定的であるため。",
+      "信用買い残が大量に残る中で空売り燃料が不足しており、持続的なショートカバーが入りにくい受給環境にあるため。",
+      "200日移動平均線と75日・100日移動平均線の連続的なデッドクロスが年明けにかけて入るため下落圧力に注意。"
+     ],
+     "timestamp": "01:07",
+     "seconds": 67,
+     "confidence": "high"
+    },
+    {
+     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
+     "channel_name": "Trader's Lab",
+     "channel_short": "TL",
+     "slot": 1,
+     "video_id": "Y1PWV0tgMEs",
+     "video_title": "【日経平均】年末ラリーか 見るべき値動きは〇〇 サイバー関連が熱い？  NVIDIA・サンディスク・キオクシア・ソフトバンクグループ・サイバートラスト・ユビキタス・hijojo",
+     "published": "2026-12-21T11:45:56+00:00",
+     "stance": "neutral",
+     "stance_note": "上値重く下げ止まり判定待ち",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "25日移動平均線はサポートとして機能するものの、上空には雲や75日線・200日線のデッドクロスが控え売られやすい展開が想定される。",
+      "11月の高値である6万2350円を抜ければ当面の下げ止まりとなるが、反転上昇の確定には高値更新後のさらなる押し目買いの動きが必要とされる。"
+     ],
+     "timestamp": "07:56",
+     "seconds": 476,
+     "confidence": "high"
+    }
+   ],
+   "consensus": {
+    "bullish": 0,
+    "bearish": 1,
+    "neutral": 1
+   },
+   "voices": 2,
+   "split": false,
+   "last_mentioned": "2026-12-23T09:15:01+00:00",
+   "channel_ids": [
+    "UCK9Pl6bbWqMC_x7IDca2tIg",
+    "UCsaeHha7ai_NNX8or8Jyb-g"
+   ],
+   "price": {
+    "date": "2026-12-21",
+    "close": 61438.76,
+    "change_pct": 1.58,
+    "live": 60251.87,
+    "live_change_pct": -1.93,
+    "live_time": 1798005190,
+    "volume": 174100000,
+    "volume_ratio": 0.94,
+    "rsi14": 55.9,
+    "rsi_zone": "中立",
+    "ma25": 59235.17,
+    "ma75": 62895.87,
+    "trend": "戻り歩調",
+    "pos52": 50,
+    "spark": [
+     62693.16,
+     62189.65,
+     63268.37,
+     63954.19,
+     64659.47,
+     63290.11,
+     63081.86,
+     62188.63,
+     61077.9,
+     57434.77,
+     58775.5,
+     60459.58,
+     61248.59,
+     60819.36,
+     61142.35,
+     59662.02,
+     58860.43,
+     59024.28,
+     59444.21,
+     56436.65,
+     58644.63,
+     57011.62,
+     57499.16,
+     58711.11,
+     60070.75,
+     60355.85,
+     60632.73,
+     61609.9,
+     59944.73,
+     59623.36,
+     60012.33,
+     59354.99,
+     59814.04,
+     57564.61,
+     58683.56,
+     58198.21,
+     58033.11,
+     59765.96,
+     60482.35,
+     61438.76
+    ],
+    "currency": "JPY",
+    "exchange_name": "Osaka",
+    "market_open": true,
+    "symbol": "^N225",
     "source": "yahoo",
     "fetched_at": "2026-12-23T06:07:53.696166+00:00"
    }
@@ -767,27 +895,6 @@
      "timestamp": "03:47",
      "seconds": 227,
      "confidence": "medium"
-    },
-    {
-     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-     "channel_name": "Sho's投資情報局",
-     "channel_short": "Sho",
-     "slot": 3,
-     "video_id": "ZvK4SM9wML0",
-     "video_title": "12/22【日本株空売り爆増足りない‼半導体株が輸出規制で急落再開‼】日経平均425円安。キオクシアまた急落か⁉ドル円１６１円、米国株、ナスダック、ハイテク株荒れる？仮想通貨BTU弱い",
-     "published": "2026-12-22T09:15:01+00:00",
-     "stance": "bearish",
-     "stance_note": "直近の反発分をすべて吐き出し軟調",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "12月22日の相場で5.28%大きく下落し、12月17日に付けた上昇分をすべて吐き出してしまったため。",
-      "年末にかけて半導体関連銘柄に対する信用買いの投げ売り圧力が強く残っているため。"
-     ],
-     "timestamp": "31:48",
-     "seconds": 1908,
-     "confidence": "low"
     },
     {
      "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
@@ -1398,27 +1505,6 @@
      "timestamp": "22:15",
      "seconds": 1335,
      "confidence": "medium"
-    },
-    {
-     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-     "channel_name": "Sho's投資情報局",
-     "channel_short": "Sho",
-     "slot": 3,
-     "video_id": "ZvK4SM9wML0",
-     "video_title": "12/22【日本株空売り爆増足りない‼半導体株が輸出規制で急落再開‼】日経平均425円安。キオクシアまた急落か⁉ドル円１６１円、米国株、ナスダック、ハイテク株荒れる？仮想通貨BTU弱い",
-     "published": "2026-12-22T09:15:01+00:00",
-     "stance": "bullish",
-     "stance_note": "バリュー株優位の流れで押し上げ期待",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "12月22日の日経平均上昇寄与度1位となり、3.87%上昇して1銘柄で日経平均を22円押し上げたため。",
-      "年末に向けてハイテク株から資金がシフトし、時価総額の大きいバリュー株に買いが向かっているため。"
-     ],
-     "timestamp": "29:55",
-     "seconds": 1795,
-     "confidence": "medium"
     }
    ],
    "consensus": {
@@ -1912,111 +1998,6 @@
     "exchange_name": "Tokyo",
     "market_open": true,
     "symbol": "1802.T",
-    "source": "yahoo",
-    "fetched_at": "2026-12-23T06:07:53.696166+00:00"
-   }
-  },
-  {
-   "key": "IDX:^N225",
-   "name": "日経平均",
-   "name_en": "Nikkei 225",
-   "ticker": "N225",
-   "market": "JP",
-   "mentions": [
-    {
-     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-     "channel_name": "Trader's Lab",
-     "channel_short": "TL",
-     "slot": 1,
-     "video_id": "Y1PWV0tgMEs",
-     "video_title": "【日経平均】年末ラリーか 見るべき値動きは〇〇 サイバー関連が熱い？  NVIDIA・サンディスク・キオクシア・ソフトバンクグループ・サイバートラスト・ユビキタス・hijojo",
-     "published": "2026-12-21T11:45:56+00:00",
-     "stance": "neutral",
-     "stance_note": "上値重く下げ止まり判定待ち",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "25日移動平均線はサポートとして機能するものの、上空には雲や75日線・200日線のデッドクロスが控え売られやすい展開が想定される。",
-      "11月の高値である6万2350円を抜ければ当面の下げ止まりとなるが、反転上昇の確定には高値更新後のさらなる押し目買いの動きが必要とされる。"
-     ],
-     "timestamp": "07:56",
-     "seconds": 476,
-     "confidence": "high"
-    }
-   ],
-   "consensus": {
-    "bullish": 0,
-    "bearish": 0,
-    "neutral": 1
-   },
-   "voices": 1,
-   "split": false,
-   "last_mentioned": "2026-12-21T11:45:56+00:00",
-   "channel_ids": [
-    "UCsaeHha7ai_NNX8or8Jyb-g"
-   ],
-   "price": {
-    "date": "2026-12-21",
-    "close": 61438.76,
-    "change_pct": 1.58,
-    "live": 60251.87,
-    "live_change_pct": -1.93,
-    "live_time": 1798005190,
-    "volume": 174100000,
-    "volume_ratio": 0.94,
-    "rsi14": 55.9,
-    "rsi_zone": "中立",
-    "ma25": 59235.17,
-    "ma75": 62895.87,
-    "trend": "戻り歩調",
-    "pos52": 50,
-    "spark": [
-     62693.16,
-     62189.65,
-     63268.37,
-     63954.19,
-     64659.47,
-     63290.11,
-     63081.86,
-     62188.63,
-     61077.9,
-     57434.77,
-     58775.5,
-     60459.58,
-     61248.59,
-     60819.36,
-     61142.35,
-     59662.02,
-     58860.43,
-     59024.28,
-     59444.21,
-     56436.65,
-     58644.63,
-     57011.62,
-     57499.16,
-     58711.11,
-     60070.75,
-     60355.85,
-     60632.73,
-     61609.9,
-     59944.73,
-     59623.36,
-     60012.33,
-     59354.99,
-     59814.04,
-     57564.61,
-     58683.56,
-     58198.21,
-     58033.11,
-     59765.96,
-     60482.35,
-     61438.76
-    ],
-    "currency": "JPY",
-    "exchange_name": "Osaka",
-    "market_open": true,
-    "symbol": "^N225",
     "source": "yahoo",
     "fetched_at": "2026-12-23T06:07:53.696166+00:00"
    }

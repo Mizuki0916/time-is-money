@@ -1,6 +1,58 @@
 {
  "videos": [
   {
+   "video_id": "x-mwgUBlQo0",
+   "title": "12/23【日本株急落に異変‼】AI半導体株が輸出規制で急落再開。日経平均816円安でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイテク株荒れる。仮想通貨BTC弱い",
+   "published": "2026-12-23T09:15:01+00:00",
+   "description": "◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n◆爆益戦略\n①https://youtu.be/oYvsDRcrXdw\n②https://youtu.be/GIkbz__uwn0\n③https",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "no_transcript": false,
+   "skip_reason": "",
+   "overview": "12月23日の日本株市場について、日経平均株価がAI半導体株の規制問題や受給悪化を受けて817円安と急落する中、バリュー株や高配当株への資金シフトが想定通り進行していると解説しています。日経平均の上限はPER16倍水準(約62,982円)に意識されており、空売り燃料の不足と信用買い残の多さから半導体株の戻りは限定的と分析。年明けに向けた移動平均線のデッドクロス形成に警戒を促しつつ、年末の損切り売りが出ている出遅れバリュー株の拾い出しを推奨しています。",
+   "market_view": "半導体・ハイテク株主導で日経平均が急落する一方、トピックス優位のバリューシフトが進む二極化相場。空売り燃料不足と信用買い残の重荷により全体の上昇力は乏しく、年明けにかけてテクニカル悪化による下落圧力に注意が必要です。",
+   "market": "JP",
+   "picks": [
+    {
+     "name": "日経平均株価",
+     "name_en": "Nikkei 225",
+     "ticker": "N225",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "PR16倍上限とデッドクロス形成による下落警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "PER16倍の理論株価62,982円付近が目先の上限ラインとして意識されており、上昇余力は限定的であるため。",
+      "信用買い残が大量に残る中で空売り燃料が不足しており、持続的なショートカバーが入りにくい受給環境にあるため。",
+      "200日移動平均線と75日・100日移動平均線の連続的なデッドクロスが年明けにかけて入るため下落圧力に注意。"
+     ],
+     "timestamp": "01:07",
+     "confidence": "high"
+    },
+    {
+     "name": "キオクシアホールディングス",
+     "name_en": "Kioxia Holdings Corporation",
+     "ticker": "285A",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "寄り付きのショートカバー後に売り押される展開",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "朝方の寄り付き後に瞬間的なショートカバーで上昇したものの、9時半頃を天井に下落へ転じる動きとなったため。",
+      "受給悪化が継続する半導体関連銘柄であり、戻り高値では売りが重く元に押し戻される展開が続いているため。"
+     ],
+     "timestamp": "13:07",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
    "video_id": "MAfR-hP0sBk",
    "title": "12/22【日本株空売り爆増足りない‼半導体株が輸出規制で急落再開‼】日経平均425円安。キオクシアまた急落か⁉ドル円１６１円、米国株、ナスダック、ハイテク株荒れる？仮想通貨BTU弱い",
    "published": "2026-12-22T14:07:26+00:00",
@@ -150,74 +202,6 @@
      ],
      "timestamp": "43:36",
      "confidence": "medium"
-    }
-   ]
-  },
-  {
-   "video_id": "ZvK4SM9wML0",
-   "title": "12/22【日本株空売り爆増足りない‼半導体株が輸出規制で急落再開‼】日経平均425円安。キオクシアまた急落か⁉ドル円１６１円、米国株、ナスダック、ハイテク株荒れる？仮想通貨BTU弱い",
-   "published": "2026-12-22T09:15:01+00:00",
-   "description": "◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n◆爆益戦略\n①https://youtu.be/oYvsDRcrXdw\n②https://youtu.be/GIkbz__uwn0\n③https",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "no_transcript": false,
-   "skip_reason": "",
-   "overview": "12月22日の日本株市場では、対中輸出規制問題や年末の投げ売りによりAI半導体関連株が急落し、日経平均は425円安となりました。一方でTOPIXやバリュー株、高配当株には資金がシフトしておりV字回復の動きが見られます。配信者は、信用の空売り残高が十分でない現状では日経平均の上値はPER16倍水準に制限されるとし、今後は半導体株からトピックス構成銘柄やバリュー株への物色が優位になると解説しています。",
-   "market_view": "日経平均は上値余地が限定的であり半導体株の戻り売りが続く一方、TOPIX構成のバリュー株やディフェンシブ株へ資金がシフトする相場環境と見ています。",
-   "market": "JP",
-   "picks": [
-    {
-     "name": "トヨタ自動車",
-     "name_en": "Toyota Motor Corporation",
-     "ticker": "7203",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "バリュー株優位の流れで押し上げ期待",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "12月22日の日経平均上昇寄与度1位となり、3.87%上昇して1銘柄で日経平均を22円押し上げたため。",
-      "年末に向けてハイテク株から資金がシフトし、時価総額の大きいバリュー株に買いが向かっているため。"
-     ],
-     "timestamp": "29:55",
-     "confidence": "medium"
-    },
-    {
-     "name": "キオクシアホールディングス",
-     "name_en": "Kioxia Holdings Corporation",
-     "ticker": "285A",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "投げ売りと輸出規制問題で下落継続",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "米国による対中AI半導体輸出規制や中国側の影響評価などのネガティブな報道が相次いでいるため。",
-      "12月22日に1.57%下落し、12月16日のボトムからの反発分を打ち消して戻り売りに押されているため。"
-     ],
-     "timestamp": "26:52",
-     "confidence": "medium"
-    },
-    {
-     "name": "イビデン",
-     "name_en": "Ibiden Co., Ltd.",
-     "ticker": "4062",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "直近の反発分をすべて吐き出し軟調",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "12月22日の相場で5.28%大きく下落し、12月17日に付けた上昇分をすべて吐き出してしまったため。",
-      "年末にかけて半導体関連銘柄に対する信用買いの投げ売り圧力が強く残っているため。"
-     ],
-     "timestamp": "31:48",
-     "confidence": "low"
     }
    ]
   },
