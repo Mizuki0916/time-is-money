@@ -1,6 +1,58 @@
 {
- "generated_at": "2026-12-23T17:08:33.400646+09:00",
+ "generated_at": "2026-12-23T18:09:39.094818+09:00",
  "videos": [
+  {
+   "video_id": "kQquuITIn_A",
+   "title": "日経平均終値816円安　米国の半導体輸出規制に対する懸念深まる（キオクシア・イビデン・太陽誘電・アドバンテスト・ソフトバンクグループ・IHIなど）",
+   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
+   "channel_name": "トレーダーTOMO",
+   "channel_short": "TOMO",
+   "slot": 2,
+   "published": "2026-12-23T07:24:44+00:00",
+   "overview": "日経平均は米国の対中半導体輸出規制をめぐる懸念から816円安と大幅に下落しました。動画では米政治動向のシナリオ分析やサプライチェーン全体への影響が解説されています。相場全体が弱含む中、個別銘柄では信用買い残や空売りの動向による需給の二極化が強調され、ソフトバンクグループや任天堂、IHIなどに上昇期待が示される一方、キオクシアやアドバンテスト、太陽誘電には警戒姿勢が示されています。",
+   "market_view": "米国の対中規制への懸念から弱気な展開が続いており、全体相場の急回復は難しいものの、個別銘柄ごとの信用需給を見極めた立ち回りが有効とされています。",
+   "market": "JP",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "キオクシアホールディングス",
+     "ticker": "285A",
+     "stance": "bearish",
+     "timestamp": "06:36"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "ticker": "9984",
+     "stance": "bullish",
+     "timestamp": "07:31"
+    },
+    {
+     "name": "アドバンテスト",
+     "ticker": "6857",
+     "stance": "bearish",
+     "timestamp": "09:13"
+    },
+    {
+     "name": "太陽誘電",
+     "ticker": "6976",
+     "stance": "bearish",
+     "timestamp": "10:34"
+    },
+    {
+     "name": "任天堂",
+     "ticker": "7974",
+     "stance": "bullish",
+     "timestamp": "11:53"
+    },
+    {
+     "name": "IHI",
+     "ticker": "7013",
+     "stance": "bullish",
+     "timestamp": "12:54"
+    }
+   ]
+  },
   {
    "video_id": "MAfR-hP0sBk",
    "title": "12/22【日本株空売り爆増足りない‼半導体株が輸出規制で急落再開‼】日経平均425円安。キオクシアまた急落か⁉ドル円１６１円、米国株、ナスダック、ハイテク株荒れる？仮想通貨BTU弱い",
@@ -8,13 +60,62 @@
    "channel_name": "Sho's投資情報局",
    "channel_short": "Sho",
    "slot": 3,
-   "published": "2026-12-22T12:44:24+00:00",
-   "overview": "",
-   "market_view": "",
-   "market": "",
-   "no_transcript": true,
-   "skip_reason": "この動画には字幕がありません",
-   "picks": []
+   "published": "2026-12-22T14:07:26+00:00",
+   "overview": "米国の半導体輸出規制やメモリー価格下落の影響を受け半導体株が下落する一方、年末の投げ売りが一巡した割安株(バリュー株)や自動車・重工業・ディフェンシブ銘柄へと資金が流れるローテーションの動きを解説しています。信用買い残が拡大した半導体銘柄の受給悪化に警戒を促しつつ、来年に向けた種まきとして需給の改善している好業績株や割安株の押し目を狙う姿勢を示しています。",
+   "market_view": "米国による半導体輸出規制の影響でハイテク・半導体株には売り圧力がかかる一方、バリュー株やディフェンシブ銘柄へのローテーションが進行しています。",
+   "market": "JP",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "キオクシアホールディングス",
+     "ticker": "285A",
+     "stance": "bearish",
+     "timestamp": "05:09"
+    },
+    {
+     "name": "イビデン",
+     "ticker": "4062",
+     "stance": "bearish",
+     "timestamp": "03:47"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "ticker": "9984",
+     "stance": "bullish",
+     "timestamp": "08:53"
+    },
+    {
+     "name": "レーザーテック",
+     "ticker": "6920",
+     "stance": "neutral",
+     "timestamp": "09:58"
+    },
+    {
+     "name": "トヨタ自動車",
+     "ticker": "7203",
+     "stance": "bullish",
+     "timestamp": "22:15"
+    },
+    {
+     "name": "任天堂",
+     "ticker": "7974",
+     "stance": "bullish",
+     "timestamp": "23:52"
+    },
+    {
+     "name": "三菱重工業",
+     "ticker": "7011",
+     "stance": "bullish",
+     "timestamp": "32:25"
+    },
+    {
+     "name": "三菱商事",
+     "ticker": "8058",
+     "stance": "bullish",
+     "timestamp": "43:36"
+    }
+   ]
   },
   {
    "video_id": "ZvK4SM9wML0",
@@ -175,88 +276,6 @@
      "ticker": "",
      "stance": "bullish",
      "timestamp": "38:45"
-    }
-   ]
-  },
-  {
-   "video_id": "jxDgqzd8bxA",
-   "title": "来週の相場に備えて！　日本株チャート分析LIVE　12/20　19時迄",
-   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-   "channel_name": "トレーダーTOMO",
-   "channel_short": "TOMO",
-   "slot": 2,
-   "published": "2026-12-20T10:19:36+00:00",
-   "overview": "来週の日本株相場に向けたLIVE分析動画です。重要イベントを通過し機関投資家が休暇に入るため、意地悪な売り崩しが少なく素直な年末ラリーが期待できる環境と解説しています。日経先物のネックライン6万2000円超えを注視しつつ、アドバンテストや三菱重工、ベイカレントなど足型の良い大型株を中心に需給面とチャート形状から買い場・売り場を分析しています。",
-   "market_view": "重要イベント通過によりリスクイベントがなくなり素直な上昇が期待できます。日経先物が4時間足のネックライン6万2000円を上抜ければ年末ラリーの狙い目となります。",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "JX金属",
-     "ticker": "5016",
-     "stance": "bullish",
-     "timestamp": "03:35"
-    },
-    {
-     "name": "安川電機",
-     "ticker": "6506",
-     "stance": "neutral",
-     "timestamp": "08:21"
-    },
-    {
-     "name": "ディスコ",
-     "ticker": "6146",
-     "stance": "neutral",
-     "timestamp": "09:32"
-    },
-    {
-     "name": "KOKUSAI ELECTRIC",
-     "ticker": "6525",
-     "stance": "bearish",
-     "timestamp": "17:10"
-    },
-    {
-     "name": "アドバンテスト",
-     "ticker": "6857",
-     "stance": "bullish",
-     "timestamp": "18:07"
-    },
-    {
-     "name": "野村総合研究所",
-     "ticker": "4307",
-     "stance": "bullish",
-     "timestamp": "18:50"
-    },
-    {
-     "name": "三菱重工業",
-     "ticker": "7011",
-     "stance": "bullish",
-     "timestamp": "25:18"
-    },
-    {
-     "name": "高島屋",
-     "ticker": "8233",
-     "stance": "bearish",
-     "timestamp": "27:56"
-    },
-    {
-     "name": "ベイカレント",
-     "ticker": "4377",
-     "stance": "bullish",
-     "timestamp": "30:20"
-    },
-    {
-     "name": "アシックス",
-     "ticker": "7936",
-     "stance": "neutral",
-     "timestamp": "48:58"
-    },
-    {
-     "name": "ニデック",
-     "ticker": "6594",
-     "stance": "bullish",
-     "timestamp": "1:07:30"
     }
    ]
   },
