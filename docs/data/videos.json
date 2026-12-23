@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:07:52.502825+09:00",
+ "generated_at": "2026-12-23T17:08:33.400646+09:00",
  "videos": [
   {
    "video_id": "MAfR-hP0sBk",
@@ -15,6 +15,40 @@
    "no_transcript": true,
    "skip_reason": "この動画には字幕がありません",
    "picks": []
+  },
+  {
+   "video_id": "ZvK4SM9wML0",
+   "title": "12/22【日本株空売り爆増足りない‼半導体株が輸出規制で急落再開‼】日経平均425円安。キオクシアまた急落か⁉ドル円１６１円、米国株、ナスダック、ハイテク株荒れる？仮想通貨BTU弱い",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "published": "2026-12-22T09:15:01+00:00",
+   "overview": "12月22日の日本株市場では、対中輸出規制問題や年末の投げ売りによりAI半導体関連株が急落し、日経平均は425円安となりました。一方でTOPIXやバリュー株、高配当株には資金がシフトしておりV字回復の動きが見られます。配信者は、信用の空売り残高が十分でない現状では日経平均の上値はPER16倍水準に制限されるとし、今後は半導体株からトピックス構成銘柄やバリュー株への物色が優位になると解説しています。",
+   "market_view": "日経平均は上値余地が限定的であり半導体株の戻り売りが続く一方、TOPIX構成のバリュー株やディフェンシブ株へ資金がシフトする相場環境と見ています。",
+   "market": "JP",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "トヨタ自動車",
+     "ticker": "7203",
+     "stance": "bullish",
+     "timestamp": "29:55"
+    },
+    {
+     "name": "キオクシアホールディングス",
+     "ticker": "285A",
+     "stance": "bearish",
+     "timestamp": "26:52"
+    },
+    {
+     "name": "イビデン",
+     "ticker": "4062",
+     "stance": "bearish",
+     "timestamp": "31:48"
+    }
+   ]
   },
   {
    "video_id": "cD00wOHJiSo",
@@ -79,21 +113,6 @@
      "timestamp": "13:50"
     }
    ]
-  },
-  {
-   "video_id": "mQSTuQ73KIE",
-   "title": "12/21【日本株稼ぎ時や‼あの銘柄にチャンス‼】日経平均956円急騰。キオクシア自社株買いどこ行った⁉バリュー株も大幅高！ドル円161円。米国株、ナスダック、ハイテク株急伸。仮想通貨BTC弱",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "published": "2026-12-21T11:57:28+00:00",
-   "overview": "",
-   "market_view": "",
-   "market": "",
-   "no_transcript": true,
-   "skip_reason": "この動画には字幕がありません",
-   "picks": []
   },
   {
    "video_id": "Y1PWV0tgMEs",
