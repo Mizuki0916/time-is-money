@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T04:46:33.781094+09:00",
+ "generated_at": "2026-12-24T05:27:15.950955+09:00",
  "channels": [
   {
    "id": "UCsaeHha7ai_NNX8or8Jyb-g",
@@ -7,7 +7,7 @@
    "short": "TL",
    "slot": 1,
    "video_count": 2,
-   "latest": "2026-12-21T11:45:56+00:00"
+   "latest": "2026-12-23T11:29:46+00:00"
   },
   {
    "id": "UCdQdRRLoajrt-5TEaAxslxA",
@@ -35,10 +35,10 @@
   }
  ],
  "stats": {
-  "stocks": 28,
+  "stocks": 26,
   "videos": 8,
   "videos_this_week": 6,
-  "bullish_lead": 14,
+  "bullish_lead": 12,
   "split": 0,
   "skipped": 0
  },
@@ -154,27 +154,6 @@
      "timestamp": "29:32",
      "seconds": 1772,
      "confidence": "high"
-    },
-    {
-     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-     "channel_name": "Trader's Lab",
-     "channel_short": "TL",
-     "slot": 1,
-     "video_id": "KXpKZ6Ni6mE",
-     "video_title": "【日経平均】モメチン&パチンコ相場 来年の値動きを見据えろ  NVIDIA・サンディスク・キオクシア・アドバンテスト・ソフトバンクグループ・東京エレクトロン・セグエ・オンコリスバイオ",
-     "published": "2026-12-18T11:55:15+00:00",
-     "stance": "neutral",
-     "stance_note": "地合い依存が強くプラス1シグマが意識される",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "25日移動平均線が横ばいでボリンジャーバンドのスクイーズが効いておりプラス1シグマが意識される展開であるため。",
-      "全体の地合いや関連銘柄の動向に大きく左右される難解な動きとなっており単体での方向感が見えづらいため。"
-     ],
-     "timestamp": "36:34",
-     "seconds": 2194,
-     "confidence": "medium"
     }
    ],
    "consensus": {
@@ -252,7 +231,7 @@
     "market_open": false,
     "symbol": "285A.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-23T19:46:33.787165+00:00"
+    "fetched_at": "2026-12-23T20:27:16.070362+00:00"
    }
   },
   {
@@ -344,27 +323,6 @@
      "timestamp": "32:16",
      "seconds": 1936,
      "confidence": "medium"
-    },
-    {
-     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-     "channel_name": "Trader's Lab",
-     "channel_short": "TL",
-     "slot": 1,
-     "video_id": "KXpKZ6Ni6mE",
-     "video_title": "【日経平均】モメチン&パチンコ相場 来年の値動きを見据えろ  NVIDIA・サンディスク・キオクシア・アドバンテスト・ソフトバンクグループ・東京エレクトロン・セグエ・オンコリスバイオ",
-     "published": "2026-12-18T11:55:15+00:00",
-     "stance": "bearish",
-     "stance_note": "下落に対する戻りの局面で上値が重い",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "高値からの下落に対するリバウンドの域を出ておらず青天井での上昇トレンド転換とは言えない状態であるため。",
-      "週足の移動平均線3本がデッドクロスしており逆トレンドフォローの形状のため買い狙いはリスクが高いため。"
-     ],
-     "timestamp": "40:14",
-     "seconds": 2414,
-     "confidence": "medium"
     }
    ],
    "consensus": {
@@ -442,7 +400,299 @@
     "market_open": false,
     "symbol": "9984.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-23T19:46:33.787165+00:00"
+    "fetched_at": "2026-12-23T20:27:16.070362+00:00"
+   }
+  },
+  {
+   "key": "US:NVDA",
+   "name": "NVIDIA",
+   "name_en": "NVIDIA Corporation",
+   "ticker": "NVDA",
+   "market": "US",
+   "mentions": [
+    {
+     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
+     "channel_name": "Trader's Lab",
+     "channel_short": "TL",
+     "slot": 1,
+     "video_id": "ZZ_SZId47kA",
+     "video_title": "【日経平均】やばい事起きる 楽観視してる人 これ見ても買いますか？ サイバー関連が熱い？  NVIDIA・アドバンテスト・オンコリスバイオ・サイバートラスト",
+     "published": "2026-12-23T11:29:46+00:00",
+     "stance": "bearish",
+     "stance_note": "25日線下の下げトレンド継続を警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "11月20日の安値を下回ったことで日足の下げトレンド継続が確定し、戻り売りの圧力が強くかかっている。"
+     ],
+     "timestamp": "24:25",
+     "seconds": 1465,
+     "confidence": "medium"
+    },
+    {
+     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
+     "channel_name": "Trader's Lab",
+     "channel_short": "TL",
+     "slot": 1,
+     "video_id": "Y1PWV0tgMEs",
+     "video_title": "【日経平均】年末ラリーか 見るべき値動きは〇〇 サイバー関連が熱い？  NVIDIA・サンディスク・キオクシア・ソフトバンクグループ・サイバートラスト・ユビキタス・hijojo",
+     "published": "2026-12-21T11:45:56+00:00",
+     "stance": "bearish",
+     "stance_note": "直近安値割れで戻り売り警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "11月20日につけた直近安値を割り込んだことで明確な下げ基調が継続しており、上昇したとしても戻り売りの一環と捉えられる。",
+      "25日移動平均線が下向き傾向を維持しており、現在の株価の上昇に対して一定の戻り売り圧力がかかりやすいテクニカル形状となっている。"
+     ],
+     "timestamp": "27:07",
+     "seconds": 1627,
+     "confidence": "medium"
+    },
+    {
+     "channel_id": "UCt7qqCkTFFRfKjXzwqUXq4g",
+     "channel_name": "ぺこ株",
+     "channel_short": "ぺこ",
+     "slot": 4,
+     "video_id": "cKIf0B2OtPY",
+     "video_title": "今週（12/7〜）専業が自信を持って買う1銘柄",
+     "published": "2026-12-06T11:00:39+00:00",
+     "stance": "bearish",
+     "stance_note": "ガバナンス問題と決算延期で下落警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "ファンCEOや幹部の不倫調査および輸出管理違反疑惑に加え、決算発表延期などガバナンス重大欠陥が浮彫りとなり株価が8%近く大きく下落したため。"
+     ],
+     "timestamp": "01:20",
+     "seconds": 80,
+     "confidence": "low"
+    }
+   ],
+   "consensus": {
+    "bullish": 0,
+    "bearish": 2,
+    "neutral": 0
+   },
+   "voices": 2,
+   "split": false,
+   "last_mentioned": "2026-12-23T11:29:46+00:00",
+   "channel_ids": [
+    "UCsaeHha7ai_NNX8or8Jyb-g",
+    "UCt7qqCkTFFRfKjXzwqUXq4g"
+   ],
+   "price": {
+    "date": "2026-12-21",
+    "close": 141.44,
+    "change_pct": 0.16,
+    "live": 139.69,
+    "live_change_pct": -1.24,
+    "live_time": 1798057644,
+    "volume": 239648200,
+    "volume_ratio": 0.72,
+    "rsi14": 46.2,
+    "rsi_zone": "中立",
+    "ma25": 141.51,
+    "ma75": 190.27,
+    "trend": "下降基調",
+    "pos52": 19,
+    "spark": [
+     216.0,
+     217.94,
+     215.38,
+     213.66,
+     204.64,
+     202.06,
+     206.69,
+     200.13,
+     181.6,
+     186.64,
+     178.67,
+     168.89,
+     173.73,
+     166.19,
+     162.85,
+     156.14,
+     155.46,
+     150.96,
+     145.98,
+     125.53,
+     165.05,
+     155.38,
+     149.3,
+     150.49,
+     152.55,
+     156.67,
+     151.72,
+     150.57,
+     138.81,
+     130.87,
+     129.86,
+     132.82,
+     125.57,
+     127.53,
+     123.62,
+     119.22,
+     123.28,
+     137.77,
+     141.22,
+     141.44
+    ],
+    "currency": "USD",
+    "exchange_name": "NasdaqGS",
+    "market_open": true,
+    "symbol": "NVDA",
+    "source": "yahoo",
+    "fetched_at": "2026-12-23T20:27:16.070362+00:00"
+   }
+  },
+  {
+   "key": "JP:6857",
+   "name": "アドバンテスト",
+   "name_en": "Advantest Corporation",
+   "ticker": "6857",
+   "market": "JP",
+   "mentions": [
+    {
+     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
+     "channel_name": "Trader's Lab",
+     "channel_short": "TL",
+     "slot": 1,
+     "video_id": "ZZ_SZId47kA",
+     "video_title": "【日経平均】やばい事起きる 楽観視してる人 これ見ても買いますか？ サイバー関連が熱い？  NVIDIA・アドバンテスト・オンコリスバイオ・サイバートラスト",
+     "published": "2026-12-23T11:29:46+00:00",
+     "stance": "bearish",
+     "stance_note": "水平線が重く上抜けまで戻り警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "9月の押し安値にあたる水平線が上値抵抗として強く意識されており、明確に超えない限りは下目線を継続する。"
+     ],
+     "timestamp": "25:15",
+     "seconds": 1515,
+     "confidence": "high"
+    },
+    {
+     "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
+     "channel_name": "トレーダーTOMO",
+     "channel_short": "TOMO",
+     "slot": 2,
+     "video_id": "kQquuITIn_A",
+     "video_title": "日経平均終値816円安　米国の半導体輸出規制に対する懸念深まる（キオクシア・イビデン・太陽誘電・アドバンテスト・ソフトバンクグループ・IHIなど）",
+     "published": "2026-12-23T07:24:44+00:00",
+     "stance": "bearish",
+     "stance_note": "急下げで下抜けし足型回復まで静観",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "米エヌビディアとの連動性が高く、2万8000円の節目を下抜けて弱気な展開なこと。",
+      "急ピッチな下落で売り圧力が強いため足型が回復するまで値ごろ感買いは控えるべきこと。"
+     ],
+     "timestamp": "09:13",
+     "seconds": 553,
+     "confidence": "high"
+    },
+    {
+     "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
+     "channel_name": "トレーダーTOMO",
+     "channel_short": "TOMO",
+     "slot": 2,
+     "video_id": "cD00wOHJiSo",
+     "video_title": "日経平均終値425円安　対中半導体規制に中国が反発！株式テクニカルチャート分析",
+     "published": "2026-12-22T07:22:16+00:00",
+     "stance": "neutral",
+     "stance_note": "高値圏レンジ意識も28000円のリバ狙い",
+     "target_price": "",
+     "entry": "28000円付近",
+     "stop": "",
+     "reasons": [
+      "前回高値3万円ラインでレンジ形成中であり、28000円付近の硬い下値からの反発を狙うため。"
+     ],
+     "timestamp": "09:51",
+     "seconds": 591,
+     "confidence": "medium"
+    }
+   ],
+   "consensus": {
+    "bullish": 0,
+    "bearish": 2,
+    "neutral": 0
+   },
+   "voices": 2,
+   "split": false,
+   "last_mentioned": "2026-12-23T11:29:46+00:00",
+   "channel_ids": [
+    "UCdQdRRLoajrt-5TEaAxslxA",
+    "UCsaeHha7ai_NNX8or8Jyb-g"
+   ],
+   "price": {
+    "date": "2026-12-22",
+    "close": 28885.0,
+    "change_pct": -3.64,
+    "live": null,
+    "live_change_pct": null,
+    "live_time": null,
+    "volume": 16252300,
+    "volume_ratio": 0.74,
+    "rsi14": 52.0,
+    "rsi_zone": "中立",
+    "ma25": 27116.0,
+    "ma75": 31671.67,
+    "trend": "戻り歩調",
+    "pos52": 42,
+    "spark": [
+     31070.0,
+     33860.0,
+     34930.0,
+     37030.0,
+     34860.0,
+     35770.0,
+     34570.0,
+     29485.0,
+     28015.0,
+     28375.0,
+     29690.0,
+     31440.0,
+     29985.0,
+     30610.0,
+     27205.0,
+     26010.0,
+     27195.0,
+     27045.0,
+     24255.0,
+     27275.0,
+     23745.0,
+     24830.0,
+     26585.0,
+     28180.0,
+     28060.0,
+     27860.0,
+     29680.0,
+     27950.0,
+     27780.0,
+     28035.0,
+     26760.0,
+     27015.0,
+     25500.0,
+     26585.0,
+     25725.0,
+     25780.0,
+     27905.0,
+     29285.0,
+     29975.0,
+     28885.0
+    ],
+    "currency": "JPY",
+    "exchange_name": "Tokyo",
+    "market_open": false,
+    "symbol": "6857.T",
+    "source": "yahoo",
+    "fetched_at": "2026-12-23T20:27:16.070362+00:00"
    }
   },
   {
@@ -570,154 +820,7 @@
     "market_open": false,
     "symbol": "^N225",
     "source": "yahoo",
-    "fetched_at": "2026-12-23T19:46:33.787165+00:00"
-   }
-  },
-  {
-   "key": "JP:6857",
-   "name": "アドバンテスト",
-   "name_en": "Advantest Corporation",
-   "ticker": "6857",
-   "market": "JP",
-   "mentions": [
-    {
-     "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-     "channel_name": "トレーダーTOMO",
-     "channel_short": "TOMO",
-     "slot": 2,
-     "video_id": "kQquuITIn_A",
-     "video_title": "日経平均終値816円安　米国の半導体輸出規制に対する懸念深まる（キオクシア・イビデン・太陽誘電・アドバンテスト・ソフトバンクグループ・IHIなど）",
-     "published": "2026-12-23T07:24:44+00:00",
-     "stance": "bearish",
-     "stance_note": "急下げで下抜けし足型回復まで静観",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "米エヌビディアとの連動性が高く、2万8000円の節目を下抜けて弱気な展開なこと。",
-      "急ピッチな下落で売り圧力が強いため足型が回復するまで値ごろ感買いは控えるべきこと。"
-     ],
-     "timestamp": "09:13",
-     "seconds": 553,
-     "confidence": "high"
-    },
-    {
-     "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-     "channel_name": "トレーダーTOMO",
-     "channel_short": "TOMO",
-     "slot": 2,
-     "video_id": "cD00wOHJiSo",
-     "video_title": "日経平均終値425円安　対中半導体規制に中国が反発！株式テクニカルチャート分析",
-     "published": "2026-12-22T07:22:16+00:00",
-     "stance": "neutral",
-     "stance_note": "高値圏レンジ意識も28000円のリバ狙い",
-     "target_price": "",
-     "entry": "28000円付近",
-     "stop": "",
-     "reasons": [
-      "前回高値3万円ラインでレンジ形成中であり、28000円付近の硬い下値からの反発を狙うため。"
-     ],
-     "timestamp": "09:51",
-     "seconds": 591,
-     "confidence": "medium"
-    },
-    {
-     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-     "channel_name": "Trader's Lab",
-     "channel_short": "TL",
-     "slot": 1,
-     "video_id": "KXpKZ6Ni6mE",
-     "video_title": "【日経平均】モメチン&パチンコ相場 来年の値動きを見据えろ  NVIDIA・サンディスク・キオクシア・アドバンテスト・ソフトバンクグループ・東京エレクトロン・セグエ・オンコリスバイオ",
-     "published": "2026-12-18T11:55:15+00:00",
-     "stance": "neutral",
-     "stance_note": "レンジ推移で3万円手前の上値が重い",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "日足は完全なレンジ相場で200日線や史上最高値をつける前の押し安値付近である3万円手前が抵抗となっている。",
-      "25日移動平均線が下向きであり短期的な資金の乱高下に巻き込まれやすくマネーゲーム化しているため。"
-     ],
-     "timestamp": "37:44",
-     "seconds": 2264,
-     "confidence": "medium"
-    }
-   ],
-   "consensus": {
-    "bullish": 0,
-    "bearish": 1,
-    "neutral": 1
-   },
-   "voices": 2,
-   "split": false,
-   "last_mentioned": "2026-12-23T07:24:44+00:00",
-   "channel_ids": [
-    "UCdQdRRLoajrt-5TEaAxslxA",
-    "UCsaeHha7ai_NNX8or8Jyb-g"
-   ],
-   "price": {
-    "date": "2026-12-22",
-    "close": 28885.0,
-    "change_pct": -3.64,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
-    "volume": 16252300,
-    "volume_ratio": 0.74,
-    "rsi14": 52.0,
-    "rsi_zone": "中立",
-    "ma25": 27116.0,
-    "ma75": 31671.67,
-    "trend": "戻り歩調",
-    "pos52": 42,
-    "spark": [
-     31070.0,
-     33860.0,
-     34930.0,
-     37030.0,
-     34860.0,
-     35770.0,
-     34570.0,
-     29485.0,
-     28015.0,
-     28375.0,
-     29690.0,
-     31440.0,
-     29985.0,
-     30610.0,
-     27205.0,
-     26010.0,
-     27195.0,
-     27045.0,
-     24255.0,
-     27275.0,
-     23745.0,
-     24830.0,
-     26585.0,
-     28180.0,
-     28060.0,
-     27860.0,
-     29680.0,
-     27950.0,
-     27780.0,
-     28035.0,
-     26760.0,
-     27015.0,
-     25500.0,
-     26585.0,
-     25725.0,
-     25780.0,
-     27905.0,
-     29285.0,
-     29975.0,
-     28885.0
-    ],
-    "currency": "JPY",
-    "exchange_name": "Tokyo",
-    "market_open": false,
-    "symbol": "6857.T",
-    "source": "yahoo",
-    "fetched_at": "2026-12-23T19:46:33.787165+00:00"
+    "fetched_at": "2026-12-23T20:27:16.070362+00:00"
    }
   },
   {
@@ -865,7 +968,7 @@
     "market_open": false,
     "symbol": "7974.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-23T19:46:33.787165+00:00"
+    "fetched_at": "2026-12-23T20:27:16.070362+00:00"
    }
   },
   {
@@ -992,16 +1095,142 @@
     "market_open": false,
     "symbol": "4062.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-23T19:46:33.787165+00:00"
+    "fetched_at": "2026-12-23T20:27:16.070362+00:00"
    }
   },
   {
-   "key": "US:NVDA",
-   "name": "NVIDIA",
-   "name_en": "NVIDIA Corporation",
-   "ticker": "NVDA",
-   "market": "US",
+   "key": "JP:4588",
+   "name": "オンコリスバイオファーマ",
+   "name_en": "Oncolys BioPharma Inc.",
+   "ticker": "4588",
+   "market": "JP",
    "mentions": [
+    {
+     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
+     "channel_name": "Trader's Lab",
+     "channel_short": "TL",
+     "slot": 1,
+     "video_id": "ZZ_SZId47kA",
+     "video_title": "【日経平均】やばい事起きる 楽観視してる人 これ見ても買いますか？ サイバー関連が熱い？  NVIDIA・アドバンテスト・オンコリスバイオ・サイバートラスト",
+     "published": "2026-12-23T11:29:46+00:00",
+     "stance": "neutral",
+     "stance_note": "狼狽売り警戒も急落後の反発狙い検討",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "信用買い残の平均建玉を下回り狼狽売りが懸念されるため、まずは安易に買わず下げ止まりの確認が必要である。",
+      "10月19日の安値4930円付近や200日移動平均線まで調整が進めば、短期的な自律反発を狙う買い場となり得る。"
+     ],
+     "timestamp": "26:40",
+     "seconds": 1600,
+     "confidence": "high"
+    }
+   ],
+   "consensus": {
+    "bullish": 0,
+    "bearish": 0,
+    "neutral": 1
+   },
+   "voices": 1,
+   "split": false,
+   "last_mentioned": "2026-12-23T11:29:46+00:00",
+   "channel_ids": [
+    "UCsaeHha7ai_NNX8or8Jyb-g"
+   ],
+   "price": {
+    "date": "2026-12-22",
+    "close": 8170.0,
+    "change_pct": -8.72,
+    "live": null,
+    "live_change_pct": null,
+    "live_time": null,
+    "volume": 1763500,
+    "volume_ratio": 1.18,
+    "rsi14": 44.8,
+    "rsi_zone": "中立",
+    "ma25": 8890.4,
+    "ma75": 7125.33,
+    "trend": "調整中",
+    "pos52": 74,
+    "spark": [
+     6300.0,
+     6980.0,
+     7900.0,
+     7400.0,
+     7560.0,
+     7910.0,
+     8300.0,
+     7550.0,
+     7400.0,
+     7100.0,
+     7510.0,
+     7900.0,
+     7670.0,
+     8410.0,
+     8080.0,
+     7620.0,
+     7540.0,
+     7070.0,
+     6940.0,
+     7550.0,
+     7730.0,
+     7800.0,
+     8580.0,
+     8990.0,
+     9340.0,
+     9580.0,
+     10750.0,
+     10040.0,
+     9960.0,
+     9330.0,
+     9360.0,
+     10360.0,
+     9560.0,
+     9770.0,
+     9110.0,
+     9260.0,
+     9240.0,
+     9660.0,
+     8950.0,
+     8170.0
+    ],
+    "currency": "JPY",
+    "exchange_name": "Tokyo",
+    "market_open": false,
+    "symbol": "4588.T",
+    "source": "yahoo",
+    "fetched_at": "2026-12-23T20:27:16.070362+00:00"
+   }
+  },
+  {
+   "key": "JP:4498",
+   "name": "サイバートラスト",
+   "name_en": "Cybertrust Japan Co., Ltd.",
+   "ticker": "4498",
+   "market": "JP",
+   "mentions": [
+    {
+     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
+     "channel_name": "Trader's Lab",
+     "channel_short": "TL",
+     "slot": 1,
+     "video_id": "ZZ_SZId47kA",
+     "video_title": "【日経平均】やばい事起きる 楽観視してる人 これ見ても買いますか？ サイバー関連が熱い？  NVIDIA・アドバンテスト・オンコリスバイオ・サイバートラスト",
+     "published": "2026-12-23T11:29:46+00:00",
+     "stance": "bullish",
+     "stance_note": "テーマ性に期待しつつ窓埋め押し目待ち",
+     "target_price": "",
+     "entry": "2375",
+     "stop": "",
+     "reasons": [
+      "セキュリティ関連として今後のテーマ株として期待される一方、3日連続急騰の反動で調整が入っている。",
+      "25日移動平均線から乖離しているため、窓埋め水準である2375円付近までの押し目をしっかり待つ必要がある。"
+     ],
+     "timestamp": "32:32",
+     "seconds": 1952,
+     "confidence": "high"
+    },
     {
      "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
      "channel_name": "Trader's Lab",
@@ -1010,136 +1239,94 @@
      "video_id": "Y1PWV0tgMEs",
      "video_title": "【日経平均】年末ラリーか 見るべき値動きは〇〇 サイバー関連が熱い？  NVIDIA・サンディスク・キオクシア・ソフトバンクグループ・サイバートラスト・ユビキタス・hijojo",
      "published": "2026-12-21T11:45:56+00:00",
-     "stance": "bearish",
-     "stance_note": "直近安値割れで戻り売り警戒",
+     "stance": "bullish",
+     "stance_note": "高値更新で青天井の可能性",
      "target_price": "",
      "entry": "",
      "stop": "",
      "reasons": [
-      "11月20日につけた直近安値を割り込んだことで明確な下げ基調が継続しており、上昇したとしても戻り売りの一環と捉えられる。",
-      "25日移動平均線が下向き傾向を維持しており、現在の株価の上昇に対して一定の戻り売り圧力がかかりやすいテクニカル形状となっている。"
+      "12月高値を上抜けて上昇基調を強めており、直近最高値を更新できれば上値抵抗のない青天井の展開へ突入する期待がある。",
+      "対量子計算機暗号(PQC)関連株として米国市場の上昇と共鳴しており、時価総額の軽さも手伝って来年のテーマ株として物色されている。"
      ],
-     "timestamp": "27:07",
-     "seconds": 1627,
-     "confidence": "medium"
-    },
-    {
-     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-     "channel_name": "Trader's Lab",
-     "channel_short": "TL",
-     "slot": 1,
-     "video_id": "KXpKZ6Ni6mE",
-     "video_title": "【日経平均】モメチン&パチンコ相場 来年の値動きを見据えろ  NVIDIA・サンディスク・キオクシア・アドバンテスト・ソフトバンクグループ・東京エレクトロン・セグエ・オンコリスバイオ",
-     "published": "2026-12-18T11:55:15+00:00",
-     "stance": "bearish",
-     "stance_note": "戻り売りが来やすい下げ基調継続",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "11月20日につけた安値を割り込んでおり対局での下げ基調が確定しているため上昇は戻りの範囲内と判断される。",
-      "25日移動平均線が下向きのままで現在値が低い位置にあり、戻り売り圧力がかかりやすいテクニカル形状であるため。"
-     ],
-     "timestamp": "32:42",
-     "seconds": 1962,
-     "confidence": "medium"
-    },
-    {
-     "channel_id": "UCt7qqCkTFFRfKjXzwqUXq4g",
-     "channel_name": "ぺこ株",
-     "channel_short": "ぺこ",
-     "slot": 4,
-     "video_id": "cKIf0B2OtPY",
-     "video_title": "今週（12/7〜）専業が自信を持って買う1銘柄",
-     "published": "2026-12-06T11:00:39+00:00",
-     "stance": "bearish",
-     "stance_note": "ガバナンス問題と決算延期で下落警戒",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "ファンCEOや幹部の不倫調査および輸出管理違反疑惑に加え、決算発表延期などガバナンス重大欠陥が浮彫りとなり株価が8%近く大きく下落したため。"
-     ],
-     "timestamp": "01:20",
-     "seconds": 80,
-     "confidence": "low"
+     "timestamp": "35:11",
+     "seconds": 2111,
+     "confidence": "high"
     }
    ],
    "consensus": {
-    "bullish": 0,
-    "bearish": 2,
+    "bullish": 1,
+    "bearish": 0,
     "neutral": 0
    },
-   "voices": 2,
+   "voices": 1,
    "split": false,
-   "last_mentioned": "2026-12-21T11:45:56+00:00",
+   "last_mentioned": "2026-12-23T11:29:46+00:00",
    "channel_ids": [
-    "UCsaeHha7ai_NNX8or8Jyb-g",
-    "UCt7qqCkTFFRfKjXzwqUXq4g"
+    "UCsaeHha7ai_NNX8or8Jyb-g"
    ],
    "price": {
-    "date": "2026-12-21",
-    "close": 141.44,
-    "change_pct": 0.16,
-    "live": 139.02,
-    "live_change_pct": -1.71,
-    "live_time": 1798055205,
-    "volume": 239648200,
-    "volume_ratio": 0.72,
-    "rsi14": 46.2,
-    "rsi_zone": "中立",
-    "ma25": 141.51,
-    "ma75": 190.27,
-    "trend": "下降基調",
-    "pos52": 19,
+    "date": "2026-12-22",
+    "close": 3070.0,
+    "change_pct": 12.62,
+    "live": null,
+    "live_change_pct": null,
+    "live_time": null,
+    "volume": 6981300,
+    "volume_ratio": 1.5,
+    "rsi14": 72.8,
+    "rsi_zone": "買われすぎ",
+    "ma25": 1978.12,
+    "ma75": 1723.39,
+    "trend": "上昇基調",
+    "pos52": 100,
     "spark": [
-     216.0,
-     217.94,
-     215.38,
-     213.66,
-     204.64,
-     202.06,
-     206.69,
-     200.13,
-     181.6,
-     186.64,
-     178.67,
-     168.89,
-     173.73,
-     166.19,
-     162.85,
-     156.14,
-     155.46,
-     150.96,
-     145.98,
-     125.53,
-     165.05,
-     155.38,
-     149.3,
-     150.49,
-     152.55,
-     156.67,
-     151.72,
-     150.57,
-     138.81,
-     130.87,
-     129.86,
-     132.82,
-     125.57,
-     127.53,
-     123.62,
-     119.22,
-     123.28,
-     137.77,
-     141.22,
-     141.44
+     2570.0,
+     2947.0,
+     2447.0,
+     2259.0,
+     2150.0,
+     2077.0,
+     1972.0,
+     1919.0,
+     1786.0,
+     1822.0,
+     1810.0,
+     1815.0,
+     1695.0,
+     1666.0,
+     1604.0,
+     1553.0,
+     1697.0,
+     1690.0,
+     1590.0,
+     1546.0,
+     1574.0,
+     1610.0,
+     1665.0,
+     1589.0,
+     1572.0,
+     1552.0,
+     1790.0,
+     2190.0,
+     2289.0,
+     2547.0,
+     2346.0,
+     2260.0,
+     2073.0,
+     1979.0,
+     2134.0,
+     2034.0,
+     2052.0,
+     2325.0,
+     2726.0,
+     3070.0
     ],
-    "currency": "USD",
-    "exchange_name": "NasdaqGS",
-    "market_open": true,
-    "symbol": "NVDA",
+    "currency": "JPY",
+    "exchange_name": "Tokyo",
+    "market_open": false,
+    "symbol": "4498.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-23T19:46:33.787165+00:00"
+    "fetched_at": "2026-12-23T20:27:16.070362+00:00"
    }
   },
   {
@@ -1370,7 +1557,7 @@
     "market_open": false,
     "symbol": "7013.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-23T19:46:33.787165+00:00"
+    "fetched_at": "2026-12-23T20:27:16.070362+00:00"
    }
   },
   {
@@ -1519,21 +1706,22 @@
     "UCK9Pl6bbWqMC_x7IDca2tIg"
    ],
    "price": {
-    "date": "2026-12-23",
-    "close": 3595.0,
-    "change_pct": 0.62,
+    "date": "2026-12-22",
+    "close": 3573.0,
+    "change_pct": 3.87,
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 22415600,
-    "volume_ratio": 1.13,
-    "rsi14": 64.7,
+    "volume": 26996000,
+    "volume_ratio": 1.37,
+    "rsi14": 63.7,
     "rsi_zone": "中立",
-    "ma25": 3405.72,
-    "ma75": 3196.01,
+    "ma25": 3398.48,
+    "ma75": 3191.31,
     "trend": "上昇基調",
-    "pos52": 72,
+    "pos52": 71,
     "spark": [
+     3117.0,
      3102.0,
      3051.0,
      3077.0,
@@ -1572,15 +1760,14 @@
      3273.0,
      3314.0,
      3440.0,
-     3573.0,
-     3595.0
+     3573.0
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
     "market_open": false,
     "symbol": "7203.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-23T08:08:32.155900+00:00"
+    "fetched_at": "2026-12-23T20:27:16.070362+00:00"
    }
   },
   {
@@ -1685,7 +1872,7 @@
     "market_open": false,
     "symbol": "7011.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-23T19:46:33.787165+00:00"
+    "fetched_at": "2026-12-23T20:27:16.070362+00:00"
    }
   },
   {
@@ -1894,7 +2081,7 @@
     "market_open": false,
     "symbol": "5803.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-23T19:46:33.787165+00:00"
+    "fetched_at": "2026-12-23T20:27:16.070362+00:00"
    }
   },
   {
@@ -1999,14 +2186,14 @@
     "market_open": false,
     "symbol": "1802.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-23T19:46:33.787165+00:00"
+    "fetched_at": "2026-12-23T20:27:16.070362+00:00"
    }
   },
   {
-   "key": "US:SNDK",
+   "key": "NAME:サンディスク",
    "name": "サンディスク",
    "name_en": "SanDisk",
-   "ticker": "SNDK",
+   "ticker": "",
    "market": "US",
    "mentions": [
     {
@@ -2029,27 +2216,6 @@
      "timestamp": "27:56",
      "seconds": 1676,
      "confidence": "medium"
-    },
-    {
-     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-     "channel_name": "Trader's Lab",
-     "channel_short": "TL",
-     "slot": 1,
-     "video_id": "KXpKZ6Ni6mE",
-     "video_title": "【日経平均】モメチン&パチンコ相場 来年の値動きを見据えろ  NVIDIA・サンディスク・キオクシア・アドバンテスト・ソフトバンクグループ・東京エレクトロン・セグエ・オンコリスバイオ",
-     "published": "2026-12-18T11:55:15+00:00",
-     "stance": "bearish",
-     "stance_note": "週足・日足ともに厳しい下落傾向",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "メモリー関連全体の調整に伴い週足チャートが非常に悪化しており下落傾向が顕著であるため。",
-      "25日移動平均線を下回る位置で推移しており、平均線の強い下向き傾向に引っぱられる展開が続いているため。"
-     ],
-     "timestamp": "35:36",
-     "seconds": 2136,
-     "confidence": "medium"
     }
    ],
    "consensus": {
@@ -2067,9 +2233,9 @@
     "date": "2026-12-21",
     "close": 91.85,
     "change_pct": -0.51,
-    "live": 86.36,
-    "live_change_pct": -5.98,
-    "live_time": 1798055215,
+    "live": 86.8,
+    "live_change_pct": -5.5,
+    "live_time": 1798057681,
     "volume": 96314800,
     "volume_ratio": 0.83,
     "rsi14": 44.9,
@@ -2124,113 +2290,8 @@
     "exchange_name": "NasdaqGS",
     "market_open": true,
     "symbol": "SNDK",
-    "source": "yahoo",
-    "fetched_at": "2026-12-23T19:46:33.787165+00:00"
-   }
-  },
-  {
-   "key": "JP:4498",
-   "name": "サイバートラスト",
-   "name_en": "Cybertrust Japan Co., Ltd.",
-   "ticker": "4498",
-   "market": "JP",
-   "mentions": [
-    {
-     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-     "channel_name": "Trader's Lab",
-     "channel_short": "TL",
-     "slot": 1,
-     "video_id": "Y1PWV0tgMEs",
-     "video_title": "【日経平均】年末ラリーか 見るべき値動きは〇〇 サイバー関連が熱い？  NVIDIA・サンディスク・キオクシア・ソフトバンクグループ・サイバートラスト・ユビキタス・hijojo",
-     "published": "2026-12-21T11:45:56+00:00",
-     "stance": "bullish",
-     "stance_note": "高値更新で青天井の可能性",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "12月高値を上抜けて上昇基調を強めており、直近最高値を更新できれば上値抵抗のない青天井の展開へ突入する期待がある。",
-      "対量子計算機暗号(PQC)関連株として米国市場の上昇と共鳴しており、時価総額の軽さも手伝って来年のテーマ株として物色されている。"
-     ],
-     "timestamp": "35:11",
-     "seconds": 2111,
-     "confidence": "high"
-    }
-   ],
-   "consensus": {
-    "bullish": 1,
-    "bearish": 0,
-    "neutral": 0
-   },
-   "voices": 1,
-   "split": false,
-   "last_mentioned": "2026-12-21T11:45:56+00:00",
-   "channel_ids": [
-    "UCsaeHha7ai_NNX8or8Jyb-g"
-   ],
-   "price": {
-    "date": "2026-12-22",
-    "close": 3070.0,
-    "change_pct": 12.62,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
-    "volume": 6981300,
-    "volume_ratio": 1.5,
-    "rsi14": 72.8,
-    "rsi_zone": "買われすぎ",
-    "ma25": 1978.12,
-    "ma75": 1723.39,
-    "trend": "上昇基調",
-    "pos52": 100,
-    "spark": [
-     2570.0,
-     2947.0,
-     2447.0,
-     2259.0,
-     2150.0,
-     2077.0,
-     1972.0,
-     1919.0,
-     1786.0,
-     1822.0,
-     1810.0,
-     1815.0,
-     1695.0,
-     1666.0,
-     1604.0,
-     1553.0,
-     1697.0,
-     1690.0,
-     1590.0,
-     1546.0,
-     1574.0,
-     1610.0,
-     1665.0,
-     1589.0,
-     1572.0,
-     1552.0,
-     1790.0,
-     2190.0,
-     2289.0,
-     2547.0,
-     2346.0,
-     2260.0,
-     2073.0,
-     1979.0,
-     2134.0,
-     2034.0,
-     2052.0,
-     2325.0,
-     2726.0,
-     3070.0
-    ],
-    "currency": "JPY",
-    "exchange_name": "Tokyo",
-    "market_open": false,
-    "symbol": "4498.T",
-    "source": "yahoo",
-    "fetched_at": "2026-12-23T19:46:33.787165+00:00"
+    "source": "yahoo-search",
+    "fetched_at": "2026-12-23T20:27:16.070362+00:00"
    }
   },
   {
@@ -2335,7 +2396,7 @@
     "market_open": false,
     "symbol": "3858.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-23T19:46:33.787165+00:00"
+    "fetched_at": "2026-12-23T20:27:16.070362+00:00"
    }
   },
   {
@@ -2382,9 +2443,9 @@
     "date": "2026-12-22",
     "close": 1056.0,
     "change_pct": 16.56,
-    "live": 1028.0,
-    "live_change_pct": -2.65,
-    "live_time": 1798005192,
+    "live": null,
+    "live_change_pct": null,
+    "live_time": null,
     "volume": 5263000,
     "volume_ratio": null,
     "rsi14": 76.9,
@@ -2419,325 +2480,10 @@
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
-    "market_open": true,
+    "market_open": false,
     "symbol": "657A.T",
     "source": "yahoo-search",
-    "fetched_at": "2026-12-23T06:07:53.696166+00:00"
-   }
-  },
-  {
-   "key": "JP:8035",
-   "name": "東京エレクトロン",
-   "name_en": "Tokyo Electron Limited",
-   "ticker": "8035",
-   "market": "JP",
-   "mentions": [
-    {
-     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-     "channel_name": "Trader's Lab",
-     "channel_short": "TL",
-     "slot": 1,
-     "video_id": "KXpKZ6Ni6mE",
-     "video_title": "【日経平均】モメチン&パチンコ相場 来年の値動きを見据えろ  NVIDIA・サンディスク・キオクシア・アドバンテスト・ソフトバンクグループ・東京エレクトロン・セグエ・オンコリスバイオ",
-     "published": "2026-12-18T11:55:15+00:00",
-     "stance": "bearish",
-     "stance_note": "強烈な下げ基調で移動平均線が全て下向き",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "日足の移動平均線3本が全て下向きであり高値からの強烈な下落トレンドが否定されていない状況であるため。",
-      "11月の高値を明確に超えない限り最低限の下げ止まりすら断定できない厳しいテクニカル形状が続いているため。"
-     ],
-     "timestamp": "38:58",
-     "seconds": 2338,
-     "confidence": "medium"
-    }
-   ],
-   "consensus": {
-    "bullish": 0,
-    "bearish": 1,
-    "neutral": 0
-   },
-   "voices": 1,
-   "split": false,
-   "last_mentioned": "2026-12-18T11:55:15+00:00",
-   "channel_ids": [
-    "UCsaeHha7ai_NNX8or8Jyb-g"
-   ],
-   "price": {
-    "date": "2026-12-22",
-    "close": 8270.0,
-    "change_pct": -3.22,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
-    "volume": 17583400,
-    "volume_ratio": 0.81,
-    "rsi14": 46.1,
-    "rsi_zone": "中立",
-    "ma25": 8398.52,
-    "ma75": 9788.72,
-    "trend": "下降基調",
-    "pos52": 18,
-    "spark": [
-     9110.0,
-     9390.0,
-     9805.0,
-     10035.0,
-     9514.0,
-     10005.0,
-     9663.0,
-     8753.0,
-     8263.0,
-     8492.0,
-     9006.0,
-     9272.0,
-     9304.0,
-     9461.0,
-     8794.0,
-     8657.0,
-     8699.0,
-     8940.0,
-     8309.0,
-     8946.0,
-     7825.0,
-     7871.0,
-     8220.0,
-     8723.0,
-     8605.0,
-     8777.0,
-     9170.0,
-     8536.0,
-     8335.0,
-     8783.0,
-     8078.0,
-     8025.0,
-     7692.0,
-     7821.0,
-     7821.0,
-     8116.0,
-     8593.0,
-     8606.0,
-     8545.0,
-     8270.0
-    ],
-    "currency": "JPY",
-    "exchange_name": "Tokyo",
-    "market_open": false,
-    "symbol": "8035.T",
-    "source": "yahoo",
-    "fetched_at": "2026-12-23T19:46:33.787165+00:00"
-   }
-  },
-  {
-   "key": "JP:3968",
-   "name": "セグエグループ",
-   "name_en": "Segue Group Co., Ltd.",
-   "ticker": "3968",
-   "market": "JP",
-   "mentions": [
-    {
-     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-     "channel_name": "Trader's Lab",
-     "channel_short": "TL",
-     "slot": 1,
-     "video_id": "KXpKZ6Ni6mE",
-     "video_title": "【日経平均】モメチン&パチンコ相場 来年の値動きを見据えろ  NVIDIA・サンディスク・キオクシア・アドバンテスト・ソフトバンクグループ・東京エレクトロン・セグエ・オンコリスバイオ",
-     "published": "2026-12-18T11:55:15+00:00",
-     "stance": "bullish",
-     "stance_note": "上位足がトレンドフォロー継続で堅調",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "地合いが荒れる中でも上位足が全てトレンドフォローまたはバンドウォークを継続し大台の1000円に達したため。",
-      "年明け相場に向けても引き続き堅調な値動きが期待できるチャート形状を維持しているため。"
-     ],
-     "timestamp": "42:08",
-     "seconds": 2528,
-     "confidence": "medium"
-    }
-   ],
-   "consensus": {
-    "bullish": 1,
-    "bearish": 0,
-    "neutral": 0
-   },
-   "voices": 1,
-   "split": false,
-   "last_mentioned": "2026-12-18T11:55:15+00:00",
-   "channel_ids": [
-    "UCsaeHha7ai_NNX8or8Jyb-g"
-   ],
-   "price": {
-    "date": "2026-12-22",
-    "close": 1031.0,
-    "change_pct": 0.39,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
-    "volume": 880500,
-    "volume_ratio": 1.17,
-    "rsi14": 72.6,
-    "rsi_zone": "買われすぎ",
-    "ma25": 863.96,
-    "ma75": 781.39,
-    "trend": "上昇基調",
-    "pos52": 100,
-    "spark": [
-     821.0,
-     878.0,
-     850.0,
-     812.0,
-     811.0,
-     812.0,
-     778.0,
-     773.0,
-     735.0,
-     767.0,
-     798.0,
-     798.0,
-     818.0,
-     903.0,
-     888.0,
-     849.0,
-     791.0,
-     809.0,
-     785.0,
-     776.0,
-     780.0,
-     803.0,
-     810.0,
-     789.0,
-     789.0,
-     808.0,
-     837.0,
-     876.0,
-     856.0,
-     848.0,
-     882.0,
-     886.0,
-     860.0,
-     866.0,
-     943.0,
-     922.0,
-     976.0,
-     1000.0,
-     1027.0,
-     1031.0
-    ],
-    "currency": "JPY",
-    "exchange_name": "Tokyo",
-    "market_open": false,
-    "symbol": "3968.T",
-    "source": "yahoo",
-    "fetched_at": "2026-12-23T19:46:33.787165+00:00"
-   }
-  },
-  {
-   "key": "JP:4588",
-   "name": "オンコリスバイオファーマ",
-   "name_en": "Oncolys BioPharma Inc.",
-   "ticker": "4588",
-   "market": "JP",
-   "mentions": [
-    {
-     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-     "channel_name": "Trader's Lab",
-     "channel_short": "TL",
-     "slot": 1,
-     "video_id": "KXpKZ6Ni6mE",
-     "video_title": "【日経平均】モメチン&パチンコ相場 来年の値動きを見据えろ  NVIDIA・サンディスク・キオクシア・アドバンテスト・ソフトバンクグループ・東京エレクトロン・セグエ・オンコリスバイオ",
-     "published": "2026-12-18T11:55:15+00:00",
-     "stance": "bullish",
-     "stance_note": "バンドウォーク継続で高値更新を期待",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "週足でプラス1シグマに沿ったバンドウォークが継続しており堅調な上昇トレンドを維持しているため。",
-      "日足でも25日移動平均線をサポートにして上昇しており値を固めて直近最高値更新が期待されるため。"
-     ],
-     "timestamp": "42:35",
-     "seconds": 2555,
-     "confidence": "medium"
-    }
-   ],
-   "consensus": {
-    "bullish": 1,
-    "bearish": 0,
-    "neutral": 0
-   },
-   "voices": 1,
-   "split": false,
-   "last_mentioned": "2026-12-18T11:55:15+00:00",
-   "channel_ids": [
-    "UCsaeHha7ai_NNX8or8Jyb-g"
-   ],
-   "price": {
-    "date": "2026-12-22",
-    "close": 8170.0,
-    "change_pct": -8.72,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
-    "volume": 1763500,
-    "volume_ratio": 1.18,
-    "rsi14": 44.8,
-    "rsi_zone": "中立",
-    "ma25": 8890.4,
-    "ma75": 7125.33,
-    "trend": "調整中",
-    "pos52": 74,
-    "spark": [
-     6300.0,
-     6980.0,
-     7900.0,
-     7400.0,
-     7560.0,
-     7910.0,
-     8300.0,
-     7550.0,
-     7400.0,
-     7100.0,
-     7510.0,
-     7900.0,
-     7670.0,
-     8410.0,
-     8080.0,
-     7620.0,
-     7540.0,
-     7070.0,
-     6940.0,
-     7550.0,
-     7730.0,
-     7800.0,
-     8580.0,
-     8990.0,
-     9340.0,
-     9580.0,
-     10750.0,
-     10040.0,
-     9960.0,
-     9330.0,
-     9360.0,
-     10360.0,
-     9560.0,
-     9770.0,
-     9110.0,
-     9260.0,
-     9240.0,
-     9660.0,
-     8950.0,
-     8170.0
-    ],
-    "currency": "JPY",
-    "exchange_name": "Tokyo",
-    "market_open": false,
-    "symbol": "4588.T",
-    "source": "yahoo",
-    "fetched_at": "2026-12-23T19:46:33.787165+00:00"
+    "fetched_at": "2026-12-23T20:27:16.070362+00:00"
    }
   },
   {
@@ -2842,7 +2588,7 @@
     "market_open": false,
     "symbol": "186A.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-23T19:46:33.787165+00:00"
+    "fetched_at": "2026-12-23T20:27:16.070362+00:00"
    }
   },
   {
@@ -2888,9 +2634,9 @@
     "date": "2026-12-21",
     "close": 120.98,
     "change_pct": 0.43,
-    "live": 118.23,
-    "live_change_pct": -2.27,
-    "live_time": 1798055224,
+    "live": 118.1,
+    "live_change_pct": -2.38,
+    "live_time": 1798057694,
     "volume": 27180300,
     "volume_ratio": 0.73,
     "rsi14": 59.7,
@@ -2946,7 +2692,7 @@
     "market_open": true,
     "symbol": "ORCL",
     "source": "yahoo",
-    "fetched_at": "2026-12-23T19:46:33.787165+00:00"
+    "fetched_at": "2026-12-23T20:27:16.070362+00:00"
    }
   },
   {
@@ -2992,9 +2738,9 @@
     "date": "2026-12-21",
     "close": 800.0,
     "change_pct": -0.79,
-    "live": 768.82,
-    "live_change_pct": -3.9,
-    "live_time": 1798055234,
+    "live": 769.22,
+    "live_change_pct": -3.85,
+    "live_time": 1798057697,
     "volume": 29984200,
     "volume_ratio": 0.74,
     "rsi14": 54.1,
@@ -3050,7 +2796,7 @@
     "market_open": true,
     "symbol": "MU",
     "source": "yahoo",
-    "fetched_at": "2026-12-23T19:46:33.787165+00:00"
+    "fetched_at": "2026-12-23T20:27:16.070362+00:00"
    }
   },
   {
@@ -3154,7 +2900,7 @@
     "market_open": false,
     "symbol": "3038.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-23T19:46:33.787165+00:00"
+    "fetched_at": "2026-12-23T20:27:16.070362+00:00"
    }
   },
   {
@@ -3259,7 +3005,7 @@
     "market_open": false,
     "symbol": "9831.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-23T19:46:33.787165+00:00"
+    "fetched_at": "2026-12-23T20:27:16.070362+00:00"
    }
   },
   {
@@ -3363,7 +3109,7 @@
     "market_open": false,
     "symbol": "3774.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-23T19:46:33.787165+00:00"
+    "fetched_at": "2026-12-23T20:27:16.070362+00:00"
    }
   }
  ]

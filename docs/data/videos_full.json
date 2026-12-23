@@ -206,6 +206,89 @@
    ]
   },
   {
+   "video_id": "ZZ_SZId47kA",
+   "title": "【日経平均】やばい事起きる 楽観視してる人 これ見ても買いますか？ サイバー関連が熱い？  NVIDIA・アドバンテスト・オンコリスバイオ・サイバートラスト",
+   "published": "2026-12-23T11:29:46+00:00",
+   "description": "※動画の趣旨は個人的主観の予測であり、値動きを保証するものではありません。\n　投資の判断は自己責任でお願いします。\n\nトレンド分析マスターコース\n「無料オンライン講座(全5回)」＆豪華特典プレゼント！\n【完全無料】→ https://www.fpo.jp/suzuki/\n\n◉トレンド分析の基礎おすすめ動画\n【永久保存版】初心者でもわかるダウ理論の使い方【前編】\nhttps://youtu.be/re9XBR2qcBw\n【永久保存版】初心者でもわかるダウ理論の使い方【後編】\nhttps://youtu.be/Z21W4VFSs9g\n【知らなきゃ勝てない】移動平均線で相場を読む最強の方法\nhttps://youtu.be/FfSX8hcRR2I\n【一目均衡表の真髄】初心者でも分かる完全ガイド\nhttps://youtu.be/xPkb1twTFFI\n\n◉SBI証券株式会社キャンペーン　手数料無",
+   "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
+   "channel_name": "Trader's Lab",
+   "channel_short": "TL",
+   "slot": 1,
+   "no_transcript": false,
+   "skip_reason": "",
+   "overview": "本動画では、年末年始に向けた日経平均株価や米国主要指数のチャート分析と今後のリスク要因が解説されています。米中リスクによる半導体株安や需給の重さを背景に、年明け以降相場全体に対して警戒感を示しています。個別銘柄では、急落したオンコリスバイオや半導体関連のアドバンテスト、NVIDIA、サイバートラストのテクニカル分析を行っています。",
+   "market_view": "米半導体規制への警戒感や信用需給の重さから、指数全体は戻り売り圧力が強く年明け以降も波乱の展開を警戒しています。",
+   "market": "MIX",
+   "picks": [
+    {
+     "name": "NVIDIA",
+     "name_en": "NVIDIA Corporation",
+     "ticker": "NVDA",
+     "market": "US",
+     "stance": "bearish",
+     "stance_note": "25日線下の下げトレンド継続を警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "11月20日の安値を下回ったことで日足の下げトレンド継続が確定し、戻り売りの圧力が強くかかっている。"
+     ],
+     "timestamp": "24:25",
+     "confidence": "medium"
+    },
+    {
+     "name": "アドバンテスト",
+     "name_en": "Advantest Corporation",
+     "ticker": "6857",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "水平線が重く上抜けまで戻り警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "9月の押し安値にあたる水平線が上値抵抗として強く意識されており、明確に超えない限りは下目線を継続する。"
+     ],
+     "timestamp": "25:15",
+     "confidence": "high"
+    },
+    {
+     "name": "オンコリスバイオファーマ",
+     "name_en": "Oncolys BioPharma Inc.",
+     "ticker": "4588",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "狼狽売り警戒も急落後の反発狙い検討",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "信用買い残の平均建玉を下回り狼狽売りが懸念されるため、まずは安易に買わず下げ止まりの確認が必要である。",
+      "10月19日の安値4930円付近や200日移動平均線まで調整が進めば、短期的な自律反発を狙う買い場となり得る。"
+     ],
+     "timestamp": "26:40",
+     "confidence": "high"
+    },
+    {
+     "name": "サイバートラスト",
+     "name_en": "Cybertrust Japan Co., Ltd.",
+     "ticker": "4498",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "テーマ性に期待しつつ窓埋め押し目待ち",
+     "target_price": "",
+     "entry": "2375",
+     "stop": "",
+     "reasons": [
+      "セキュリティ関連として今後のテーマ株として期待される一方、3日連続急騰の反動で調整が入っている。",
+      "25日移動平均線から乖離しているため、窓埋め水準である2375円付近までの押し目をしっかり待つ必要がある。"
+     ],
+     "timestamp": "32:32",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
    "video_id": "Y1PWV0tgMEs",
    "title": "【日経平均】年末ラリーか 見るべき値動きは〇〇 サイバー関連が熱い？  NVIDIA・サンディスク・キオクシア・ソフトバンクグループ・サイバートラスト・ユビキタス・hijojo",
    "published": "2026-12-21T11:45:56+00:00",
@@ -354,159 +437,6 @@
       "直近上場した新興銘柄であり、指数や半導体銘柄の停滞に伴う資金の行き先としてIPOセカンダリーの循環物色に乗って上場来高値を更新中である。"
      ],
      "timestamp": "38:45",
-     "confidence": "medium"
-    }
-   ]
-  },
-  {
-   "video_id": "KXpKZ6Ni6mE",
-   "title": "【日経平均】モメチン&パチンコ相場 来年の値動きを見据えろ  NVIDIA・サンディスク・キオクシア・アドバンテスト・ソフトバンクグループ・東京エレクトロン・セグエ・オンコリスバイオ",
-   "published": "2026-12-18T11:55:15+00:00",
-   "description": "※動画の趣旨は個人的主観の予測であり、値動きを保証するものではありません。\n　投資の判断は自己責任でお願いします。\n\nセミナーお申し込み\nhttps://www.sunward-t.co.jp/seminar/2026/12/19_2/index_k.html\n\nトレンド分析マスターコース\n「無料オンライン講座(全5回)」＆豪華特典プレゼント！\n【完全無料】→ https://www.fpo.jp/suzuki/\n\n◉トレンド分析の基礎おすすめ動画\n【永久保存版】初心者でもわかるダウ理論の使い方【前編】\nhttps://youtu.be/re9XBR2qcBw\n【永久保存版】初心者でもわかるダウ理論の使い方【後編】\nhttps://youtu.be/Z21W4VFSs9g\n【知らなきゃ勝てない】移動平均線で相場を読む最強の方法\nhttps://youtu.be/FfSX8hcRR2I\n【一",
-   "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-   "channel_name": "Trader's Lab",
-   "channel_short": "TL",
-   "slot": 1,
-   "no_transcript": false,
-   "skip_reason": "",
-   "overview": "年内相場は日銀会合を通過して大きな動向がなく、年末に向けて6万円から6万2000円台のレンジ相場が続くと分析しています。米国市場や国内の主力半導体株は対局で下落基調の戻り売り局面にあり、年明け以降の更なる下落へ警戒を呼びかけています。全体地合いが乱高下する中でも上位足で上昇トレンドを保つセキュリティやバイオ株など一部の個別銘柄を評価しています。",
-   "market_view": "日経平均は年内レンジ推移が見込まれるが、6万2000円を明確に超えない限り下落基調は否定できず、年明け以降の調整リスクに警戒が必要である。",
-   "market": "MIX",
-   "picks": [
-    {
-     "name": "NVIDIA",
-     "name_en": "NVIDIA Corporation",
-     "ticker": "NVDA",
-     "market": "US",
-     "stance": "bearish",
-     "stance_note": "戻り売りが来やすい下げ基調継続",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "11月20日につけた安値を割り込んでおり対局での下げ基調が確定しているため上昇は戻りの範囲内と判断される。",
-      "25日移動平均線が下向きのままで現在値が低い位置にあり、戻り売り圧力がかかりやすいテクニカル形状であるため。"
-     ],
-     "timestamp": "32:42",
-     "confidence": "medium"
-    },
-    {
-     "name": "サンディスク",
-     "name_en": "SanDisk Corporation",
-     "ticker": "SNDK",
-     "market": "US",
-     "stance": "bearish",
-     "stance_note": "週足・日足ともに厳しい下落傾向",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "メモリー関連全体の調整に伴い週足チャートが非常に悪化しており下落傾向が顕著であるため。",
-      "25日移動平均線を下回る位置で推移しており、平均線の強い下向き傾向に引っぱられる展開が続いているため。"
-     ],
-     "timestamp": "35:36",
-     "confidence": "medium"
-    },
-    {
-     "name": "キオクシアホールディングス",
-     "name_en": "Kioxia Holdings Corporation",
-     "ticker": "285A",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "地合い依存が強くプラス1シグマが意識される",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "25日移動平均線が横ばいでボリンジャーバンドのスクイーズが効いておりプラス1シグマが意識される展開であるため。",
-      "全体の地合いや関連銘柄の動向に大きく左右される難解な動きとなっており単体での方向感が見えづらいため。"
-     ],
-     "timestamp": "36:34",
-     "confidence": "medium"
-    },
-    {
-     "name": "アドバンテスト",
-     "name_en": "Advantest Corporation",
-     "ticker": "6857",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "レンジ推移で3万円手前の上値が重い",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "日足は完全なレンジ相場で200日線や史上最高値をつける前の押し安値付近である3万円手前が抵抗となっている。",
-      "25日移動平均線が下向きであり短期的な資金の乱高下に巻き込まれやすくマネーゲーム化しているため。"
-     ],
-     "timestamp": "37:44",
-     "confidence": "medium"
-    },
-    {
-     "name": "東京エレクトロン",
-     "name_en": "Tokyo Electron Limited",
-     "ticker": "8035",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "強烈な下げ基調で移動平均線が全て下向き",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "日足の移動平均線3本が全て下向きであり高値からの強烈な下落トレンドが否定されていない状況であるため。",
-      "11月の高値を明確に超えない限り最低限の下げ止まりすら断定できない厳しいテクニカル形状が続いているため。"
-     ],
-     "timestamp": "38:58",
-     "confidence": "medium"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "name_en": "SoftBank Group Corp.",
-     "ticker": "9984",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "下落に対する戻りの局面で上値が重い",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "高値からの下落に対するリバウンドの域を出ておらず青天井での上昇トレンド転換とは言えない状態であるため。",
-      "週足の移動平均線3本がデッドクロスしており逆トレンドフォローの形状のため買い狙いはリスクが高いため。"
-     ],
-     "timestamp": "40:14",
-     "confidence": "medium"
-    },
-    {
-     "name": "セグエグループ",
-     "name_en": "Segue Group Co., Ltd.",
-     "ticker": "3968",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "上位足がトレンドフォロー継続で堅調",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "地合いが荒れる中でも上位足が全てトレンドフォローまたはバンドウォークを継続し大台の1000円に達したため。",
-      "年明け相場に向けても引き続き堅調な値動きが期待できるチャート形状を維持しているため。"
-     ],
-     "timestamp": "42:08",
-     "confidence": "medium"
-    },
-    {
-     "name": "オンコリスバイオファーマ",
-     "name_en": "Oncolys BioPharma Inc.",
-     "ticker": "4588",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "バンドウォーク継続で高値更新を期待",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "週足でプラス1シグマに沿ったバンドウォークが継続しており堅調な上昇トレンドを維持しているため。",
-      "日足でも25日移動平均線をサポートにして上昇しており値を固めて直近最高値更新が期待されるため。"
-     ],
-     "timestamp": "42:35",
      "confidence": "medium"
     }
    ]

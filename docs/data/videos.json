@@ -1,6 +1,46 @@
 {
- "generated_at": "2026-12-24T04:47:22.677249+09:00",
+ "generated_at": "2026-12-24T05:28:25.144226+09:00",
  "videos": [
+  {
+   "video_id": "ZZ_SZId47kA",
+   "title": "【日経平均】やばい事起きる 楽観視してる人 これ見ても買いますか？ サイバー関連が熱い？  NVIDIA・アドバンテスト・オンコリスバイオ・サイバートラスト",
+   "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
+   "channel_name": "Trader's Lab",
+   "channel_short": "TL",
+   "slot": 1,
+   "published": "2026-12-23T11:29:46+00:00",
+   "overview": "本動画では、年末年始に向けた日経平均株価や米国主要指数のチャート分析と今後のリスク要因が解説されています。米中リスクによる半導体株安や需給の重さを背景に、年明け以降相場全体に対して警戒感を示しています。個別銘柄では、急落したオンコリスバイオや半導体関連のアドバンテスト、NVIDIA、サイバートラストのテクニカル分析を行っています。",
+   "market_view": "米半導体規制への警戒感や信用需給の重さから、指数全体は戻り売り圧力が強く年明け以降も波乱の展開を警戒しています。",
+   "market": "MIX",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "NVIDIA",
+     "ticker": "NVDA",
+     "stance": "bearish",
+     "timestamp": "24:25"
+    },
+    {
+     "name": "アドバンテスト",
+     "ticker": "6857",
+     "stance": "bearish",
+     "timestamp": "25:15"
+    },
+    {
+     "name": "オンコリスバイオファーマ",
+     "ticker": "4588",
+     "stance": "neutral",
+     "timestamp": "26:40"
+    },
+    {
+     "name": "サイバートラスト",
+     "ticker": "4498",
+     "stance": "bullish",
+     "timestamp": "32:32"
+    }
+   ]
+  },
   {
    "video_id": "x-mwgUBlQo0",
    "title": "12/23【日本株急落に異変‼】AI半導体株が輸出規制で急落再開。日経平均816円安でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイテク株荒れる。仮想通貨BTC弱い",
@@ -270,70 +310,6 @@
      "ticker": "",
      "stance": "bullish",
      "timestamp": "38:45"
-    }
-   ]
-  },
-  {
-   "video_id": "KXpKZ6Ni6mE",
-   "title": "【日経平均】モメチン&パチンコ相場 来年の値動きを見据えろ  NVIDIA・サンディスク・キオクシア・アドバンテスト・ソフトバンクグループ・東京エレクトロン・セグエ・オンコリスバイオ",
-   "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-   "channel_name": "Trader's Lab",
-   "channel_short": "TL",
-   "slot": 1,
-   "published": "2026-12-18T11:55:15+00:00",
-   "overview": "年内相場は日銀会合を通過して大きな動向がなく、年末に向けて6万円から6万2000円台のレンジ相場が続くと分析しています。米国市場や国内の主力半導体株は対局で下落基調の戻り売り局面にあり、年明け以降の更なる下落へ警戒を呼びかけています。全体地合いが乱高下する中でも上位足で上昇トレンドを保つセキュリティやバイオ株など一部の個別銘柄を評価しています。",
-   "market_view": "日経平均は年内レンジ推移が見込まれるが、6万2000円を明確に超えない限り下落基調は否定できず、年明け以降の調整リスクに警戒が必要である。",
-   "market": "MIX",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "NVIDIA",
-     "ticker": "NVDA",
-     "stance": "bearish",
-     "timestamp": "32:42"
-    },
-    {
-     "name": "サンディスク",
-     "ticker": "SNDK",
-     "stance": "bearish",
-     "timestamp": "35:36"
-    },
-    {
-     "name": "キオクシアホールディングス",
-     "ticker": "285A",
-     "stance": "neutral",
-     "timestamp": "36:34"
-    },
-    {
-     "name": "アドバンテスト",
-     "ticker": "6857",
-     "stance": "neutral",
-     "timestamp": "37:44"
-    },
-    {
-     "name": "東京エレクトロン",
-     "ticker": "8035",
-     "stance": "bearish",
-     "timestamp": "38:58"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "ticker": "9984",
-     "stance": "bearish",
-     "timestamp": "40:14"
-    },
-    {
-     "name": "セグエグループ",
-     "ticker": "3968",
-     "stance": "bullish",
-     "timestamp": "42:08"
-    },
-    {
-     "name": "オンコリスバイオファーマ",
-     "ticker": "4588",
-     "stance": "bullish",
-     "timestamp": "42:35"
     }
    ]
   },
