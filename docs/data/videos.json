@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:00:27.487115+09:00",
+ "generated_at": "2026-12-25T06:26:55.848115+09:00",
  "videos": [
   {
    "video_id": "s9YS0AtCucY",
@@ -106,6 +106,64 @@
    ]
   },
   {
+   "video_id": "4XCKVo_6UOk",
+   "title": "今日の活況銘柄を見てみる！（キオクシア・ソフトバンクグループ・イビデン・日産自動車・ハーモニックドライブ・フィジカルAI関連・量子関連など）株式テクニカルチャート分析",
+   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
+   "channel_name": "トレーダーTOMO",
+   "channel_short": "TOMO",
+   "slot": 2,
+   "published": "2026-12-24T07:26:35+00:00",
+   "overview": "米中貿易戦争の休戦延長を受けて日本株はギャップアップでスタートしたものの、半導体関連の重さもあり上値の重い展開となりました。動画では、年末特有の自社株買い自粛懸念が囁かれるキオクシアや、高値更新で強気継続のソフトバンクグループなどのチャートと需給を分析しています。また、トヨタとの提携報道で急伸した日産自動車や、出来高を伴って踏み上げ相場が期待されるハーモニックドライブなど、活況なフィジカルAI・ロボット関連銘柄の売買戦略を解説しています。",
+   "market_view": "米中貿易交渉の休戦期間延長を背景に地合いは底堅いものの、半導体規制などの逆風材料が残る中で強気一辺倒にはなりづらい相場環境です。",
+   "market": "JP",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "キオクシアホールディングス",
+     "ticker": "2855",
+     "stance": "bearish",
+     "timestamp": "05:20"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "ticker": "9984",
+     "stance": "bullish",
+     "timestamp": "08:18"
+    },
+    {
+     "name": "イビデン",
+     "ticker": "4062",
+     "stance": "neutral",
+     "timestamp": "09:00"
+    },
+    {
+     "name": "日産自動車",
+     "ticker": "7201",
+     "stance": "neutral",
+     "timestamp": "09:51"
+    },
+    {
+     "name": "ハーモニック・ドライブ・システムズ",
+     "ticker": "6324",
+     "stance": "bullish",
+     "timestamp": "11:00"
+    },
+    {
+     "name": "ミネベアミツミ",
+     "ticker": "6479",
+     "stance": "bullish",
+     "timestamp": "13:48"
+    },
+    {
+     "name": "サイバートラスト",
+     "ticker": "4498",
+     "stance": "neutral",
+     "timestamp": "14:09"
+    }
+   ]
+  },
+  {
    "video_id": "ZZ_SZId47kA",
    "title": "【日経平均】やばい事起きる 楽観視してる人 これ見ても買いますか？ サイバー関連が熱い？  NVIDIA・アドバンテスト・オンコリスバイオ・サイバートラスト",
    "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
@@ -194,70 +252,6 @@
      "ticker": "7013",
      "stance": "bullish",
      "timestamp": "12:54"
-    }
-   ]
-  },
-  {
-   "video_id": "cD00wOHJiSo",
-   "title": "日経平均終値425円安　対中半導体規制に中国が反発！株式テクニカルチャート分析",
-   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-   "channel_name": "トレーダーTOMO",
-   "channel_short": "TOMO",
-   "slot": 2,
-   "published": "2026-12-22T07:22:16+00:00",
-   "overview": "米国の対中半導体輸出規制法案の可決報道を受けて半導体関連銘柄が軒並み下落し、日経平均は425円安となりました。一方で、EU・英国のEV関税適用延期により自動車株が上昇したほか、防衛関連や底打ち感のある建設セクター、任天堂などが買われるなど二極化が進んでいます。動画では地合いの懸念点とともに個別銘柄のチャート分析が詳しく解説されています。",
-   "market_view": "日経平均は4時間足の逆三尊完成目前の62,000円手前で折れる展開となっており、短期的なレンジ移行を警戒すべき局面です。対中規制の動向による急変に注意しつつ、テーマ性のある個別株へ目線を移すことが推奨されています。",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "キオクシアホールディングス",
-     "ticker": "285A",
-     "stance": "neutral",
-     "timestamp": "06:38"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "ticker": "9984",
-     "stance": "bullish",
-     "timestamp": "07:58"
-    },
-    {
-     "name": "フジクラ",
-     "ticker": "5803",
-     "stance": "neutral",
-     "timestamp": "08:54"
-    },
-    {
-     "name": "イビデン",
-     "ticker": "4062",
-     "stance": "neutral",
-     "timestamp": "09:20"
-    },
-    {
-     "name": "アドバンテスト",
-     "ticker": "6857",
-     "stance": "neutral",
-     "timestamp": "09:51"
-    },
-    {
-     "name": "IHI",
-     "ticker": "7013",
-     "stance": "bullish",
-     "timestamp": "10:54"
-    },
-    {
-     "name": "任天堂",
-     "ticker": "7974",
-     "stance": "bullish",
-     "timestamp": "11:58"
-    },
-    {
-     "name": "大林組",
-     "ticker": "1802",
-     "stance": "bullish",
-     "timestamp": "13:50"
     }
    ]
   },
