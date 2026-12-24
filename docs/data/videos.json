@@ -1,6 +1,110 @@
 {
- "generated_at": "2026-12-25T04:47:11.002251+09:00",
+ "generated_at": "2026-12-25T06:00:27.487115+09:00",
  "videos": [
+  {
+   "video_id": "s9YS0AtCucY",
+   "title": "12/24【日本株稼ぎ時や‼︎】半導体株投げ売りでキオクシア助からない⁉︎日経平均上昇でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイテク株上昇。仮想通貨BTC弱い",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "published": "2026-12-24T14:39:27+00:00",
+   "overview": "日本株市場において半導体株の投げ売りが続く一方、バリュー株や自動車関連株に資金が流入し日経平均は上昇しています。配信者は過熱気味な半導体株の打診買いを戒め、放置された好需給・高配当の銘柄を順番に拾う戦略の有効性を説いています。また、主要銘柄のテクニカル形状や信用需給を分析し、年末の損益通算売り通過を見据えた来年に向けての仕込み方を詳しく解説しています。",
+   "market_view": "半導体株の投げ売りが続く中で二極化が進んでいますが、バリュー株や自動車株への資金流入により全体としては底堅い展開です。過熱感や騰落レシオの高水準から、日経平均は当面レンジ推移が見込まれます。",
+   "market": "JP",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "キオクシア",
+     "ticker": "285A",
+     "stance": "bearish",
+     "timestamp": "02:21"
+    },
+    {
+     "name": "イビデン",
+     "ticker": "4062",
+     "stance": "bearish",
+     "timestamp": "03:58"
+    },
+    {
+     "name": "TDK",
+     "ticker": "6762",
+     "stance": "bullish",
+     "timestamp": "08:10"
+    },
+    {
+     "name": "ファナック",
+     "ticker": "6954",
+     "stance": "bullish",
+     "timestamp": "11:51"
+    },
+    {
+     "name": "スバル",
+     "ticker": "7270",
+     "stance": "bullish",
+     "timestamp": "18:07"
+    },
+    {
+     "name": "JX金属",
+     "ticker": "5016",
+     "stance": "neutral",
+     "timestamp": "24:36"
+    },
+    {
+     "name": "安川電機",
+     "ticker": "6506",
+     "stance": "bullish",
+     "timestamp": "29:50"
+    },
+    {
+     "name": "フジクラ",
+     "ticker": "5803",
+     "stance": "neutral",
+     "timestamp": "54:47"
+    },
+    {
+     "name": "三菱UFJフィナンシャル・グループ",
+     "ticker": "8306",
+     "stance": "neutral",
+     "timestamp": "1:07:13"
+    }
+   ]
+  },
+  {
+   "video_id": "kpIWYRVkOKM",
+   "title": "12/24【日本株稼ぎ時や‼︎】半導体株投げ売りでキオクシア助からない⁉︎日経平均上昇でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイテク株上昇。仮想通貨BTC弱い",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "published": "2026-12-24T09:15:01+00:00",
+   "overview": "日経平均株価は上昇しているものの、半導体株には年末に向けた投げ売りや戻り売りが続いており二極化が進行しています。個人投資家の信用買い残高が高水準である一方、海外投資家の売り越しや需給悪化が重荷となっています。動画ではバリュー株への資金流入傾向を指摘しつつ、年末年始の相場展望と注意点を解説しています。",
+   "market_view": "日経平均は年末にかけてPER16倍水準を上限としたボックス圏での推移が予想される一方、半導体株から需給の軽いバリュー株への資金シフトが続いています。",
+   "market": "JP",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "キオクシア",
+     "ticker": "285A",
+     "stance": "bearish",
+     "timestamp": "01:22"
+    },
+    {
+     "name": "イビデン",
+     "ticker": "4062",
+     "stance": "neutral",
+     "timestamp": "01:22"
+    },
+    {
+     "name": "オリエンタルランド",
+     "ticker": "4661",
+     "stance": "bullish",
+     "timestamp": "38:28"
+    }
+   ]
+  },
   {
    "video_id": "ZZ_SZId47kA",
    "title": "【日経平均】やばい事起きる 楽観視してる人 これ見ても買いますか？ サイバー関連が熱い？  NVIDIA・アドバンテスト・オンコリスバイオ・サイバートラスト",
@@ -38,34 +142,6 @@
      "ticker": "4498",
      "stance": "bullish",
      "timestamp": "32:32"
-    }
-   ]
-  },
-  {
-   "video_id": "x-mwgUBlQo0",
-   "title": "12/23【日本株急落に異変‼】AI半導体株が輸出規制で急落再開。日経平均816円安でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイテク株荒れる。仮想通貨BTC弱い",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "published": "2026-12-23T09:15:01+00:00",
-   "overview": "12月23日の日本株市場について、日経平均株価がAI半導体株の規制問題や受給悪化を受けて817円安と急落する中、バリュー株や高配当株への資金シフトが想定通り進行していると解説しています。日経平均の上限はPER16倍水準(約62,982円)に意識されており、空売り燃料の不足と信用買い残の多さから半導体株の戻りは限定的と分析。年明けに向けた移動平均線のデッドクロス形成に警戒を促しつつ、年末の損切り売りが出ている出遅れバリュー株の拾い出しを推奨しています。",
-   "market_view": "半導体・ハイテク株主導で日経平均が急落する一方、トピックス優位のバリューシフトが進む二極化相場。空売り燃料不足と信用買い残の重荷により全体の上昇力は乏しく、年明けにかけてテクニカル悪化による下落圧力に注意が必要です。",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "日経平均株価",
-     "ticker": "N225",
-     "stance": "bearish",
-     "timestamp": "01:07"
-    },
-    {
-     "name": "キオクシアホールディングス",
-     "ticker": "285A",
-     "stance": "bearish",
-     "timestamp": "13:07"
     }
    ]
   },
@@ -118,70 +194,6 @@
      "ticker": "7013",
      "stance": "bullish",
      "timestamp": "12:54"
-    }
-   ]
-  },
-  {
-   "video_id": "MAfR-hP0sBk",
-   "title": "12/22【日本株空売り爆増足りない‼半導体株が輸出規制で急落再開‼】日経平均425円安。キオクシアまた急落か⁉ドル円１６１円、米国株、ナスダック、ハイテク株荒れる？仮想通貨BTU弱い",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "published": "2026-12-22T14:07:26+00:00",
-   "overview": "米国の半導体輸出規制やメモリー価格下落の影響を受け半導体株が下落する一方、年末の投げ売りが一巡した割安株(バリュー株)や自動車・重工業・ディフェンシブ銘柄へと資金が流れるローテーションの動きを解説しています。信用買い残が拡大した半導体銘柄の受給悪化に警戒を促しつつ、来年に向けた種まきとして需給の改善している好業績株や割安株の押し目を狙う姿勢を示しています。",
-   "market_view": "米国による半導体輸出規制の影響でハイテク・半導体株には売り圧力がかかる一方、バリュー株やディフェンシブ銘柄へのローテーションが進行しています。",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "キオクシアホールディングス",
-     "ticker": "285A",
-     "stance": "bearish",
-     "timestamp": "05:09"
-    },
-    {
-     "name": "イビデン",
-     "ticker": "4062",
-     "stance": "bearish",
-     "timestamp": "03:47"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "ticker": "9984",
-     "stance": "bullish",
-     "timestamp": "08:53"
-    },
-    {
-     "name": "レーザーテック",
-     "ticker": "6920",
-     "stance": "neutral",
-     "timestamp": "09:58"
-    },
-    {
-     "name": "トヨタ自動車",
-     "ticker": "7203",
-     "stance": "bullish",
-     "timestamp": "22:15"
-    },
-    {
-     "name": "任天堂",
-     "ticker": "7974",
-     "stance": "bullish",
-     "timestamp": "23:52"
-    },
-    {
-     "name": "三菱重工業",
-     "ticker": "7011",
-     "stance": "bullish",
-     "timestamp": "32:25"
-    },
-    {
-     "name": "三菱商事",
-     "ticker": "8058",
-     "stance": "bullish",
-     "timestamp": "43:36"
     }
    ]
   },
