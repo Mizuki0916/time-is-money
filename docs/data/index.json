@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:24:54.226856+09:00",
+ "generated_at": "2026-12-25T21:31:15.110256+09:00",
  "channels": [
   {
    "id": "UCsaeHha7ai_NNX8or8Jyb-g",
@@ -742,8 +742,8 @@
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 115038005,
-    "volume_ratio": 0.37,
+    "volume": 116821500,
+    "volume_ratio": 0.38,
     "rsi14": 47.4,
     "rsi_zone": "中立",
     "ma25": 139.71,
@@ -797,7 +797,7 @@
     "market_open": false,
     "symbol": "NVDA",
     "source": "yahoo",
-    "fetched_at": "2026-12-24T20:58:40.708003+00:00"
+    "fetched_at": "2026-12-25T12:31:15.117140+00:00"
    }
   },
   {
@@ -2756,8 +2756,8 @@
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 51111684,
-    "volume_ratio": 0.46,
+    "volume": 51508200,
+    "volume_ratio": 0.47,
     "rsi14": 42.5,
     "rsi_zone": "中立",
     "ma25": 88.91,
@@ -2811,7 +2811,7 @@
     "market_open": false,
     "symbol": "SNDK",
     "source": "yahoo-search",
-    "fetched_at": "2026-12-24T20:58:40.708003+00:00"
+    "fetched_at": "2026-12-25T12:31:15.117140+00:00"
    }
   },
   {
@@ -3158,8 +3158,8 @@
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 8721062,
-    "volume_ratio": 0.24,
+    "volume": 9224700,
+    "volume_ratio": 0.25,
     "rsi14": 58.1,
     "rsi_zone": "中立",
     "ma25": 108.0,
@@ -3213,7 +3213,7 @@
     "market_open": false,
     "symbol": "ORCL",
     "source": "yahoo",
-    "fetched_at": "2026-12-24T20:58:40.708003+00:00"
+    "fetched_at": "2026-12-25T12:31:15.117140+00:00"
    }
   },
   {
@@ -3262,7 +3262,7 @@
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 15431417,
+    "volume": 15601300,
     "volume_ratio": 0.39,
     "rsi14": 49.9,
     "rsi_zone": "中立",
@@ -3317,7 +3317,7 @@
     "market_open": false,
     "symbol": "MU",
     "source": "yahoo",
-    "fetched_at": "2026-12-24T20:58:40.708003+00:00"
+    "fetched_at": "2026-12-25T12:31:15.117140+00:00"
    }
   },
   {
