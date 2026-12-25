@@ -1,6 +1,142 @@
 {
  "videos": [
   {
+   "video_id": "m_K3oJEsJ-k",
+   "title": "12/25【日本株稼ぎ時や‼︎】半導体株投げ売りでキオクシア助からない⁉︎日経平均上昇でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイテク株上昇。仮想通貨BTC弱い",
+   "published": "2026-12-25T14:18:49+00:00",
+   "description": "「12か月20％オフ」のメンバークーポンの有効期限12/24-1/3まで。枚数制限あり\nMEDIABLEのVIP、プラチナが対象です。\n\n ※クーポンコード：2026last\n\n◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーー",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "no_transcript": false,
+   "skip_reason": "",
+   "overview": "動画では年末に向けた二極化相場について解説され、半導体株の押し目や需給悪化が続く一方でバリュー株や出遅れ株に資金が流入している現状が語られています。個別銘柄では、信用買い残が過去最高水準まで膨らみ需給が悪化しているキオクシアやデッドクロス形成が懸念されるサンリオに警戒を示す一方、理想的な移動平均線の並びから上昇トレンドを形成するU-NEXT HOLDINGSなどを例にテクニカル分析の重要性を解説しています。",
+   "market_view": "年末に向けて銘柄の二極化相場が進行しており、需給が悪化したハイテク・半導体株が下落する一方で条件の良い銘柄やバリュー株へ資金が流入しています。",
+   "market": "JP",
+   "picks": [
+    {
+     "name": "キオクシアホールディングス",
+     "name_en": "Kioxia Holdings Corporation",
+     "ticker": "285A",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "信用買い残高水準で需給悪化し続落懸念",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "5日移動平均線と25日移動平均線のデッドクロスが形成間近でチャート悪化中のため。(41字)",
+      "一般・制度合計の信用買い残が約6000万株まで膨らみ過去最高水準で需給が悪いため。(41字)"
+     ],
+     "timestamp": "02:59",
+     "confidence": "high"
+    },
+    {
+     "name": "LIXIL",
+     "name_en": "LIXIL Corporation",
+     "ticker": "5938",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "長期ボックス相場で配当狙いの放置向け",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "米国の金利高止まりがネックとなり長期間にわたってボックス相場が続いているため。(40字)",
+      "短期的な値幅取りではなく高い配当利回りを受け取りつつ超長期で放置する運用に向くため。(42字)"
+     ],
+     "timestamp": "11:22",
+     "confidence": "medium"
+    },
+    {
+     "name": "大阪ソーダ",
+     "name_en": "Osaka Soda Co., Ltd.",
+     "ticker": "4046",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "三角持ち合いの離れ待ちで様子見が妥当",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "50日移動平均線が切り下がっており断続的ゴールデンクロスの並びが不完全なため。(40字)",
+      "保ち合いの最終到着点に向けた三角持ち合いの上下どちらへの離れかを確認すべきため。(40字)"
+     ],
+     "timestamp": "15:56",
+     "confidence": "medium"
+    },
+    {
+     "name": "ニトリホールディングス",
+     "name_en": "Nitori Holdings Co., Ltd.",
+     "ticker": "9843",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "デッドクロス注意で中央線までの戻り観察",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "50日線と25日線のデッドクロス形成が近く一旦押し目を作る可能性があるため。(36字)",
+      "ボリンジャーバンド中央線付近までの戻りの動きを観察してから判断すべきため。(37字)"
+     ],
+     "timestamp": "30:59",
+     "confidence": "medium"
+    },
+    {
+     "name": "日産化学",
+     "name_en": "Nissan Chemical Corporation",
+     "ticker": "4021",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "上方の断続的デッドクロス警戒で静観",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "75日線と200日線のデッドクロスが近く上値の重い展開が懸念されるチャートなため。(40字)",
+      "ダイバージエンスの発生やRSI上抜けなど明確な底打ちシグナルを待つべきため。(37字)"
+     ],
+     "timestamp": "41:03",
+     "confidence": "medium"
+    },
+    {
+     "name": "U-NEXT HOLDINGS",
+     "name_en": "U-NEXT HOLDINGS Co., Ltd.",
+     "ticker": "9418",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "理想的なチャートパターンでバンドウォーク中",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "RSIの逆ダイバージエンス出現後にMACDがゴールデンクロスした好形状なため。(40字)",
+      "200日線の上に各移動平均線が順序良く並ぶ理想的な上昇トレンドを形成したため。(40字)"
+     ],
+     "timestamp": "46:12",
+     "confidence": "high"
+    },
+    {
+     "name": "サンリオ",
+     "name_en": "Sanrio Company, Ltd.",
+     "ticker": "8136",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "50日線と200日線のDC懸念と決算警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "50日移動平均線と200日移動平均線のデッドクロスが入りそうな悪い形状なため。(40字)",
+      "信用倍率が10倍を超えて需給が悪く前回の決算通過後と同様の急落警戒が強いため。(40字)"
+     ],
+     "timestamp": "1:00:14",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
    "video_id": "s9YS0AtCucY",
    "title": "12/24【日本株稼ぎ時や‼︎】半導体株投げ売りでキオクシア助からない⁉︎日経平均上昇でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイテク株上昇。仮想通貨BTC弱い",
    "published": "2026-12-24T14:39:27+00:00",
@@ -171,68 +307,99 @@
    ]
   },
   {
-   "video_id": "kpIWYRVkOKM",
-   "title": "12/24【日本株稼ぎ時や‼︎】半導体株投げ売りでキオクシア助からない⁉︎日経平均上昇でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイテク株上昇。仮想通貨BTC弱い",
-   "published": "2026-12-24T09:15:01+00:00",
-   "description": "「12か月20％オフ」のメンバークーポンの有効期限12/24-1/3まで。枚数制限あり\nMEDIABLEのVIP、プラチナが対象です。\n\n ※クーポンコード：2026last\n\n◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーー",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
+   "video_id": "FrdZg5q8oeU",
+   "title": "【日経平均】不穏な雰囲気漂う 個別はサイバーセキュリティが熱い！ オンコリスバイオは恐怖の下げ！   サンディスク・キオクシア・アドバンテスト東京エレクトロン・オンコリスバイオ・サイバートラスト",
+   "published": "2026-12-25T10:43:39+00:00",
+   "description": "※動画の趣旨は個人的主観の予測であり、値動きを保証するものではありません。\n　投資の判断は自己責任でお願いします。\n\nトレンド分析マスターコース\n「無料オンライン講座(全5回)」＆豪華特典プレゼント！\n【完全無料】→ https://www.fpo.jp/suzuki/\n\n◉トレンド分析の基礎おすすめ動画\n【永久保存版】初心者でもわかるダウ理論の使い方【前編】\nhttps://youtu.be/re9XBR2qcBw\n【永久保存版】初心者でもわかるダウ理論の使い方【後編】\nhttps://youtu.be/Z21W4VFSs9g\n【知らなきゃ勝てない】移動平均線で相場を読む最強の方法\nhttps://youtu.be/FfSX8hcRR2I\n【一目均衡表の真髄】初心者でも分かる完全ガイド\nhttps://youtu.be/xPkb1twTFFI\n\n◉SBI証券株式会社キャンペーン　手数料無",
+   "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
+   "channel_name": "Trader's Lab",
+   "channel_short": "TL",
+   "slot": 1,
    "no_transcript": false,
    "skip_reason": "",
-   "overview": "日経平均株価は上昇しているものの、半導体株には年末に向けた投げ売りや戻り売りが続いており二極化が進行しています。個人投資家の信用買い残高が高水準である一方、海外投資家の売り越しや需給悪化が重荷となっています。動画ではバリュー株への資金流入傾向を指摘しつつ、年末年始の相場展望と注意点を解説しています。",
-   "market_view": "日経平均は年末にかけてPER16倍水準を上限としたボックス圏での推移が予想される一方、半導体株から需給の軽いバリュー株への資金シフトが続いています。",
+   "overview": "2026年年末の日本株・米国株市場について、テクニカル分析の観点から今後の相場展望と注目銘柄を解説する動画です。日経平均や米主要指数は2022年の調整局面と酷似しており、年明け以降も下落基調に警戒が必要と指摘。個別銘柄では半導体関連の弱さが目立つ一方、高値を更新するサイバートラストの強さや、悪材料で暴落しマネーゲーム化するオンコリスバイオの対処法について詳述しています。",
+   "market_view": "日経平均は6万円割れの公算が高く、2022年の利上げ相場のような厳しい冬の相場が継続している。PER16倍(6万2000円台)を明確に超えない限り下落基調は変わらず、悲観的な目線で現金比率を高めるなどの備えが求められる。",
    "market": "JP",
    "picks": [
     {
      "name": "キオクシア",
-     "name_en": "Kioxia Holdings",
+     "name_en": "Kioxia Holdings Corporation",
      "ticker": "285A",
      "market": "JP",
      "stance": "bearish",
-     "stance_note": "信用買い増加で需給悪化し戻り売り優勢",
+     "stance_note": "25日線下回りモメンタム悪化",
      "target_price": "",
      "entry": "",
      "stop": "",
      "reasons": [
-      "年末に向けた損失通算の投げ売りが続いており、寄り付き後も下落傾向が収まっていないため。",
-      "信用買い残高が最高水準まで増加し需給が悪化しており、上値の重い展開が予想されるため。"
+      "25日移動平均線を割り込んでおりレジスタンスとしての圧力が強まっている。サンディスクの動き等を見ても上に向かう形状ではなく時間経過で悪化が懸念される。"
      ],
-     "timestamp": "01:22",
+     "timestamp": "20:55",
      "confidence": "high"
     },
     {
-     "name": "イビデン",
-     "name_en": "Ibiden",
-     "ticker": "4062",
+     "name": "アドバンテスト",
+     "name_en": "Advantest Corporation",
+     "ticker": "6857",
      "market": "JP",
-     "stance": "neutral",
-     "stance_note": "好材料で急騰も戻り売りに押される展開",
+     "stance": "bearish",
+     "stance_note": "安値割れで上昇基調が終了",
      "target_price": "",
      "entry": "",
      "stop": "",
      "reasons": [
-      "エヌビディア関連の好材料により寄り付きで急騰したものの戻り売りに押され上げ幅を縮小したため。"
+      "9月安値を割り込んだことで従来の上昇トレンドが終了。25日線の下で推移し5日線も割り込むなど明確な調整局面に入っており上値の重さが目立っている。"
      ],
-     "timestamp": "01:22",
-     "confidence": "medium"
+     "timestamp": "23:23",
+     "confidence": "high"
     },
     {
-     "name": "オリエンタルランド",
-     "name_en": "Oriental Land",
-     "ticker": "4661",
+     "name": "東京エレクトロン",
+     "name_en": "Tokyo Electron Limited",
+     "ticker": "8035",
      "market": "JP",
-     "stance": "bullish",
-     "stance_note": "ゴールデンクロス形成で上昇トレンド継続",
+     "stance": "bearish",
+     "stance_note": "デッドクロス目前で下落継続",
      "target_price": "",
      "entry": "",
      "stop": "",
      "reasons": [
-      "200日移動平均線と長期移動平均線のゴールデンクロスを伴いショートカバーを巻き込んで上昇しているため。"
+      "週足で主要3移動平均線がデッドクロス目前かつ雲抜けが発生。日足でも25日線の下で下げ基調が続いており7500円付近の安値を下抜けると崩れる危険がある。"
      ],
-     "timestamp": "38:28",
-     "confidence": "medium"
+     "timestamp": "24:27",
+     "confidence": "high"
+    },
+    {
+     "name": "サイバートラスト",
+     "name_en": "Cybertrust Japan Co., Ltd.",
+     "ticker": "4498",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "月足高値更新の強気チャート",
+     "target_price": "",
+     "entry": "2668円〜2805円付近",
+     "stop": "1931円割れ",
+     "reasons": [
+      "10月高値からの下落分を吸収して月足ベースで高値を更新。サイバーセキュリティ関連の注目銘柄として綺麗な上昇トレンドを形成しており強い相場が証明されている。"
+     ],
+     "timestamp": "25:13",
+     "confidence": "high"
+    },
+    {
+     "name": "オンコリスバイオファルマ",
+     "name_en": "Oncolys BioPharma Inc.",
+     "ticker": "4588",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "悪材料でPTS暴落・マネゲ化",
+     "target_price": "",
+     "entry": "2000円台前半",
+     "stop": "",
+     "reasons": [
+      "テロメライシン締結が年内に至らない悪材料でPTSにて売りが殺到。信用買い残も多く残されており完全なマネーゲームのため初心者は手出し無用である。"
+     ],
+     "timestamp": "27:38",
+     "confidence": "high"
     }
    ]
   },
@@ -316,159 +483,6 @@
      ],
      "timestamp": "32:32",
      "confidence": "high"
-    }
-   ]
-  },
-  {
-   "video_id": "Y1PWV0tgMEs",
-   "title": "【日経平均】年末ラリーか 見るべき値動きは〇〇 サイバー関連が熱い？  NVIDIA・サンディスク・キオクシア・ソフトバンクグループ・サイバートラスト・ユビキタス・hijojo",
-   "published": "2026-12-21T11:45:56+00:00",
-   "description": "※動画の趣旨は個人的主観の予測であり、値動きを保証するものではありません。\n　投資の判断は自己責任でお願いします。\n\nトレンド分析マスターコース\n「無料オンライン講座(全5回)」＆豪華特典プレゼント！\n【完全無料】→ https://www.fpo.jp/suzuki/\n\n◉トレンド分析の基礎おすすめ動画\n【永久保存版】初心者でもわかるダウ理論の使い方【前編】\nhttps://youtu.be/re9XBR2qcBw\n【永久保存版】初心者でもわかるダウ理論の使い方【後編】\nhttps://youtu.be/Z21W4VFSs9g\n【知らなきゃ勝てない】移動平均線で相場を読む最強の方法\nhttps://youtu.be/FfSX8hcRR2I\n【一目均衡表の真髄】初心者でも分かる完全ガイド\nhttps://youtu.be/xPkb1twTFFI\n\n◉SBI証券株式会社キャンペーン　手数料無",
-   "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-   "channel_name": "Trader's Lab",
-   "channel_short": "TL",
-   "slot": 1,
-   "no_transcript": false,
-   "skip_reason": "",
-   "overview": "この動画では、年末を迎えた日経平均および主要指数と個別銘柄のチャート分析・地合い解説が行われています。日経平均や主要指数はショートカバーによる自律反発を見せているものの、上値には移動平均線や雲などの抵抗が控えており、本格的な上昇転換にはダウ理論に基づく高値更新が必要と解説されます。個別株ではサイバーセキュリティ関連が新たなテーマ株として浮上する一方、半導体や大手株は戻り売りに警戒が促されています。",
-   "market_view": "年末にかけて自律反発の動きが見られるものの、指数・主要銘柄ともに本格的な上昇転換のシグナルは出ておらず、短期売買が中心の難易度が高い地合いが続いています。",
-   "market": "MIX",
-   "picks": [
-    {
-     "name": "日経平均",
-     "name_en": "Nikkei 225",
-     "ticker": "N225",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "上値重く下げ止まり判定待ち",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "25日移動平均線はサポートとして機能するものの、上空には雲や75日線・200日線のデッドクロスが控え売られやすい展開が想定される。",
-      "11月の高値である6万2350円を抜ければ当面の下げ止まりとなるが、反転上昇の確定には高値更新後のさらなる押し目買いの動きが必要とされる。"
-     ],
-     "timestamp": "07:56",
-     "confidence": "high"
-    },
-    {
-     "name": "NVIDIA",
-     "name_en": "NVIDIA Corporation",
-     "ticker": "NVDA",
-     "market": "US",
-     "stance": "bearish",
-     "stance_note": "直近安値割れで戻り売り警戒",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "11月20日につけた直近安値を割り込んだことで明確な下げ基調が継続しており、上昇したとしても戻り売りの一環と捉えられる。",
-      "25日移動平均線が下向き傾向を維持しており、現在の株価の上昇に対して一定の戻り売り圧力がかかりやすいテクニカル形状となっている。"
-     ],
-     "timestamp": "27:07",
-     "confidence": "medium"
-    },
-    {
-     "name": "サンディスク",
-     "name_en": "SanDisk",
-     "ticker": "",
-     "market": "US",
-     "stance": "bearish",
-     "stance_note": "下落トレンド継続で上値が重い",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "25日移動平均線が下向きのままで下げ基調が続いており、過去の主要な安値水準が戻り高値として機能し上値を重くしている。",
-      "週足チャートにおいて一目均衡表の雲を下抜けており、13週線や転換線も下向きで反転の兆しが見られない厳しい形状をしている。"
-     ],
-     "timestamp": "27:56",
-     "confidence": "medium"
-    },
-    {
-     "name": "キオクシア",
-     "name_en": "Kioxia Holdings Corporation",
-     "ticker": "285A",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "レンジ相場で大口の売買が活発",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "日経平均の上昇に対して逆行安となるなど方向感がなく、25日移動平均線も横ばいで強力なサポレジとして機能しないレンジ状態である。",
-      "モルガン・スタンレーやJPモルガンなどの機関投資家による売りが入っており、大口主導の乱高下が続きやすく短期売買向きの地合いとなっている。"
-     ],
-     "timestamp": "29:32",
-     "confidence": "high"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "name_en": "SoftBank Group Corp.",
-     "ticker": "9984",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "下げすぎに対する自律反発の戻り",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "直近株価は上昇しているものの対局の下落N波動の枠内にあり、単に下げすぎたことによる自律反発の戻りに過ぎないと分析される。",
-      "日足では雲や75日線・200日線が戻り抵抗として控え、週足でも移動平均線がデッドクロス気味で中長期の上昇トレンドとは言えない。"
-     ],
-     "timestamp": "32:16",
-     "confidence": "medium"
-    },
-    {
-     "name": "サイバートラスト",
-     "name_en": "Cybertrust Japan Co., Ltd.",
-     "ticker": "4498",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "高値更新で青天井の可能性",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "12月高値を上抜けて上昇基調を強めており、直近最高値を更新できれば上値抵抗のない青天井の展開へ突入する期待がある。",
-      "対量子計算機暗号(PQC)関連株として米国市場の上昇と共鳴しており、時価総額の軽さも手伝って来年のテーマ株として物色されている。"
-     ],
-     "timestamp": "35:11",
-     "confidence": "high"
-    },
-    {
-     "name": "ユビキタスAI",
-     "name_en": "Ubiquitous AI Corporation",
-     "ticker": "3858",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "急騰相場で移動平均乖離が大きい",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "直近で高値を更新し急騰しているが、25日移動平均線からの乖離率が70%を超えておりテクニカル的に強い過熱感が意識される。",
-      "過去の長いレンジ抵抗帯の中に位置する仕手株的な挙動を見せており、純粋なテクニカル分析が通用しづらいため徹底した資金管理が求められる。"
-     ],
-     "timestamp": "38:08",
-     "confidence": "medium"
-    },
-    {
-     "name": "Hijojo Partners",
-     "name_en": "Hijojo Partners",
-     "ticker": "",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "大幅上方修正を好感しストップ高",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "売上高が前年比約200%増、営業利益が340%増という強力な上方修正決算を発表したことで買いが集まりストップ高を記録した。",
-      "直近上場した新興銘柄であり、指数や半導体銘柄の停滞に伴う資金の行き先としてIPOセカンダリーの循環物色に乗って上場来高値を更新中である。"
-     ],
-     "timestamp": "38:45",
-     "confidence": "medium"
     }
    ]
   },
