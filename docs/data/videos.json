@@ -1,6 +1,46 @@
 {
- "generated_at": "2026-12-26T12:15:48.510597+09:00",
+ "generated_at": "2026-12-26T13:17:44.108445+09:00",
  "videos": [
+  {
+   "video_id": "iRXGP3u8RaE",
+   "title": "12/26【日本株稼ぎ時や‼︎半導体株ついに買いか⁉】キオクシア急落で日経平均続落。バリュー株強いぞ‼ドル円１６１円、米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC反発",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "published": "2026-12-26T03:00:00+00:00",
+   "overview": "日経平均株価の続落に伴い、半導体関連株やハイテク株の投げ売りが続く現状と今後の展開を解説しています。信用売り残8000億円の節目や過去2018年等の相場パターンと比較し、受給関係とテクニカル指標に基づいた市場の二極化傾向を指摘。堅調なバリュー株と投げ売られた半導体株の買い場探しの戦略を提示しています。",
+   "market_view": "年内の日経平均はボックス圏での推移を予想。需給が良く移動平均線のゴールデンクロスが点灯するバリュー株優位が続く一方、半導体株は損益通算通過後の反発余地に注目。",
+   "market": "JP",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "キオクシアホールディングス",
+     "ticker": "285A",
+     "stance": "bearish",
+     "timestamp": "35:25"
+    },
+    {
+     "name": "任天堂",
+     "ticker": "7974",
+     "stance": "bullish",
+     "timestamp": "34:15"
+    },
+    {
+     "name": "SUBARU",
+     "ticker": "7270",
+     "stance": "bullish",
+     "timestamp": "34:50"
+    },
+    {
+     "name": "フジクラ",
+     "ticker": "5803",
+     "stance": "bearish",
+     "timestamp": "35:43"
+    }
+   ]
+  },
   {
    "video_id": "m_K3oJEsJ-k",
    "title": "12/25【日本株稼ぎ時や‼︎】半導体株投げ売りでキオクシア助からない⁉︎日経平均上昇でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイテク株上昇。仮想通貨BTC弱い",
@@ -160,76 +200,6 @@
      "ticker": "4082",
      "stance": "bullish",
      "timestamp": "11:03"
-    }
-   ]
-  },
-  {
-   "video_id": "s9YS0AtCucY",
-   "title": "12/24【日本株稼ぎ時や‼︎】半導体株投げ売りでキオクシア助からない⁉︎日経平均上昇でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイテク株上昇。仮想通貨BTC弱い",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "published": "2026-12-24T14:39:27+00:00",
-   "overview": "日本株市場において半導体株の投げ売りが続く一方、バリュー株や自動車関連株に資金が流入し日経平均は上昇しています。配信者は過熱気味な半導体株の打診買いを戒め、放置された好需給・高配当の銘柄を順番に拾う戦略の有効性を説いています。また、主要銘柄のテクニカル形状や信用需給を分析し、年末の損益通算売り通過を見据えた来年に向けての仕込み方を詳しく解説しています。",
-   "market_view": "半導体株の投げ売りが続く中で二極化が進んでいますが、バリュー株や自動車株への資金流入により全体としては底堅い展開です。過熱感や騰落レシオの高水準から、日経平均は当面レンジ推移が見込まれます。",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "キオクシア",
-     "ticker": "285A",
-     "stance": "bearish",
-     "timestamp": "02:21"
-    },
-    {
-     "name": "イビデン",
-     "ticker": "4062",
-     "stance": "bearish",
-     "timestamp": "03:58"
-    },
-    {
-     "name": "TDK",
-     "ticker": "6762",
-     "stance": "bullish",
-     "timestamp": "08:10"
-    },
-    {
-     "name": "ファナック",
-     "ticker": "6954",
-     "stance": "bullish",
-     "timestamp": "11:51"
-    },
-    {
-     "name": "スバル",
-     "ticker": "7270",
-     "stance": "bullish",
-     "timestamp": "18:07"
-    },
-    {
-     "name": "JX金属",
-     "ticker": "5016",
-     "stance": "neutral",
-     "timestamp": "24:36"
-    },
-    {
-     "name": "安川電機",
-     "ticker": "6506",
-     "stance": "bullish",
-     "timestamp": "29:50"
-    },
-    {
-     "name": "フジクラ",
-     "ticker": "5803",
-     "stance": "neutral",
-     "timestamp": "54:47"
-    },
-    {
-     "name": "三菱UFJフィナンシャル・グループ",
-     "ticker": "8306",
-     "stance": "neutral",
-     "timestamp": "1:07:13"
     }
    ]
   },
