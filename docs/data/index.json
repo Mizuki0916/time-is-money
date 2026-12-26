@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T18:15:50.246700+09:00",
+ "generated_at": "2026-12-26T19:15:55.321883+09:00",
  "channels": [
   {
    "id": "UCsaeHha7ai_NNX8or8Jyb-g",
@@ -148,22 +148,21 @@
     "UCsaeHha7ai_NNX8or8Jyb-g"
    ],
    "price": {
-    "date": "2026-12-24",
-    "close": 8920.0,
-    "change_pct": -2.94,
+    "date": "2026-12-25",
+    "close": 8847.0,
+    "change_pct": -0.82,
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 109030900,
-    "volume_ratio": 0.74,
-    "rsi14": 44.2,
+    "volume": 92076600,
+    "volume_ratio": 0.64,
+    "rsi14": 43.6,
     "rsi_zone": "中立",
-    "ma25": 9013.2,
-    "ma75": 12811.24,
+    "ma25": 9036.24,
+    "ma75": 12699.56,
     "trend": "下降基調",
-    "pos52": 17,
+    "pos52": 16,
     "spark": [
-     14340.0,
      14505.0,
      13470.0,
      11345.0,
@@ -202,14 +201,15 @@
      9296.0,
      9150.0,
      9190.0,
-     8920.0
+     8920.0,
+     8847.0
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
     "market_open": false,
     "symbol": "285A.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-25T21:17:14.424377+00:00"
+    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
    }
   },
   {
@@ -315,22 +315,21 @@
     "UCsaeHha7ai_NNX8or8Jyb-g"
    ],
    "price": {
-    "date": "2026-12-24",
-    "close": 2900.0,
-    "change_pct": 11.54,
+    "date": "2026-12-25",
+    "close": 3400.0,
+    "change_pct": 17.24,
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 8226400,
-    "volume_ratio": 1.66,
-    "rsi14": 64.1,
-    "rsi_zone": "中立",
-    "ma25": 2068.12,
-    "ma75": 1761.85,
+    "volume": 11563800,
+    "volume_ratio": 2.17,
+    "rsi14": 70.0,
+    "rsi_zone": "買われすぎ",
+    "ma25": 2136.52,
+    "ma75": 1790.17,
     "trend": "上昇基調",
-    "pos52": 92,
+    "pos52": 100,
     "spark": [
-     2447.0,
      2259.0,
      2150.0,
      2077.0,
@@ -369,14 +368,15 @@
      2726.0,
      3070.0,
      2600.0,
-     2900.0
+     2900.0,
+     3400.0
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
     "market_open": false,
     "symbol": "4498.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-25T21:17:14.424377+00:00"
+    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
    }
   },
   {
@@ -501,7 +501,7 @@
     "market_open": false,
     "symbol": "NVDA",
     "source": "yahoo",
-    "fetched_at": "2026-12-25T21:17:14.424377+00:00"
+    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
    }
   },
   {
@@ -545,22 +545,21 @@
     "UCK9Pl6bbWqMC_x7IDca2tIg"
    ],
    "price": {
-    "date": "2026-12-24",
-    "close": 9330.0,
-    "change_pct": 1.17,
+    "date": "2026-12-25",
+    "close": 9452.0,
+    "change_pct": 1.31,
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 6230500,
-    "volume_ratio": 0.59,
-    "rsi14": 61.0,
+    "volume": 5786200,
+    "volume_ratio": 0.56,
+    "rsi14": 63.0,
     "rsi_zone": "中立",
-    "ma25": 8833.84,
-    "ma75": 8511.56,
+    "ma25": 8839.68,
+    "ma75": 8519.52,
     "trend": "上昇基調",
-    "pos52": 64,
+    "pos52": 67,
     "spark": [
-     8311.0,
      8158.0,
      8289.0,
      8149.0,
@@ -599,14 +598,15 @@
      9260.0,
      9181.0,
      9222.0,
-     9330.0
+     9330.0,
+     9452.0
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
     "market_open": false,
     "symbol": "7974.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-25T21:17:14.424377+00:00"
+    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
    }
   },
   {
@@ -650,22 +650,21 @@
     "UCK9Pl6bbWqMC_x7IDca2tIg"
    ],
    "price": {
-    "date": "2026-12-24",
-    "close": 2930.0,
-    "change_pct": 1.51,
+    "date": "2026-12-25",
+    "close": 2925.5,
+    "change_pct": -0.15,
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 3449900,
-    "volume_ratio": 0.95,
-    "rsi14": 63.2,
+    "volume": 1233600,
+    "volume_ratio": 0.34,
+    "rsi14": 62.7,
     "rsi_zone": "中立",
-    "ma25": 2778.32,
-    "ma75": 2688.13,
+    "ma25": 2784.34,
+    "ma75": 2691.73,
     "trend": "上昇基調",
     "pos52": 49,
     "spark": [
-     2579.5,
      2618.5,
      2663.0,
      2646.0,
@@ -704,14 +703,15 @@
      2788.5,
      2898.5,
      2886.5,
-     2930.0
+     2930.0,
+     2925.5
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
     "market_open": false,
     "symbol": "7270.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-25T21:17:14.424377+00:00"
+    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
    }
   },
   {
@@ -755,22 +755,21 @@
     "UCK9Pl6bbWqMC_x7IDca2tIg"
    ],
    "price": {
-    "date": "2026-12-24",
-    "close": 2388.0,
-    "change_pct": 0.76,
+    "date": "2026-12-25",
+    "close": 2345.0,
+    "change_pct": -1.8,
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 35170700,
-    "volume_ratio": 0.59,
-    "rsi14": 41.6,
+    "volume": 32017300,
+    "volume_ratio": 0.54,
+    "rsi14": 40.0,
     "rsi_zone": "中立",
-    "ma25": 2358.24,
-    "ma75": 3744.85,
-    "trend": "戻り歩調",
-    "pos52": 6,
+    "ma25": 2349.46,
+    "ma75": 3710.11,
+    "trend": "下降基調",
+    "pos52": 5,
     "spark": [
-     4111.0,
      4195.0,
      3918.0,
      3900.0,
@@ -809,14 +808,15 @@
      2470.0,
      2403.0,
      2370.0,
-     2388.0
+     2388.0,
+     2345.0
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
     "market_open": false,
     "symbol": "5803.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-25T21:17:14.424377+00:00"
+    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
    }
   },
   {
@@ -860,22 +860,21 @@
     "UCK9Pl6bbWqMC_x7IDca2tIg"
    ],
    "price": {
-    "date": "2026-12-24",
-    "close": 1678.0,
-    "change_pct": 0.99,
+    "date": "2026-12-25",
+    "close": 1697.5,
+    "change_pct": 1.16,
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 981500,
-    "volume_ratio": 0.58,
-    "rsi14": 50.7,
+    "volume": 1299600,
+    "volume_ratio": 0.77,
+    "rsi14": 55.2,
     "rsi_zone": "中立",
-    "ma25": 1675.06,
-    "ma75": 1692.97,
+    "ma25": 1676.18,
+    "ma75": 1692.11,
     "trend": "戻り歩調",
-    "pos52": 22,
+    "pos52": 28,
     "spark": [
-     1641.0,
      1639.5,
      1662.5,
      1682.0,
@@ -914,14 +913,15 @@
      1659.5,
      1675.0,
      1661.5,
-     1678.0
+     1678.0,
+     1697.5
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
     "market_open": false,
     "symbol": "5938.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-25T21:17:14.424377+00:00"
+    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
    }
   },
   {
@@ -965,22 +965,21 @@
     "UCK9Pl6bbWqMC_x7IDca2tIg"
    ],
    "price": {
-    "date": "2026-12-24",
-    "close": 1999.0,
-    "change_pct": -0.5,
+    "date": "2026-12-25",
+    "close": 1968.0,
+    "change_pct": -1.55,
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 272500,
-    "volume_ratio": 0.72,
-    "rsi14": 55.1,
+    "volume": 188900,
+    "volume_ratio": 0.53,
+    "rsi14": 50.7,
     "rsi_zone": "中立",
-    "ma25": 1944.56,
-    "ma75": 1976.45,
+    "ma25": 1946.2,
+    "ma75": 1975.05,
     "trend": "戻り歩調",
-    "pos52": 41,
+    "pos52": 37,
     "spark": [
-     1974.0,
      1946.0,
      1914.0,
      1895.0,
@@ -1019,14 +1018,15 @@
      1983.0,
      2011.0,
      2009.0,
-     1999.0
+     1999.0,
+     1968.0
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
     "market_open": false,
     "symbol": "4046.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-25T21:17:14.424377+00:00"
+    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
    }
   },
   {
@@ -1070,22 +1070,21 @@
     "UCK9Pl6bbWqMC_x7IDca2tIg"
    ],
    "price": {
-    "date": "2026-12-24",
-    "close": 3322.0,
-    "change_pct": 1.96,
+    "date": "2026-12-25",
+    "close": 3304.0,
+    "change_pct": -0.54,
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 991000,
-    "volume_ratio": 0.45,
-    "rsi14": 41.8,
+    "volume": 627100,
+    "volume_ratio": 0.29,
+    "rsi14": 40.7,
     "rsi_zone": "中立",
-    "ma25": 3525.2,
-    "ma75": 3350.21,
+    "ma25": 3509.08,
+    "ma75": 3350.6,
     "trend": "調整中",
-    "pos52": 72,
+    "pos52": 71,
     "spark": [
-     3303.0,
      3308.0,
      3403.0,
      3407.0,
@@ -1124,14 +1123,15 @@
      3302.0,
      3286.0,
      3258.0,
-     3322.0
+     3322.0,
+     3304.0
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
     "market_open": false,
     "symbol": "9843.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-25T21:17:14.424377+00:00"
+    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
    }
   },
   {
@@ -1175,22 +1175,21 @@
     "UCK9Pl6bbWqMC_x7IDca2tIg"
    ],
    "price": {
-    "date": "2026-12-24",
-    "close": 6505.0,
-    "change_pct": 0.76,
+    "date": "2026-12-25",
+    "close": 6410.0,
+    "change_pct": -1.46,
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 237400,
-    "volume_ratio": 0.36,
-    "rsi14": 41.8,
+    "volume": 267700,
+    "volume_ratio": 0.42,
+    "rsi14": 38.8,
     "rsi_zone": "中立",
-    "ma25": 6579.76,
-    "ma75": 7521.29,
+    "ma25": 6566.52,
+    "ma75": 7500.17,
     "trend": "下降基調",
-    "pos52": 32,
+    "pos52": 30,
     "spark": [
-     8255.0,
      8063.0,
      7803.0,
      7672.0,
@@ -1229,14 +1228,15 @@
      6625.0,
      6524.0,
      6456.0,
-     6505.0
+     6505.0,
+     6410.0
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
     "market_open": false,
     "symbol": "4021.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-25T21:17:14.424377+00:00"
+    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
    }
   },
   {
@@ -1280,22 +1280,21 @@
     "UCK9Pl6bbWqMC_x7IDca2tIg"
    ],
    "price": {
-    "date": "2026-12-24",
-    "close": 1996.0,
-    "change_pct": 0.71,
+    "date": "2026-12-25",
+    "close": 2004.0,
+    "change_pct": 0.4,
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 292200,
-    "volume_ratio": 0.87,
-    "rsi14": 67.5,
+    "volume": 276500,
+    "volume_ratio": 0.82,
+    "rsi14": 68.5,
     "rsi_zone": "中立",
-    "ma25": 1902.24,
-    "ma75": 1831.59,
+    "ma25": 1907.48,
+    "ma75": 1835.25,
     "trend": "上昇基調",
-    "pos52": 94,
+    "pos52": 96,
     "spark": [
-     1801.0,
      1787.0,
      1810.0,
      1794.0,
@@ -1334,14 +1333,15 @@
      1996.0,
      1993.0,
      1982.0,
-     1996.0
+     1996.0,
+     2004.0
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
     "market_open": false,
     "symbol": "9418.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-25T21:17:14.424377+00:00"
+    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
    }
   },
   {
@@ -1385,22 +1385,21 @@
     "UCK9Pl6bbWqMC_x7IDca2tIg"
    ],
    "price": {
-    "date": "2026-12-24",
-    "close": 967.5,
-    "change_pct": 0.29,
+    "date": "2026-12-25",
+    "close": 961.1,
+    "change_pct": -0.66,
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 6777700,
-    "volume_ratio": 0.62,
-    "rsi14": 37.1,
+    "volume": 6404100,
+    "volume_ratio": 0.6,
+    "rsi14": 36.1,
     "rsi_zone": "中立",
-    "ma25": 1008.35,
-    "ma75": 1149.75,
+    "ma25": 1004.01,
+    "ma75": 1145.38,
     "trend": "下降基調",
-    "pos52": 21,
+    "pos52": 20,
     "spark": [
-     1260.0,
      1229.0,
      1254.0,
      1224.5,
@@ -1439,14 +1438,15 @@
      984.9,
      979.2,
      964.7,
-     967.5
+     967.5,
+     961.1
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
     "market_open": false,
     "symbol": "8136.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-25T21:17:14.424377+00:00"
+    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
    }
   },
   {
@@ -1509,22 +1509,21 @@
     "UCsaeHha7ai_NNX8or8Jyb-g"
    ],
    "price": {
-    "date": "2026-12-24",
-    "close": 27225.0,
-    "change_pct": 0.26,
+    "date": "2026-12-25",
+    "close": 26625.0,
+    "change_pct": -2.2,
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 14626300,
-    "volume_ratio": 0.71,
-    "rsi14": 47.0,
+    "volume": 9284800,
+    "volume_ratio": 0.46,
+    "rsi14": 45.2,
     "rsi_zone": "中立",
-    "ma25": 27163.0,
-    "ma75": 31517.8,
-    "trend": "戻り歩調",
-    "pos52": 34,
+    "ma25": 27146.2,
+    "ma75": 31442.4,
+    "trend": "下降基調",
+    "pos52": 31,
     "spark": [
-     34930.0,
      37030.0,
      34860.0,
      35770.0,
@@ -1563,14 +1562,15 @@
      29975.0,
      28885.0,
      27155.0,
-     27225.0
+     27225.0,
+     26625.0
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
     "market_open": false,
     "symbol": "6857.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-25T21:17:14.424377+00:00"
+    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
    }
   },
   {
@@ -1613,22 +1613,21 @@
     "UCsaeHha7ai_NNX8or8Jyb-g"
    ],
    "price": {
-    "date": "2026-12-24",
-    "close": 8165.0,
-    "change_pct": 1.29,
+    "date": "2026-12-25",
+    "close": 8022.0,
+    "change_pct": -1.75,
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 12492300,
-    "volume_ratio": 0.6,
-    "rsi14": 45.3,
+    "volume": 8782300,
+    "volume_ratio": 0.43,
+    "rsi14": 43.5,
     "rsi_zone": "中立",
-    "ma25": 8353.32,
-    "ma75": 9716.83,
+    "ma25": 8316.6,
+    "ma75": 9681.65,
     "trend": "下降基調",
-    "pos52": 16,
+    "pos52": 14,
     "spark": [
-     9805.0,
      10035.0,
      9514.0,
      10005.0,
@@ -1667,14 +1666,15 @@
      8545.0,
      8270.0,
      8061.0,
-     8165.0
+     8165.0,
+     8022.0
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
     "market_open": false,
     "symbol": "8035.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-25T21:17:14.424377+00:00"
+    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
    }
   },
   {
@@ -1738,22 +1738,21 @@
     "UCsaeHha7ai_NNX8or8Jyb-g"
    ],
    "price": {
-    "date": "2026-12-24",
-    "close": 5670.0,
-    "change_pct": -14.99,
+    "date": "2026-12-25",
+    "close": 4670.0,
+    "change_pct": -17.64,
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 1475900,
-    "volume_ratio": 0.94,
-    "rsi14": 31.3,
-    "rsi_zone": "中立",
-    "ma25": 8777.6,
-    "ma75": 7179.93,
+    "volume": 141700,
+    "volume_ratio": 0.09,
+    "rsi14": 27.5,
+    "rsi_zone": "売られすぎ",
+    "ma25": 8681.6,
+    "ma75": 7187.93,
     "trend": "調整中",
-    "pos52": 48,
+    "pos52": 38,
     "spark": [
-     7900.0,
      7400.0,
      7560.0,
      7910.0,
@@ -1792,14 +1791,15 @@
      8950.0,
      8170.0,
      6670.0,
-     5670.0
+     5670.0,
+     4670.0
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
     "market_open": false,
     "symbol": "4588.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-25T21:17:14.424377+00:00"
+    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
    }
   },
   {
@@ -1864,22 +1864,21 @@
     "UCdQdRRLoajrt-5TEaAxslxA"
    ],
    "price": {
-    "date": "2026-12-24",
-    "close": 4517.0,
-    "change_pct": 1.99,
+    "date": "2026-12-25",
+    "close": 4439.0,
+    "change_pct": -1.73,
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 84538800,
-    "volume_ratio": 0.88,
-    "rsi14": 65.7,
+    "volume": 73494900,
+    "volume_ratio": 0.76,
+    "rsi14": 63.3,
     "rsi_zone": "中立",
-    "ma25": 3520.32,
-    "ma75": 4639.81,
+    "ma25": 3556.4,
+    "ma75": 4632.32,
     "trend": "戻り歩調",
-    "pos52": 31,
+    "pos52": 29,
     "spark": [
-     4682.0,
      4765.0,
      4481.0,
      4410.0,
@@ -1918,14 +1917,15 @@
      4520.0,
      4429.0,
      4429.0,
-     4517.0
+     4517.0,
+     4439.0
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
     "market_open": false,
     "symbol": "9984.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-25T21:17:14.424377+00:00"
+    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
    }
   },
   {
@@ -1990,22 +1990,21 @@
     "UCdQdRRLoajrt-5TEaAxslxA"
    ],
    "price": {
-    "date": "2026-12-24",
-    "close": 6884.0,
-    "change_pct": 8.15,
+    "date": "2026-12-25",
+    "close": 6490.0,
+    "change_pct": -5.72,
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 11792100,
-    "volume_ratio": 3.63,
-    "rsi14": 73.5,
-    "rsi_zone": "買われすぎ",
-    "ma25": 4862.76,
-    "ma75": 5324.96,
+    "volume": 21841000,
+    "volume_ratio": 5.35,
+    "rsi14": 65.9,
+    "rsi_zone": "中立",
+    "ma25": 4956.68,
+    "ma75": 5339.09,
     "trend": "戻り歩調",
-    "pos52": 64,
+    "pos52": 57,
     "spark": [
-     5530.0,
      5480.0,
      5163.0,
      5204.0,
@@ -2044,14 +2043,15 @@
      6593.0,
      6327.0,
      6365.0,
-     6884.0
+     6884.0,
+     6490.0
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
     "market_open": false,
     "symbol": "6324.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-25T21:17:14.424377+00:00"
+    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
    }
   },
   {
@@ -2095,22 +2095,21 @@
     "UCdQdRRLoajrt-5TEaAxslxA"
    ],
    "price": {
-    "date": "2026-12-24",
-    "close": 7607.0,
-    "change_pct": 1.44,
+    "date": "2026-12-25",
+    "close": 7421.0,
+    "change_pct": -2.45,
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 12796800,
-    "volume_ratio": 0.65,
-    "rsi14": 51.5,
+    "volume": 9548300,
+    "volume_ratio": 0.5,
+    "rsi14": 48.8,
     "rsi_zone": "中立",
-    "ma25": 7255.48,
-    "ma75": 8359.91,
+    "ma25": 7282.12,
+    "ma75": 8340.76,
     "trend": "戻り歩調",
-    "pos52": 23,
+    "pos52": 22,
     "spark": [
-     9200.0,
      9231.0,
      8553.0,
      8300.0,
@@ -2149,14 +2148,15 @@
      7825.0,
      7653.0,
      7499.0,
-     7607.0
+     7607.0,
+     7421.0
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
     "market_open": false,
     "symbol": "6976.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-25T21:17:14.424377+00:00"
+    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
    }
   },
   {
@@ -2410,22 +2410,21 @@
     "UCdQdRRLoajrt-5TEaAxslxA"
    ],
    "price": {
-    "date": "2026-12-24",
-    "close": 8920.0,
-    "change_pct": -2.94,
+    "date": "2026-12-25",
+    "close": 8847.0,
+    "change_pct": -0.82,
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 109030900,
-    "volume_ratio": 0.74,
-    "rsi14": 44.2,
+    "volume": 92076600,
+    "volume_ratio": 0.64,
+    "rsi14": 43.6,
     "rsi_zone": "中立",
-    "ma25": 9013.2,
-    "ma75": 12811.24,
+    "ma25": 9036.24,
+    "ma75": 12699.56,
     "trend": "下降基調",
-    "pos52": 17,
+    "pos52": 16,
     "spark": [
-     14340.0,
      14505.0,
      13470.0,
      11345.0,
@@ -2464,14 +2463,15 @@
      9296.0,
      9150.0,
      9190.0,
-     8920.0
+     8920.0,
+     8847.0
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
     "market_open": false,
     "symbol": "285A.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-25T21:17:14.424377+00:00"
+    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
    }
   },
   {
@@ -2514,22 +2514,21 @@
     "UCdQdRRLoajrt-5TEaAxslxA"
    ],
    "price": {
-    "date": "2026-12-24",
-    "close": 5624.0,
-    "change_pct": 1.64,
+    "date": "2026-12-25",
+    "close": 5499.0,
+    "change_pct": -2.22,
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 23333100,
-    "volume_ratio": 0.78,
-    "rsi14": 45.1,
+    "volume": 15062500,
+    "volume_ratio": 0.51,
+    "rsi14": 43.6,
     "rsi_zone": "中立",
-    "ma25": 5593.72,
-    "ma75": 8100.72,
-    "trend": "戻り歩調",
-    "pos52": 24,
+    "ma25": 5603.28,
+    "ma75": 8042.57,
+    "trend": "下降基調",
+    "pos52": 23,
     "spark": [
-     9663.0,
      9859.0,
      8359.0,
      8045.0,
@@ -2568,14 +2567,15 @@
      5950.0,
      5636.0,
      5533.0,
-     5624.0
+     5624.0,
+     5499.0
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
     "market_open": false,
     "symbol": "4062.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-25T21:17:14.424377+00:00"
+    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
    }
   },
   {
@@ -2619,22 +2619,21 @@
     "UCdQdRRLoajrt-5TEaAxslxA"
    ],
    "price": {
-    "date": "2026-12-24",
-    "close": 288.2,
-    "change_pct": 12.75,
+    "date": "2026-12-25",
+    "close": 281.3,
+    "change_pct": -2.39,
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 250124700,
-    "volume_ratio": 4.0,
-    "rsi14": 66.1,
+    "volume": 91337100,
+    "volume_ratio": 1.42,
+    "rsi14": 62.1,
     "rsi_zone": "中立",
-    "ma25": 250.54,
-    "ma75": 274.49,
+    "ma25": 251.29,
+    "ma75": 274.02,
     "trend": "戻り歩調",
-    "pos52": 25,
+    "pos52": 22,
     "spark": [
-     262.4,
      265.7,
      266.7,
      262.6,
@@ -2673,14 +2672,15 @@
      243.5,
      252.3,
      255.6,
-     288.2
+     288.2,
+     281.3
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
     "market_open": false,
     "symbol": "7201.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-25T21:17:14.424377+00:00"
+    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
    }
   },
   {
@@ -2723,22 +2723,21 @@
     "UCdQdRRLoajrt-5TEaAxslxA"
    ],
    "price": {
-    "date": "2026-12-24",
-    "close": 3807.0,
-    "change_pct": 8.12,
+    "date": "2026-12-25",
+    "close": 3630.0,
+    "change_pct": -4.65,
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 6259500,
-    "volume_ratio": 1.12,
-    "rsi14": 76.8,
-    "rsi_zone": "買われすぎ",
-    "ma25": 3015.7,
-    "ma75": 3224.02,
+    "volume": 9805900,
+    "volume_ratio": 1.68,
+    "rsi14": 67.0,
+    "rsi_zone": "中立",
+    "ma25": 3047.14,
+    "ma75": 3229.3,
     "trend": "戻り歩調",
-    "pos52": 47,
+    "pos52": 40,
     "spark": [
-     3306.0,
      3268.0,
      3118.0,
      3145.0,
@@ -2777,14 +2776,15 @@
      3547.0,
      3528.0,
      3521.0,
-     3807.0
+     3807.0,
+     3630.0
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
     "market_open": false,
     "symbol": "6479.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-25T21:17:14.424377+00:00"
+    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
    }
   },
   {
@@ -2828,22 +2828,21 @@
     "UCt7qqCkTFFRfKjXzwqUXq4g"
    ],
    "price": {
-    "date": "2026-12-24",
-    "close": 1021.0,
-    "change_pct": -3.04,
+    "date": "2026-12-25",
+    "close": 967.0,
+    "change_pct": -5.29,
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 4597400,
-    "volume_ratio": 1.52,
-    "rsi14": 60.2,
+    "volume": 3360600,
+    "volume_ratio": 1.09,
+    "rsi14": 54.0,
     "rsi_zone": "中立",
-    "ma25": 885.16,
-    "ma75": 1015.56,
+    "ma25": 887.28,
+    "ma75": 1014.59,
     "trend": "戻り歩調",
-    "pos52": 16,
+    "pos52": 14,
     "spark": [
-     1125.0,
      1157.0,
      1125.0,
      1051.0,
@@ -2882,14 +2881,15 @@
      937.0,
      1045.0,
      1053.0,
-     1021.0
+     1021.0,
+     967.0
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
     "market_open": false,
     "symbol": "186A.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-25T21:17:14.424377+00:00"
+    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
    }
   },
   {
@@ -2993,7 +2993,7 @@
     "market_open": false,
     "symbol": "ORCL",
     "source": "yahoo",
-    "fetched_at": "2026-12-25T21:17:14.424377+00:00"
+    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
    }
   },
   {
@@ -3097,7 +3097,7 @@
     "market_open": false,
     "symbol": "MU",
     "source": "yahoo",
-    "fetched_at": "2026-12-25T21:17:14.424377+00:00"
+    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
    }
   },
   {
@@ -3140,22 +3140,21 @@
     "UCt7qqCkTFFRfKjXzwqUXq4g"
    ],
    "price": {
-    "date": "2026-12-24",
-    "close": 2739.5,
-    "change_pct": 0.64,
+    "date": "2026-12-25",
+    "close": 2736.0,
+    "change_pct": -0.13,
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 1140000,
-    "volume_ratio": 0.6,
-    "rsi14": 39.7,
+    "volume": 777500,
+    "volume_ratio": 0.41,
+    "rsi14": 39.4,
     "rsi_zone": "中立",
-    "ma25": 2827.7,
-    "ma75": 2959.94,
+    "ma25": 2810.3,
+    "ma75": 2957.75,
     "trend": "下降基調",
     "pos52": 14,
     "spark": [
-     2939.0,
      2852.5,
      2933.0,
      2937.5,
@@ -3194,14 +3193,15 @@
      2787.5,
      2790.5,
      2722.0,
-     2739.5
+     2739.5,
+     2736.0
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
     "market_open": false,
     "symbol": "3038.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-25T21:17:14.424377+00:00"
+    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
    }
   },
   {
@@ -3245,22 +3245,21 @@
     "UCt7qqCkTFFRfKjXzwqUXq4g"
    ],
    "price": {
-    "date": "2026-12-24",
-    "close": 856.2,
-    "change_pct": -0.33,
+    "date": "2026-12-25",
+    "close": 858.6,
+    "change_pct": 0.28,
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 2093500,
-    "volume_ratio": 0.49,
-    "rsi14": 61.7,
+    "volume": 1866500,
+    "volume_ratio": 0.45,
+    "rsi14": 62.3,
     "rsi_zone": "中立",
-    "ma25": 832.44,
-    "ma75": 762.19,
+    "ma25": 834.54,
+    "ma75": 764.17,
     "trend": "上昇基調",
     "pos52": 94,
     "spark": [
-     728.8,
      728.8,
      733.2,
      738.4,
@@ -3299,14 +3298,15 @@
      828.6,
      838.0,
      859.0,
-     856.2
+     856.2,
+     858.6
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
     "market_open": false,
     "symbol": "9831.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-25T21:17:14.424377+00:00"
+    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
    }
   },
   {
@@ -3349,22 +3349,21 @@
     "UCt7qqCkTFFRfKjXzwqUXq4g"
    ],
    "price": {
-    "date": "2026-12-24",
-    "close": 4200.0,
-    "change_pct": 1.13,
+    "date": "2026-12-25",
+    "close": 4300.0,
+    "change_pct": 2.38,
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 560900,
-    "volume_ratio": 0.74,
-    "rsi14": 56.8,
+    "volume": 588500,
+    "volume_ratio": 0.78,
+    "rsi14": 61.3,
     "rsi_zone": "中立",
-    "ma25": 4085.4,
-    "ma75": 3725.04,
+    "ma25": 4095.44,
+    "ma75": 3739.04,
     "trend": "上昇基調",
-    "pos52": 95,
+    "pos52": 99,
     "spark": [
-     3500.0,
      3501.0,
      3544.0,
      3451.0,
@@ -3403,14 +3402,15 @@
      4304.0,
      4203.0,
      4153.0,
-     4200.0
+     4200.0,
+     4300.0
     ],
     "currency": "JPY",
     "exchange_name": "Tokyo",
     "market_open": false,
     "symbol": "3774.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-25T21:17:14.424377+00:00"
+    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
    }
   }
  ]
