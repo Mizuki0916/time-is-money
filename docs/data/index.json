@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T07:05:13.642738+09:00",
+ "generated_at": "2026-12-27T07:15:56.204263+09:00",
  "channels": [
   {
    "id": "UCsaeHha7ai_NNX8or8Jyb-g",
@@ -188,7 +188,7 @@
     "market_open": false,
     "symbol": "285A.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
+    "fetched_at": "2026-12-26T22:15:56.266484+00:00"
    }
   },
   {
@@ -355,7 +355,7 @@
     "market_open": false,
     "symbol": "4498.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
+    "fetched_at": "2026-12-26T22:15:56.266484+00:00"
    }
   },
   {
@@ -480,7 +480,7 @@
     "market_open": false,
     "symbol": "NVDA",
     "source": "yahoo",
-    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
+    "fetched_at": "2026-12-26T22:15:56.266484+00:00"
    }
   },
   {
@@ -585,7 +585,7 @@
     "market_open": false,
     "symbol": "7974.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
+    "fetched_at": "2026-12-26T22:15:56.266484+00:00"
    }
   },
   {
@@ -690,7 +690,7 @@
     "market_open": false,
     "symbol": "7270.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
+    "fetched_at": "2026-12-26T22:15:56.266484+00:00"
    }
   },
   {
@@ -795,7 +795,7 @@
     "market_open": false,
     "symbol": "5803.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
+    "fetched_at": "2026-12-26T22:15:56.266484+00:00"
    }
   },
   {
@@ -919,7 +919,7 @@
     "market_open": false,
     "symbol": "6857.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
+    "fetched_at": "2026-12-26T22:15:56.266484+00:00"
    }
   },
   {
@@ -1023,7 +1023,7 @@
     "market_open": false,
     "symbol": "8035.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
+    "fetched_at": "2026-12-26T22:15:56.266484+00:00"
    }
   },
   {
@@ -1148,7 +1148,7 @@
     "market_open": false,
     "symbol": "4588.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
+    "fetched_at": "2026-12-26T22:15:56.266484+00:00"
    }
   },
   {
@@ -1274,7 +1274,7 @@
     "market_open": false,
     "symbol": "9984.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
+    "fetched_at": "2026-12-26T22:15:56.266484+00:00"
    }
   },
   {
@@ -1400,7 +1400,7 @@
     "market_open": false,
     "symbol": "6324.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
+    "fetched_at": "2026-12-26T22:15:56.266484+00:00"
    }
   },
   {
@@ -1505,7 +1505,7 @@
     "market_open": false,
     "symbol": "6976.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
+    "fetched_at": "2026-12-26T22:15:56.266484+00:00"
    }
   },
   {
@@ -1820,7 +1820,7 @@
     "market_open": false,
     "symbol": "285A.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
+    "fetched_at": "2026-12-26T22:15:56.266484+00:00"
    }
   },
   {
@@ -1924,7 +1924,7 @@
     "market_open": false,
     "symbol": "4062.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
+    "fetched_at": "2026-12-26T22:15:56.266484+00:00"
    }
   },
   {
@@ -2029,7 +2029,7 @@
     "market_open": false,
     "symbol": "7201.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
+    "fetched_at": "2026-12-26T22:15:56.266484+00:00"
    }
   },
   {
@@ -2133,7 +2133,7 @@
     "market_open": false,
     "symbol": "6479.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
+    "fetched_at": "2026-12-26T22:15:56.266484+00:00"
    }
   },
   {
@@ -2238,7 +2238,7 @@
     "market_open": false,
     "symbol": "186A.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
+    "fetched_at": "2026-12-26T22:15:56.266484+00:00"
    }
   },
   {
@@ -2342,7 +2342,7 @@
     "market_open": false,
     "symbol": "ORCL",
     "source": "yahoo",
-    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
+    "fetched_at": "2026-12-26T22:15:56.266484+00:00"
    }
   },
   {
@@ -2446,7 +2446,7 @@
     "market_open": false,
     "symbol": "MU",
     "source": "yahoo",
-    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
+    "fetched_at": "2026-12-26T22:15:56.266484+00:00"
    }
   },
   {
@@ -2550,7 +2550,7 @@
     "market_open": false,
     "symbol": "3038.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
+    "fetched_at": "2026-12-26T22:15:56.266484+00:00"
    }
   },
   {
@@ -2655,7 +2655,7 @@
     "market_open": false,
     "symbol": "9831.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
+    "fetched_at": "2026-12-26T22:15:56.266484+00:00"
    }
   },
   {
@@ -2759,7 +2759,7 @@
     "market_open": false,
     "symbol": "3774.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-26T10:15:55.392532+00:00"
+    "fetched_at": "2026-12-26T22:15:56.266484+00:00"
    }
   }
  ]
