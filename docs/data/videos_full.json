@@ -1,6 +1,23 @@
 {
  "videos": [
   {
+   "video_id": "7Vf5HySpF5E",
+   "title": "12/27【日本株稼ぎ時や‼︎半導体株ついに買いか⁉】キオクシア急落で日経平均続落。バリュー株強いぞ‼ドル円１６１円、米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC反発",
+   "published": "2026-12-26T12:31:56+00:00",
+   "description": "「12か月20％オフ」のメンバークーポンの有効期限12/24-1/3まで。枚数制限あり\nMEDIABLEのVIP、プラチナが対象です。\n\n ※クーポンコード：2026last\n\n◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーー",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "no_transcript": true,
+   "skip_reason": "動画が非公開・削除・配信予定などで取得できません",
+   "attempts": 1,
+   "overview": "",
+   "market_view": "",
+   "market": "",
+   "picks": []
+  },
+  {
    "video_id": "iRXGP3u8RaE",
    "title": "12/26【日本株稼ぎ時や‼︎半導体株ついに買いか⁉】キオクシア急落で日経平均続落。バリュー株強いぞ‼ドル円１６１円、米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC反発",
    "published": "2026-12-26T03:00:00+00:00",
@@ -82,142 +99,6 @@
      ],
      "timestamp": "35:43",
      "confidence": "medium"
-    }
-   ]
-  },
-  {
-   "video_id": "m_K3oJEsJ-k",
-   "title": "12/25【日本株稼ぎ時や‼︎】半導体株投げ売りでキオクシア助からない⁉︎日経平均上昇でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイテク株上昇。仮想通貨BTC弱い",
-   "published": "2026-12-25T14:18:49+00:00",
-   "description": "「12か月20％オフ」のメンバークーポンの有効期限12/24-1/3まで。枚数制限あり\nMEDIABLEのVIP、プラチナが対象です。\n\n ※クーポンコード：2026last\n\n◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーー",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "no_transcript": false,
-   "skip_reason": "",
-   "overview": "動画では年末に向けた二極化相場について解説され、半導体株の押し目や需給悪化が続く一方でバリュー株や出遅れ株に資金が流入している現状が語られています。個別銘柄では、信用買い残が過去最高水準まで膨らみ需給が悪化しているキオクシアやデッドクロス形成が懸念されるサンリオに警戒を示す一方、理想的な移動平均線の並びから上昇トレンドを形成するU-NEXT HOLDINGSなどを例にテクニカル分析の重要性を解説しています。",
-   "market_view": "年末に向けて銘柄の二極化相場が進行しており、需給が悪化したハイテク・半導体株が下落する一方で条件の良い銘柄やバリュー株へ資金が流入しています。",
-   "market": "JP",
-   "picks": [
-    {
-     "name": "キオクシアホールディングス",
-     "name_en": "Kioxia Holdings Corporation",
-     "ticker": "285A",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "信用買い残高水準で需給悪化し続落懸念",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "5日移動平均線と25日移動平均線のデッドクロスが形成間近でチャート悪化中のため。(41字)",
-      "一般・制度合計の信用買い残が約6000万株まで膨らみ過去最高水準で需給が悪いため。(41字)"
-     ],
-     "timestamp": "02:59",
-     "confidence": "high"
-    },
-    {
-     "name": "LIXIL",
-     "name_en": "LIXIL Corporation",
-     "ticker": "5938",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "長期ボックス相場で配当狙いの放置向け",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "米国の金利高止まりがネックとなり長期間にわたってボックス相場が続いているため。(40字)",
-      "短期的な値幅取りではなく高い配当利回りを受け取りつつ超長期で放置する運用に向くため。(42字)"
-     ],
-     "timestamp": "11:22",
-     "confidence": "medium"
-    },
-    {
-     "name": "大阪ソーダ",
-     "name_en": "Osaka Soda Co., Ltd.",
-     "ticker": "4046",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "三角持ち合いの離れ待ちで様子見が妥当",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "50日移動平均線が切り下がっており断続的ゴールデンクロスの並びが不完全なため。(40字)",
-      "保ち合いの最終到着点に向けた三角持ち合いの上下どちらへの離れかを確認すべきため。(40字)"
-     ],
-     "timestamp": "15:56",
-     "confidence": "medium"
-    },
-    {
-     "name": "ニトリホールディングス",
-     "name_en": "Nitori Holdings Co., Ltd.",
-     "ticker": "9843",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "デッドクロス注意で中央線までの戻り観察",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "50日線と25日線のデッドクロス形成が近く一旦押し目を作る可能性があるため。(36字)",
-      "ボリンジャーバンド中央線付近までの戻りの動きを観察してから判断すべきため。(37字)"
-     ],
-     "timestamp": "30:59",
-     "confidence": "medium"
-    },
-    {
-     "name": "日産化学",
-     "name_en": "Nissan Chemical Corporation",
-     "ticker": "4021",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "上方の断続的デッドクロス警戒で静観",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "75日線と200日線のデッドクロスが近く上値の重い展開が懸念されるチャートなため。(40字)",
-      "ダイバージエンスの発生やRSI上抜けなど明確な底打ちシグナルを待つべきため。(37字)"
-     ],
-     "timestamp": "41:03",
-     "confidence": "medium"
-    },
-    {
-     "name": "U-NEXT HOLDINGS",
-     "name_en": "U-NEXT HOLDINGS Co., Ltd.",
-     "ticker": "9418",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "理想的なチャートパターンでバンドウォーク中",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "RSIの逆ダイバージエンス出現後にMACDがゴールデンクロスした好形状なため。(40字)",
-      "200日線の上に各移動平均線が順序良く並ぶ理想的な上昇トレンドを形成したため。(40字)"
-     ],
-     "timestamp": "46:12",
-     "confidence": "high"
-    },
-    {
-     "name": "サンリオ",
-     "name_en": "Sanrio Company, Ltd.",
-     "ticker": "8136",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "50日線と200日線のDC懸念と決算警戒",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "50日移動平均線と200日移動平均線のデッドクロスが入りそうな悪い形状なため。(40字)",
-      "信用倍率が10倍を超えて需給が悪く前回の決算通過後と同様の急落警戒が強いため。(40字)"
-     ],
-     "timestamp": "1:00:14",
-     "confidence": "high"
     }
    ]
   },
