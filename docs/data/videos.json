@@ -1,6 +1,52 @@
 {
- "generated_at": "2026-12-27T18:08:13.545281+09:00",
+ "generated_at": "2026-12-27T19:07:00.990204+09:00",
  "videos": [
+  {
+   "video_id": "hm9I-6e0DbI",
+   "title": "損出しするべき？キオクシア・ソフトバンクグループ・フジクラ・太陽誘電・イビデンなど　株式テクニカルチャート分析",
+   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
+   "channel_name": "トレーダーTOMO",
+   "channel_short": "TOMO",
+   "slot": 2,
+   "published": "2026-12-27T09:00:09+00:00",
+   "overview": "年末の損益通算・損出し確定売りを考慮し、出来高上位銘柄の信用需給とテクニカルチャートを分析する動画です。キオクシア、フジクラ、イビデン、太陽誘電は高値での買い残シコリや出来高減少から短期的上昇が厳しく、損出しの好対象と評価されています。一方、ソフトバンクグループは空売り残高の存在や取得単価の近さから、他銘柄に比べ上値抜けの可能性が示唆されています。",
+   "market_view": "全体相場の回復や地合いの戻りが伴わなければ、信用需給が悪化している銘柄の自律的な上昇は難しいとみられています。",
+   "market": "JP",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "キオクシア",
+     "ticker": "285A",
+     "stance": "bearish",
+     "timestamp": "00:33"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "ticker": "9984",
+     "stance": "neutral",
+     "timestamp": "06:59"
+    },
+    {
+     "name": "フジクラ",
+     "ticker": "5803",
+     "stance": "bearish",
+     "timestamp": "10:09"
+    },
+    {
+     "name": "イビデン",
+     "ticker": "4062",
+     "stance": "bearish",
+     "timestamp": "13:25"
+    },
+    {
+     "name": "太陽誘電",
+     "ticker": "6976",
+     "stance": "bearish",
+     "timestamp": "15:43"
+    }
+   ]
+  },
   {
    "video_id": "JZ1WwklHFKc",
    "title": "年末年始相場に備えて！　まったり雑談分析LIVE　12/27　１１時頃～",
@@ -62,100 +108,6 @@
      "ticker": "6701",
      "stance": "bullish",
      "timestamp": "1:19:35"
-    }
-   ]
-  },
-  {
-   "video_id": "M2tzhDmwZGg",
-   "title": "年末相場突入！明日狙う注目のテーマ株（レアアース関連株　PQC関連株　フィジカルAI関連株　IPO株　サイバーセキュリティ関連株など）株式テクニカルチャート分析",
-   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-   "channel_name": "トレーダーTOMO",
-   "channel_short": "TOMO",
-   "slot": 2,
-   "published": "2026-12-26T23:00:20+00:00",
-   "overview": "年末相場における注目テーマ株のテクニカル分析が解説された動画です。AIや半導体の大型銘柄ではなく、個人の資金が集まりやすいサイバーセキュリティ(PQC関連含む)、レアアース、フィジカルAI、IPO銘柄などの注目テーマを中心に、チャート形状や需給関係、支持線に基づく売買戦略が具体的に語られています。",
-   "market_view": "米国株はクリスマス休暇で出来高減少傾向にあり、年末相場全体として出来高は減少傾向。大型株よりもテーマ性のある銘柄に資金が流れる見込み。",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "ユービキタスAI",
-     "ticker": "3958",
-     "stance": "bullish",
-     "timestamp": "01:54"
-    },
-    {
-     "name": "サイバートラスト",
-     "ticker": "4498",
-     "stance": "neutral",
-     "timestamp": "03:32"
-    },
-    {
-     "name": "セキュアヴェイル",
-     "ticker": "3042",
-     "stance": "bullish",
-     "timestamp": "04:37"
-    },
-    {
-     "name": "ELEMENTS",
-     "ticker": "5246",
-     "stance": "neutral",
-     "timestamp": "05:14"
-    },
-    {
-     "name": "トレンドマイクロ",
-     "ticker": "4704",
-     "stance": "bullish",
-     "timestamp": "06:46"
-    },
-    {
-     "name": "東邦亜鉛",
-     "ticker": "6330",
-     "stance": "neutral",
-     "timestamp": "07:33"
-    },
-    {
-     "name": "岡本硝子",
-     "ticker": "7746",
-     "stance": "bullish",
-     "timestamp": "08:44"
-    },
-    {
-     "name": "第一稀元素化学工業",
-     "ticker": "4082",
-     "stance": "bullish",
-     "timestamp": "09:47"
-    },
-    {
-     "name": "双日",
-     "ticker": "2768",
-     "stance": "bullish",
-     "timestamp": "10:13"
-    },
-    {
-     "name": "ハーモニック・ドライブ・システムズ",
-     "ticker": "6324",
-     "stance": "neutral",
-     "timestamp": "10:50"
-    },
-    {
-     "name": "非上場パートナーズ",
-     "ticker": "657A",
-     "stance": "bullish",
-     "timestamp": "11:55"
-    },
-    {
-     "name": "M&Aロイヤルホールディングス",
-     "ticker": "669A",
-     "stance": "neutral",
-     "timestamp": "12:59"
-    },
-    {
-     "name": "任天堂",
-     "ticker": "7974",
-     "stance": "bullish",
-     "timestamp": "13:53"
     }
    ]
   },
