@@ -283,6 +283,23 @@
    ]
   },
   {
+   "video_id": "JZ1WwklHFKc",
+   "title": "年末年始相場に備えて！　まったり雑談分析LIVE　12/27　１１時頃～",
+   "published": "2026-12-27T01:45:56+00:00",
+   "description": "🔽「株オンラインサロン」新規メンバー募集中\n→　https://yoor.jp/door/tradertomo\n\n※ 参加プラン別のサービス内容はこちらの動画で解説しています。\n→https://youtu.be/LtXywHzgOHs?si=G3UipVQW0JsWkv5t\n\n株好きが集まる楽しいサロンを目指してます♪\n初心者歓迎です～ご参加お待ちしています！",
+   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
+   "channel_name": "トレーダーTOMO",
+   "channel_short": "TOMO",
+   "slot": 2,
+   "no_transcript": true,
+   "skip_reason": "動画が非公開・削除・配信予定などで取得できません",
+   "attempts": 1,
+   "overview": "",
+   "market_view": "",
+   "market": "",
+   "picks": []
+  },
+  {
    "video_id": "M2tzhDmwZGg",
    "title": "年末相場突入！明日狙う注目のテーマ株（レアアース関連株　PQC関連株　フィジカルAI関連株　IPO株　サイバーセキュリティ関連株など）株式テクニカルチャート分析",
    "published": "2026-12-26T23:00:20+00:00",
@@ -515,142 +532,6 @@
       "9500円ライン付近でエネルギーを蓄積しており、ここからの上放れで上値追いが加速する可能性があるため。"
      ],
      "timestamp": "13:53",
-     "confidence": "medium"
-    }
-   ]
-  },
-  {
-   "video_id": "iuLYqgVq7ew",
-   "title": "PQC・サイバーセキュリティ・レアアース関連が活況！株式テクニカルチャート分析",
-   "published": "2026-12-25T07:19:19+00:00",
-   "description": "🔽日本株オンラインサロン（現在募集停止中）\nエンジョイプランはいつでも初月無料★\n→　https://yoor.jp/door/tradertomo\n\n※ 参加プラン別のサービス内容はこちらの動画で解説しています。\n→https://youtu.be/AGZetFvA-Xk?si=Qy_ctky7kW1QSOHX\n\n株好きが集まる楽しいサロンを目指してます♪\n初心者歓迎です～ご参加お待ちしています！\n\n🔽７つの参加特典\n\n参加特典1 しこり玉　基礎編\n\n参加特典2 重要ローソク足パターン\n\n参加特典3 超重要チャートパターン\n\n参加特典4 期待値プラスでも破産する理由（資金管理の重要性）\n\n参加特典5 デイトレ・スイング銘柄の判断基準\n\n参加特典6 長期保有銘柄紹介（26年11月更新）\n\n参加特典7 ゼロから知る日本の半導体セクター\n\n\n🔽サブチャンネルもやってます＾＾\nhttps://w",
-   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-   "channel_name": "トレーダーTOMO",
-   "channel_short": "TOMO",
-   "slot": 2,
-   "no_transcript": false,
-   "skip_reason": "",
-   "overview": "米国による対中AI半導体規制へのトランプ大統領の署名方針を受け、中国の対抗措置を見越したレアアース関連銘柄が活況を呈しています。また、マイナーポータル不正アクセス報道を受けてPQC(耐量子計算機暗号)関連などのサイバーセキュリティ銘柄へ資金が集まりました。メインのAI半導体株が重い中、日替わりでサブテーマが買われる展開が続いており、出来高や需給に応じた個別銘柄の選別が解説されています。",
-   "market_view": "日経平均は前日比370円安と下落し、海外投資家の休暇も重なって出来高は減少傾向です。主力銘柄からレアアースやセキュリティといったサブテーマへ資金が循環しています。",
-   "market": "JP",
-   "picks": [
-    {
-     "name": "キオクシアホールディングス",
-     "name_en": "Kioxia Holdings Corporation",
-     "ticker": "285A",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "三角持ち合いだがメイン外れ放置",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "日足ベースでは三角持ち合いの位置にあるが海外勢の休みなどで出来高が1兆株を割り状況に変化なし。",
-      "メインテーマから外れて板状況も引き続き弱い状況が続いているため基本的には様子見放置のスタンス。"
-     ],
-     "timestamp": "04:33",
-     "confidence": "high"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "name_en": "SoftBank Group Corp.",
-     "ticker": "9984",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "IPO一部凍結報道も押し戻し狙い目",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "米子会社SBエナジーのIPO一部凍結報道で一時急落も全体資産から見れば小さく午後にかけて持ち直す展開。",
-      "現状は空売り勢が捕まっている状況でニュートラルだが4500円上のしこりを消化できれば狙える位置。"
-     ],
-     "timestamp": "05:25",
-     "confidence": "high"
-    },
-    {
-     "name": "ハーモニック・ドライブ・システムズ",
-     "name_en": "Harmonic Drive Systems Inc.",
-     "ticker": "6324",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "急落でテーマ終焉感も6500円以上なら",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "大口売りで一気に急落しフィジカルAIテーマは一旦終焉の形だが下ヒゲもつきショートカバーが入る可能性。",
-      "6500円の上であれば触っても良いが上値にしこりが残るためセクター全体の資金流入を見極める必要がある。"
-     ],
-     "timestamp": "06:27",
-     "confidence": "high"
-    },
-    {
-     "name": "太陽誘電",
-     "name_en": "Taiyo Yuden Co., Ltd.",
-     "ticker": "6976",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "連続陰線で上値重くロング見送り",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "5本連続陰線で出来高も1000万株を下回って減少しており直近で上値を掴んでいる信用買いが残存。",
-      "出来高が戻るまでは慎重なトレードが必要であり無闇にロングで攻めるのは避けるべき展開が続く。"
-     ],
-     "timestamp": "07:50",
-     "confidence": "high"
-    },
-    {
-     "name": "東洋エンジニアリング",
-     "name_en": "Toyo Engineering Corporation",
-     "ticker": "6330",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "レアアース対抗策のニュース注視",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "ギャップアップ後の信用買い消化が進み大きな出来高を伴って2日連続陽線で9月高値の売りをこなす展開。",
-      "中国によるレアアース規制関連ニュースが飛び込めばギャップアップで上抜けていく可能性があり引き続き注目。"
-     ],
-     "timestamp": "08:37",
-     "confidence": "high"
-    },
-    {
-     "name": "サイバートラスト",
-     "name_en": "Cybertrust Japan Co., Ltd.",
-     "ticker": "4498",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "新高値更新でしこりなく上値狙い",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "PQC関連テーマに乗って大引けにかけて買われストップ高となり新高値圏へ抜ける非常に強い足型。",
-      "捕まっている投資家がおらず上値にしこりがないため週明けもギャップアップを含め上値を狙っていける形。"
-     ],
-     "timestamp": "09:59",
-     "confidence": "high"
-    },
-    {
-     "name": "第一稀元素化学工業",
-     "name_en": "Daiichi Kigenso Kagaku Kogyo Co., Ltd.",
-     "ticker": "4082",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "レアアース関連で2000円突破注視",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "レアアース関連として10%高と大きく上昇しておりチャートの足型が非常に良好な展開となっている。",
-      "1950円の上の水準から2000円の大台を上抜けることができるかが週明けの勝負どころとなる。"
-     ],
-     "timestamp": "11:03",
      "confidence": "medium"
     }
    ]

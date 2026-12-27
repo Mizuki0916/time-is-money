@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T10:16:05.745792+09:00",
+ "generated_at": "2026-12-27T11:05:18.036162+09:00",
  "channels": [
   {
    "id": "UCsaeHha7ai_NNX8or8Jyb-g",
@@ -15,7 +15,7 @@
    "short": "TOMO",
    "slot": 2,
    "video_count": 2,
-   "latest": "2026-12-26T23:00:20+00:00"
+   "latest": "2026-12-27T01:45:56+00:00"
   },
   {
    "id": "UCK9Pl6bbWqMC_x7IDca2tIg",
@@ -35,162 +35,14 @@
   }
  ],
  "stats": {
-  "stocks": 28,
-  "videos": 7,
-  "videos_this_week": 5,
+  "stocks": 26,
+  "videos": 6,
+  "videos_this_week": 4,
   "bullish_lead": 13,
   "split": 0,
-  "skipped": 1
+  "skipped": 2
  },
  "stocks": [
-  {
-   "key": "JP:285A",
-   "name": "キオクシアホールディングス",
-   "name_en": "Kioxia Holdings Corporation",
-   "ticker": "285A",
-   "market": "JP",
-   "mentions": [
-    {
-     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-     "channel_name": "Sho's投資情報局",
-     "channel_short": "Sho",
-     "slot": 3,
-     "video_id": "iRXGP3u8RaE",
-     "video_title": "12/26【日本株稼ぎ時や‼︎半導体株ついに買いか⁉】キオクシア急落で日経平均続落。バリュー株強いぞ‼ドル円１６１円、米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC反発",
-     "published": "2026-12-26T03:00:00+00:00",
-     "stance": "bearish",
-     "stance_note": "受給悪化とデッドクロスで下落傾向",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "200日移動平均線と主要移動平均線がデッドクロスを形成し下落トレンドが継続",
-      "過去最高水準の信用買い残を抱えており需給の悪化が戻りを抑制している"
-     ],
-     "timestamp": "35:25",
-     "seconds": 2125,
-     "confidence": "high"
-    },
-    {
-     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-     "channel_name": "Trader's Lab",
-     "channel_short": "TL",
-     "slot": 1,
-     "video_id": "FrdZg5q8oeU",
-     "video_title": "【日経平均】不穏な雰囲気漂う 個別はサイバーセキュリティが熱い！ オンコリスバイオは恐怖の下げ！   サンディスク・キオクシア・アドバンテスト東京エレクトロン・オンコリスバイオ・サイバートラスト",
-     "published": "2026-12-25T10:43:39+00:00",
-     "stance": "bearish",
-     "stance_note": "25日線下回りモメンタム悪化",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "25日移動平均線を割り込んでおりレジスタンスとしての圧力が強まっている。サンディスクの動き等を見ても上に向かう形状ではなく時間経過で悪化が懸念される。"
-     ],
-     "timestamp": "20:55",
-     "seconds": 1255,
-     "confidence": "high"
-    },
-    {
-     "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-     "channel_name": "トレーダーTOMO",
-     "channel_short": "TOMO",
-     "slot": 2,
-     "video_id": "iuLYqgVq7ew",
-     "video_title": "PQC・サイバーセキュリティ・レアアース関連が活況！株式テクニカルチャート分析",
-     "published": "2026-12-25T07:19:19+00:00",
-     "stance": "neutral",
-     "stance_note": "三角持ち合いだがメイン外れ放置",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "日足ベースでは三角持ち合いの位置にあるが海外勢の休みなどで出来高が1兆株を割り状況に変化なし。",
-      "メインテーマから外れて板状況も引き続き弱い状況が続いているため基本的には様子見放置のスタンス。"
-     ],
-     "timestamp": "04:33",
-     "seconds": 273,
-     "confidence": "high"
-    }
-   ],
-   "consensus": {
-    "bullish": 0,
-    "bearish": 2,
-    "neutral": 1
-   },
-   "voices": 3,
-   "split": false,
-   "last_mentioned": "2026-12-26T03:00:00+00:00",
-   "channel_ids": [
-    "UCK9Pl6bbWqMC_x7IDca2tIg",
-    "UCdQdRRLoajrt-5TEaAxslxA",
-    "UCsaeHha7ai_NNX8or8Jyb-g"
-   ],
-   "price": {
-    "date": "2026-12-25",
-    "close": 8847.0,
-    "change_pct": -0.82,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
-    "volume": 92076600,
-    "volume_ratio": 0.64,
-    "rsi14": 43.6,
-    "rsi_zone": "中立",
-    "ma25": 9036.24,
-    "ma75": 12699.56,
-    "trend": "下降基調",
-    "pos52": 16,
-    "spark": [
-     14505.0,
-     13470.0,
-     11345.0,
-     10735.0,
-     9324.0,
-     8511.0,
-     8302.0,
-     9068.0,
-     9571.0,
-     9300.0,
-     9091.0,
-     8392.0,
-     7966.0,
-     8025.0,
-     8271.0,
-     7307.0,
-     8034.0,
-     6895.0,
-     7762.0,
-     8450.0,
-     9496.0,
-     9480.0,
-     9644.0,
-     10370.0,
-     9743.0,
-     10140.0,
-     9942.0,
-     9377.0,
-     9526.0,
-     8750.0,
-     8820.0,
-     8702.0,
-     8752.0,
-     9690.0,
-     9623.0,
-     9296.0,
-     9150.0,
-     9190.0,
-     8920.0,
-     8847.0
-    ],
-    "currency": "JPY",
-    "exchange_name": "Tokyo",
-    "market_open": false,
-    "symbol": "285A.T",
-    "source": "yahoo",
-    "fetched_at": "2026-12-26T22:15:56.266484+00:00"
-   }
-  },
   {
    "key": "JP:4498",
    "name": "サイバートラスト",
@@ -237,27 +89,6 @@
      ],
      "timestamp": "25:13",
      "seconds": 1513,
-     "confidence": "high"
-    },
-    {
-     "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-     "channel_name": "トレーダーTOMO",
-     "channel_short": "TOMO",
-     "slot": 2,
-     "video_id": "iuLYqgVq7ew",
-     "video_title": "PQC・サイバーセキュリティ・レアアース関連が活況！株式テクニカルチャート分析",
-     "published": "2026-12-25T07:19:19+00:00",
-     "stance": "bullish",
-     "stance_note": "新高値更新でしこりなく上値狙い",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "PQC関連テーマに乗って大引けにかけて買われストップ高となり新高値圏へ抜ける非常に強い足型。",
-      "捕まっている投資家がおらず上値にしこりがないため週明けもギャップアップを含め上値を狙っていける形。"
-     ],
-     "timestamp": "09:59",
-     "seconds": 599,
      "confidence": "high"
     },
     {
@@ -482,6 +313,132 @@
     "exchange_name": "Tokyo",
     "market_open": false,
     "symbol": "7974.T",
+    "source": "yahoo",
+    "fetched_at": "2026-12-26T22:15:56.266484+00:00"
+   }
+  },
+  {
+   "key": "JP:285A",
+   "name": "キオクシアホールディングス",
+   "name_en": "Kioxia Holdings Corporation",
+   "ticker": "285A",
+   "market": "JP",
+   "mentions": [
+    {
+     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+     "channel_name": "Sho's投資情報局",
+     "channel_short": "Sho",
+     "slot": 3,
+     "video_id": "iRXGP3u8RaE",
+     "video_title": "12/26【日本株稼ぎ時や‼︎半導体株ついに買いか⁉】キオクシア急落で日経平均続落。バリュー株強いぞ‼ドル円１６１円、米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC反発",
+     "published": "2026-12-26T03:00:00+00:00",
+     "stance": "bearish",
+     "stance_note": "受給悪化とデッドクロスで下落傾向",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "200日移動平均線と主要移動平均線がデッドクロスを形成し下落トレンドが継続",
+      "過去最高水準の信用買い残を抱えており需給の悪化が戻りを抑制している"
+     ],
+     "timestamp": "35:25",
+     "seconds": 2125,
+     "confidence": "high"
+    },
+    {
+     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
+     "channel_name": "Trader's Lab",
+     "channel_short": "TL",
+     "slot": 1,
+     "video_id": "FrdZg5q8oeU",
+     "video_title": "【日経平均】不穏な雰囲気漂う 個別はサイバーセキュリティが熱い！ オンコリスバイオは恐怖の下げ！   サンディスク・キオクシア・アドバンテスト東京エレクトロン・オンコリスバイオ・サイバートラスト",
+     "published": "2026-12-25T10:43:39+00:00",
+     "stance": "bearish",
+     "stance_note": "25日線下回りモメンタム悪化",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "25日移動平均線を割り込んでおりレジスタンスとしての圧力が強まっている。サンディスクの動き等を見ても上に向かう形状ではなく時間経過で悪化が懸念される。"
+     ],
+     "timestamp": "20:55",
+     "seconds": 1255,
+     "confidence": "high"
+    }
+   ],
+   "consensus": {
+    "bullish": 0,
+    "bearish": 2,
+    "neutral": 0
+   },
+   "voices": 2,
+   "split": false,
+   "last_mentioned": "2026-12-26T03:00:00+00:00",
+   "channel_ids": [
+    "UCK9Pl6bbWqMC_x7IDca2tIg",
+    "UCsaeHha7ai_NNX8or8Jyb-g"
+   ],
+   "price": {
+    "date": "2026-12-25",
+    "close": 8847.0,
+    "change_pct": -0.82,
+    "live": null,
+    "live_change_pct": null,
+    "live_time": null,
+    "volume": 92076600,
+    "volume_ratio": 0.64,
+    "rsi14": 43.6,
+    "rsi_zone": "中立",
+    "ma25": 9036.24,
+    "ma75": 12699.56,
+    "trend": "下降基調",
+    "pos52": 16,
+    "spark": [
+     14505.0,
+     13470.0,
+     11345.0,
+     10735.0,
+     9324.0,
+     8511.0,
+     8302.0,
+     9068.0,
+     9571.0,
+     9300.0,
+     9091.0,
+     8392.0,
+     7966.0,
+     8025.0,
+     8271.0,
+     7307.0,
+     8034.0,
+     6895.0,
+     7762.0,
+     8450.0,
+     9496.0,
+     9480.0,
+     9644.0,
+     10370.0,
+     9743.0,
+     10140.0,
+     9942.0,
+     9377.0,
+     9526.0,
+     8750.0,
+     8820.0,
+     8702.0,
+     8752.0,
+     9690.0,
+     9623.0,
+     9296.0,
+     9150.0,
+     9190.0,
+     8920.0,
+     8847.0
+    ],
+    "currency": "JPY",
+    "exchange_name": "Tokyo",
+    "market_open": false,
+    "symbol": "285A.T",
     "source": "yahoo",
     "fetched_at": "2026-12-26T22:15:56.266484+00:00"
    }
@@ -1058,27 +1015,6 @@
      "timestamp": "07:33",
      "seconds": 453,
      "confidence": "high"
-    },
-    {
-     "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-     "channel_name": "トレーダーTOMO",
-     "channel_short": "TOMO",
-     "slot": 2,
-     "video_id": "iuLYqgVq7ew",
-     "video_title": "PQC・サイバーセキュリティ・レアアース関連が活況！株式テクニカルチャート分析",
-     "published": "2026-12-25T07:19:19+00:00",
-     "stance": "bullish",
-     "stance_note": "レアアース対抗策のニュース注視",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "ギャップアップ後の信用買い消化が進み大きな出来高を伴って2日連続陽線で9月高値の売りをこなす展開。",
-      "中国によるレアアース規制関連ニュースが飛び込めばギャップアップで上抜けていく可能性があり引き続き注目。"
-     ],
-     "timestamp": "08:37",
-     "seconds": 517,
-     "confidence": "high"
     }
    ],
    "consensus": {
@@ -1154,7 +1090,7 @@
     "market_open": false,
     "symbol": "6330.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-26T13:16:09.246667+00:00"
+    "fetched_at": "2026-12-27T02:05:18.098745+00:00"
    }
   },
   {
@@ -1288,27 +1224,6 @@
      "timestamp": "09:47",
      "seconds": 587,
      "confidence": "medium"
-    },
-    {
-     "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-     "channel_name": "トレーダーTOMO",
-     "channel_short": "TOMO",
-     "slot": 2,
-     "video_id": "iuLYqgVq7ew",
-     "video_title": "PQC・サイバーセキュリティ・レアアース関連が活況！株式テクニカルチャート分析",
-     "published": "2026-12-25T07:19:19+00:00",
-     "stance": "bullish",
-     "stance_note": "レアアース関連で2000円突破注視",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "レアアース関連として10%高と大きく上昇しておりチャートの足型が非常に良好な展開となっている。",
-      "1950円の上の水準から2000円の大台を上抜けることができるかが週明けの勝負どころとなる。"
-     ],
-     "timestamp": "11:03",
-     "seconds": 663,
-     "confidence": "medium"
     }
    ],
    "consensus": {
@@ -1384,7 +1299,7 @@
     "market_open": false,
     "symbol": "4082.T",
     "source": "yahoo",
-    "fetched_at": "2026-12-26T13:16:09.246667+00:00"
+    "fetched_at": "2026-12-27T02:05:18.098745+00:00"
    }
   },
   {
@@ -1519,27 +1434,6 @@
      "timestamp": "10:50",
      "seconds": 650,
      "confidence": "medium"
-    },
-    {
-     "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-     "channel_name": "トレーダーTOMO",
-     "channel_short": "TOMO",
-     "slot": 2,
-     "video_id": "iuLYqgVq7ew",
-     "video_title": "PQC・サイバーセキュリティ・レアアース関連が活況！株式テクニカルチャート分析",
-     "published": "2026-12-25T07:19:19+00:00",
-     "stance": "neutral",
-     "stance_note": "急落でテーマ終焉感も6500円以上なら",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "大口売りで一気に急落しフィジカルAIテーマは一旦終焉の形だが下ヒゲもつきショートカバーが入る可能性。",
-      "6500円の上であれば触っても良いが上値にしこりが残るためセクター全体の資金流入を見極める必要がある。"
-     ],
-     "timestamp": "06:27",
-     "seconds": 387,
-     "confidence": "high"
     }
    ],
    "consensus": {
@@ -2349,216 +2243,6 @@
     "exchange_name": "Tokyo",
     "market_open": false,
     "symbol": "4588.T",
-    "source": "yahoo",
-    "fetched_at": "2026-12-26T22:15:56.266484+00:00"
-   }
-  },
-  {
-   "key": "JP:9984",
-   "name": "ソフトバンクグループ",
-   "name_en": "SoftBank Group Corp.",
-   "ticker": "9984",
-   "market": "JP",
-   "mentions": [
-    {
-     "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-     "channel_name": "トレーダーTOMO",
-     "channel_short": "TOMO",
-     "slot": 2,
-     "video_id": "iuLYqgVq7ew",
-     "video_title": "PQC・サイバーセキュリティ・レアアース関連が活況！株式テクニカルチャート分析",
-     "published": "2026-12-25T07:19:19+00:00",
-     "stance": "neutral",
-     "stance_note": "IPO一部凍結報道も押し戻し狙い目",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "米子会社SBエナジーのIPO一部凍結報道で一時急落も全体資産から見れば小さく午後にかけて持ち直す展開。",
-      "現状は空売り勢が捕まっている状況でニュートラルだが4500円上のしこりを消化できれば狙える位置。"
-     ],
-     "timestamp": "05:25",
-     "seconds": 325,
-     "confidence": "high"
-    }
-   ],
-   "consensus": {
-    "bullish": 0,
-    "bearish": 0,
-    "neutral": 1
-   },
-   "voices": 1,
-   "split": false,
-   "last_mentioned": "2026-12-25T07:19:19+00:00",
-   "channel_ids": [
-    "UCdQdRRLoajrt-5TEaAxslxA"
-   ],
-   "price": {
-    "date": "2026-12-25",
-    "close": 4439.0,
-    "change_pct": -1.73,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
-    "volume": 73494900,
-    "volume_ratio": 0.76,
-    "rsi14": 63.3,
-    "rsi_zone": "中立",
-    "ma25": 3556.4,
-    "ma75": 4632.32,
-    "trend": "戻り歩調",
-    "pos52": 29,
-    "spark": [
-     4765.0,
-     4481.0,
-     4410.0,
-     4269.0,
-     3980.0,
-     3549.0,
-     3400.0,
-     3872.0,
-     3855.0,
-     3738.0,
-     3547.0,
-     3416.0,
-     3281.0,
-     3383.0,
-     3537.0,
-     3025.0,
-     3166.0,
-     2696.5,
-     2894.0,
-     2984.5,
-     3089.0,
-     3235.0,
-     3135.0,
-     3409.0,
-     3169.0,
-     3127.0,
-     3362.0,
-     3300.0,
-     3458.0,
-     3318.0,
-     3512.0,
-     3512.0,
-     3766.0,
-     4189.0,
-     4229.0,
-     4520.0,
-     4429.0,
-     4429.0,
-     4517.0,
-     4439.0
-    ],
-    "currency": "JPY",
-    "exchange_name": "Tokyo",
-    "market_open": false,
-    "symbol": "9984.T",
-    "source": "yahoo",
-    "fetched_at": "2026-12-26T22:15:56.266484+00:00"
-   }
-  },
-  {
-   "key": "JP:6976",
-   "name": "太陽誘電",
-   "name_en": "Taiyo Yuden Co., Ltd.",
-   "ticker": "6976",
-   "market": "JP",
-   "mentions": [
-    {
-     "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-     "channel_name": "トレーダーTOMO",
-     "channel_short": "TOMO",
-     "slot": 2,
-     "video_id": "iuLYqgVq7ew",
-     "video_title": "PQC・サイバーセキュリティ・レアアース関連が活況！株式テクニカルチャート分析",
-     "published": "2026-12-25T07:19:19+00:00",
-     "stance": "bearish",
-     "stance_note": "連続陰線で上値重くロング見送り",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "5本連続陰線で出来高も1000万株を下回って減少しており直近で上値を掴んでいる信用買いが残存。",
-      "出来高が戻るまでは慎重なトレードが必要であり無闇にロングで攻めるのは避けるべき展開が続く。"
-     ],
-     "timestamp": "07:50",
-     "seconds": 470,
-     "confidence": "high"
-    }
-   ],
-   "consensus": {
-    "bullish": 0,
-    "bearish": 1,
-    "neutral": 0
-   },
-   "voices": 1,
-   "split": false,
-   "last_mentioned": "2026-12-25T07:19:19+00:00",
-   "channel_ids": [
-    "UCdQdRRLoajrt-5TEaAxslxA"
-   ],
-   "price": {
-    "date": "2026-12-25",
-    "close": 7421.0,
-    "change_pct": -2.45,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
-    "volume": 9548300,
-    "volume_ratio": 0.5,
-    "rsi14": 48.8,
-    "rsi_zone": "中立",
-    "ma25": 7282.12,
-    "ma75": 8340.76,
-    "trend": "戻り歩調",
-    "pos52": 22,
-    "spark": [
-     9231.0,
-     8553.0,
-     8300.0,
-     7610.0,
-     6580.0,
-     6674.0,
-     6651.0,
-     6966.0,
-     7476.0,
-     7151.0,
-     7095.0,
-     6386.0,
-     6242.0,
-     6458.0,
-     6755.0,
-     6187.0,
-     6874.0,
-     5874.0,
-     6130.0,
-     6659.0,
-     7193.0,
-     7391.0,
-     7590.0,
-     8073.0,
-     7506.0,
-     7375.0,
-     7622.0,
-     7488.0,
-     7521.0,
-     7070.0,
-     7204.0,
-     7206.0,
-     7332.0,
-     7821.0,
-     7932.0,
-     7825.0,
-     7653.0,
-     7499.0,
-     7607.0,
-     7421.0
-    ],
-    "currency": "JPY",
-    "exchange_name": "Tokyo",
-    "market_open": false,
-    "symbol": "6976.T",
     "source": "yahoo",
     "fetched_at": "2026-12-26T22:15:56.266484+00:00"
    }

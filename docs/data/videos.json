@@ -1,6 +1,21 @@
 {
- "generated_at": "2026-12-27T10:16:24.255937+09:00",
+ "generated_at": "2026-12-27T11:05:21.657178+09:00",
  "videos": [
+  {
+   "video_id": "JZ1WwklHFKc",
+   "title": "年末年始相場に備えて！　まったり雑談分析LIVE　12/27　１１時頃～",
+   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
+   "channel_name": "トレーダーTOMO",
+   "channel_short": "TOMO",
+   "slot": 2,
+   "published": "2026-12-27T01:45:56+00:00",
+   "overview": "",
+   "market_view": "",
+   "market": "",
+   "no_transcript": true,
+   "skip_reason": "動画が非公開・削除・配信予定などで取得できません",
+   "picks": []
+  },
   {
    "video_id": "M2tzhDmwZGg",
    "title": "年末相場突入！明日狙う注目のテーマ株（レアアース関連株　PQC関連株　フィジカルAI関連株　IPO株　サイバーセキュリティ関連株など）株式テクニカルチャート分析",
@@ -193,64 +208,6 @@
      "ticker": "4588",
      "stance": "bearish",
      "timestamp": "27:38"
-    }
-   ]
-  },
-  {
-   "video_id": "iuLYqgVq7ew",
-   "title": "PQC・サイバーセキュリティ・レアアース関連が活況！株式テクニカルチャート分析",
-   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-   "channel_name": "トレーダーTOMO",
-   "channel_short": "TOMO",
-   "slot": 2,
-   "published": "2026-12-25T07:19:19+00:00",
-   "overview": "米国による対中AI半導体規制へのトランプ大統領の署名方針を受け、中国の対抗措置を見越したレアアース関連銘柄が活況を呈しています。また、マイナーポータル不正アクセス報道を受けてPQC(耐量子計算機暗号)関連などのサイバーセキュリティ銘柄へ資金が集まりました。メインのAI半導体株が重い中、日替わりでサブテーマが買われる展開が続いており、出来高や需給に応じた個別銘柄の選別が解説されています。",
-   "market_view": "日経平均は前日比370円安と下落し、海外投資家の休暇も重なって出来高は減少傾向です。主力銘柄からレアアースやセキュリティといったサブテーマへ資金が循環しています。",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "キオクシアホールディングス",
-     "ticker": "285A",
-     "stance": "neutral",
-     "timestamp": "04:33"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "ticker": "9984",
-     "stance": "neutral",
-     "timestamp": "05:25"
-    },
-    {
-     "name": "ハーモニック・ドライブ・システムズ",
-     "ticker": "6324",
-     "stance": "neutral",
-     "timestamp": "06:27"
-    },
-    {
-     "name": "太陽誘電",
-     "ticker": "6976",
-     "stance": "bearish",
-     "timestamp": "07:50"
-    },
-    {
-     "name": "東洋エンジニアリング",
-     "ticker": "6330",
-     "stance": "bullish",
-     "timestamp": "08:37"
-    },
-    {
-     "name": "サイバートラスト",
-     "ticker": "4498",
-     "stance": "bullish",
-     "timestamp": "09:59"
-    },
-    {
-     "name": "第一稀元素化学工業",
-     "ticker": "4082",
-     "stance": "bullish",
-     "timestamp": "11:03"
     }
    ]
   },
