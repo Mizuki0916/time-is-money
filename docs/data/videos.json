@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T17:06:23.656701+09:00",
+ "generated_at": "2026-12-27T18:08:13.545281+09:00",
  "videos": [
   {
    "video_id": "JZ1WwklHFKc",
@@ -8,13 +8,62 @@
    "channel_name": "トレーダーTOMO",
    "channel_short": "TOMO",
    "slot": 2,
-   "published": "2026-12-27T01:45:56+00:00",
-   "overview": "",
-   "market_view": "",
-   "market": "",
-   "no_transcript": true,
-   "skip_reason": "この動画には字幕がありません",
-   "picks": []
+   "published": "2026-12-27T03:49:56+00:00",
+   "overview": "年末年始相場に向けた雑談分析LIVE動画。日経平均は年始に安値を試しに行く展開を警戒し、半導体関連株は焦って買わずに押し目を待つ姿勢を解説。個別の銘柄分析では、決算後のコスト削減と空売りの踏み上げが期待できるタイミーや、需給改善が見られる日産自動車、バイオCDMO事業の回復が期待される富士フイルムなどをポジティブに評価。一方で上値に捕まり玉が多いキオクシアや短期的急騰のミネベアミツミには慎重な見解が示された。",
+   "market_view": "日経平均は週足で持ち直す動きもあるが6万2000円付近の上値は重く、年明け以降に安値を見に行く展開を警戒。半導体・AI関連は米国の規制話題などの逆風があり焦って買わず、需給改善や決算通過を慎重に見極める姿勢が必要とされる。",
+   "market": "JP",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "東亜",
+     "ticker": "6315",
+     "stance": "bullish",
+     "timestamp": "04:09"
+    },
+    {
+     "name": "タイミー",
+     "ticker": "215A",
+     "stance": "bullish",
+     "timestamp": "06:13"
+    },
+    {
+     "name": "ミネベアミツミ",
+     "ticker": "6479",
+     "stance": "neutral",
+     "timestamp": "09:03"
+    },
+    {
+     "name": "キオクシアホールディングス",
+     "ticker": "285A",
+     "stance": "neutral",
+     "timestamp": "23:36"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "ticker": "9984",
+     "stance": "bullish",
+     "timestamp": "24:53"
+    },
+    {
+     "name": "日産自動車",
+     "ticker": "7201",
+     "stance": "bullish",
+     "timestamp": "51:49"
+    },
+    {
+     "name": "富士フイルムホールディングス",
+     "ticker": "4901",
+     "stance": "bullish",
+     "timestamp": "46:18"
+    },
+    {
+     "name": "NEC",
+     "ticker": "6701",
+     "stance": "bullish",
+     "timestamp": "1:19:35"
+    }
+   ]
   },
   {
    "video_id": "M2tzhDmwZGg",

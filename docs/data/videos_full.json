@@ -285,19 +285,163 @@
   {
    "video_id": "JZ1WwklHFKc",
    "title": "年末年始相場に備えて！　まったり雑談分析LIVE　12/27　１１時頃～",
-   "published": "2026-12-27T01:45:56+00:00",
+   "published": "2026-12-27T03:49:56+00:00",
    "description": "🔽「株オンラインサロン」新規メンバー募集中\n→　https://yoor.jp/door/tradertomo\n\n※ 参加プラン別のサービス内容はこちらの動画で解説しています。\n→https://youtu.be/LtXywHzgOHs?si=G3UipVQW0JsWkv5t\n\n株好きが集まる楽しいサロンを目指してます♪\n初心者歓迎です～ご参加お待ちしています！",
    "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
    "channel_name": "トレーダーTOMO",
    "channel_short": "TOMO",
    "slot": 2,
-   "no_transcript": true,
-   "skip_reason": "この動画には字幕がありません",
-   "attempts": 2,
-   "overview": "",
-   "market_view": "",
-   "market": "",
-   "picks": []
+   "no_transcript": false,
+   "skip_reason": "",
+   "overview": "年末年始相場に向けた雑談分析LIVE動画。日経平均は年始に安値を試しに行く展開を警戒し、半導体関連株は焦って買わずに押し目を待つ姿勢を解説。個別の銘柄分析では、決算後のコスト削減と空売りの踏み上げが期待できるタイミーや、需給改善が見られる日産自動車、バイオCDMO事業の回復が期待される富士フイルムなどをポジティブに評価。一方で上値に捕まり玉が多いキオクシアや短期的急騰のミネベアミツミには慎重な見解が示された。",
+   "market_view": "日経平均は週足で持ち直す動きもあるが6万2000円付近の上値は重く、年明け以降に安値を見に行く展開を警戒。半導体・AI関連は米国の規制話題などの逆風があり焦って買わず、需給改善や決算通過を慎重に見極める姿勢が必要とされる。",
+   "market": "JP",
+   "picks": [
+    {
+     "name": "東亜",
+     "name_en": "TOA CORPORATION",
+     "ticker": "6315",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "逆三尊完成で業績回復に期待",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "アクティビストの参入もあり出来高を増加させながら足形が堅調に推移している。",
+      "週足チャートで綺麗な逆三尊のネックラインを抜ける形状となっており上値追いが期待できる。",
+      "半導体製造装置セクターの中で最も遅れて業績回復が見えてきた銘柄として注目できる。"
+     ],
+     "timestamp": "04:09",
+     "confidence": "high"
+    },
+    {
+     "name": "タイミー",
+     "name_en": "Timee, Inc.",
+     "ticker": "215A",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "決算評価と空売りの踏み上げで上目線",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "直近決算でAI活用によるコスト削減と復活の兆しが評価され機関投資家も強気で見ている。",
+      "個人の空売りが捕まっており決算以降踏み上げ相場の様相を呈して上昇が続いている。",
+      "貸株の増加と空売りの捕まり状況から、空売りが逃げ切らないうちはまだ上値余地がある。"
+     ],
+     "timestamp": "06:13",
+     "confidence": "high"
+    },
+    {
+     "name": "ミネベアミツミ",
+     "name_en": "MinebeaMitsumi Inc.",
+     "ticker": "6479",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "急ピッチな上昇により年跨ぎ前の整理を検討",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "過去から意識されている4000円ライン付近まで踊り場を作らず急ピッチで上昇してきた。",
+      "フィジカル系セクターを牽引するハーモニック・ドライブの動向に連動する展開を見込んでいる。",
+      "高値切り下げのリスクを考慮し、年を跨がずに一旦利益確定やポジション調整を考慮する水準。"
+     ],
+     "timestamp": "09:03",
+     "confidence": "medium"
+    },
+    {
+     "name": "キオクシアホールディングス",
+     "name_en": "Kioxia Holdings Corporation",
+     "ticker": "285A",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "上値の重さがあり押し目かブレイク待ち",
+     "target_price": "",
+     "entry": "8000円割れ",
+     "stop": "",
+     "reasons": [
+      "12月以降に高値圏で捕まっている信用買い残のしこり玉が多く直上の上値抵抗が重い。",
+      "空売りが踏まれている状況もなく、8000円割れの水準で狙うか高値を抜けてから買うのが安全。",
+      "現状のチャート形状では上値を一気に抜けていくハードルが高く買いを焦る必要はない。"
+     ],
+     "timestamp": "23:36",
+     "confidence": "high"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "name_en": "SoftBank Group Corp.",
+     "ticker": "9984",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "空売りの踏み上げで上昇期待",
+     "target_price": "6000円",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "キオクシアと比較して空売りが良好に踏まれており直近の上値抵抗が重くない。",
+      "年末の軟調な地合いの中でも価格を保っておりモメンタムが維持されている。",
+      "OpenAIの上場など具体的な話題が材料視されれば前回の高値6000円を目指せる。"
+     ],
+     "timestamp": "24:53",
+     "confidence": "medium"
+    },
+    {
+     "name": "日産自動車",
+     "name_en": "Nissan Motor Co., Ltd.",
+     "ticker": "7201",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "需給改善と空売り踏み上げで狙い目",
+     "target_price": "",
+     "entry": "",
+     "stop": "280円",
+     "reasons": [
+      "ギャップアップ後に280円付近のアイランド上限ラインを維持できるかが重要となる。",
+      "個人の制度信用売りが増加して踏まれ始めており信用買い残の減少と買い戻しの動きが見られる。",
+      "280円を撤退ラインに設定したロングエントリーは需給面から優位性があると判断できる。"
+     ],
+     "timestamp": "51:49",
+     "confidence": "medium"
+    },
+    {
+     "name": "富士フイルムホールディングス",
+     "name_en": "FUJIFILM Holdings Corporation",
+     "ticker": "4901",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "バイオCDMO事業の回復期待で上目線",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "今後の柱となるバイオCDMO事業において業績改善の兆しが見えて評価が高まっている。",
+      "PER18倍前後は本来の成長期待に対して割安であり評価の見直しによる上昇が見込める。",
+      "チャートの足形も良好であり素直に上値を追っていく展開を想定している。"
+     ],
+     "timestamp": "46:18",
+     "confidence": "medium"
+    },
+    {
+     "name": "NEC",
+     "name_en": "NEC Corporation",
+     "ticker": "6701",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "セクター内で最優位の強気姿勢",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "決算後の押し目からしっかりと買い戻されて直近高値を抜けていく強いモメンタムがある。",
+      "信用売りを綺麗にこなしながら上昇しておりロング勢にしっかり利益が乗っている需給状態。",
+      "ITサービスやセキュリティセクターの中で同業他社よりも最優先で評価できる。"
+     ],
+     "timestamp": "1:19:35",
+     "confidence": "medium"
+    }
+   ]
   },
   {
    "video_id": "M2tzhDmwZGg",
