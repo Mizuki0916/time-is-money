@@ -1,6 +1,100 @@
 {
- "generated_at": "2026-12-27T09:06:28.455918+09:00",
+ "generated_at": "2026-12-27T10:16:24.255937+09:00",
  "videos": [
+  {
+   "video_id": "M2tzhDmwZGg",
+   "title": "年末相場突入！明日狙う注目のテーマ株（レアアース関連株　PQC関連株　フィジカルAI関連株　IPO株　サイバーセキュリティ関連株など）株式テクニカルチャート分析",
+   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
+   "channel_name": "トレーダーTOMO",
+   "channel_short": "TOMO",
+   "slot": 2,
+   "published": "2026-12-26T23:00:20+00:00",
+   "overview": "年末相場における注目テーマ株のテクニカル分析が解説された動画です。AIや半導体の大型銘柄ではなく、個人の資金が集まりやすいサイバーセキュリティ(PQC関連含む)、レアアース、フィジカルAI、IPO銘柄などの注目テーマを中心に、チャート形状や需給関係、支持線に基づく売買戦略が具体的に語られています。",
+   "market_view": "米国株はクリスマス休暇で出来高減少傾向にあり、年末相場全体として出来高は減少傾向。大型株よりもテーマ性のある銘柄に資金が流れる見込み。",
+   "market": "JP",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "ユービキタスAI",
+     "ticker": "3958",
+     "stance": "bullish",
+     "timestamp": "01:54"
+    },
+    {
+     "name": "サイバートラスト",
+     "ticker": "4498",
+     "stance": "neutral",
+     "timestamp": "03:32"
+    },
+    {
+     "name": "セキュアヴェイル",
+     "ticker": "3042",
+     "stance": "bullish",
+     "timestamp": "04:37"
+    },
+    {
+     "name": "ELEMENTS",
+     "ticker": "5246",
+     "stance": "neutral",
+     "timestamp": "05:14"
+    },
+    {
+     "name": "トレンドマイクロ",
+     "ticker": "4704",
+     "stance": "bullish",
+     "timestamp": "06:46"
+    },
+    {
+     "name": "東邦亜鉛",
+     "ticker": "6330",
+     "stance": "neutral",
+     "timestamp": "07:33"
+    },
+    {
+     "name": "岡本硝子",
+     "ticker": "7746",
+     "stance": "bullish",
+     "timestamp": "08:44"
+    },
+    {
+     "name": "第一稀元素化学工業",
+     "ticker": "4082",
+     "stance": "bullish",
+     "timestamp": "09:47"
+    },
+    {
+     "name": "双日",
+     "ticker": "2768",
+     "stance": "bullish",
+     "timestamp": "10:13"
+    },
+    {
+     "name": "ハーモニック・ドライブ・システムズ",
+     "ticker": "6324",
+     "stance": "neutral",
+     "timestamp": "10:50"
+    },
+    {
+     "name": "非上場パートナーズ",
+     "ticker": "657A",
+     "stance": "bullish",
+     "timestamp": "11:55"
+    },
+    {
+     "name": "M&Aロイヤルホールディングス",
+     "ticker": "669A",
+     "stance": "neutral",
+     "timestamp": "12:59"
+    },
+    {
+     "name": "任天堂",
+     "ticker": "7974",
+     "stance": "bullish",
+     "timestamp": "13:53"
+    }
+   ]
+  },
   {
    "video_id": "7Vf5HySpF5E",
    "title": "12/27【日本株稼ぎ時や‼︎半導体株ついに買いか⁉】キオクシア急落で日経平均続落。バリュー株強いぞ‼ドル円１６１円、米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC反発",
@@ -157,64 +251,6 @@
      "ticker": "4082",
      "stance": "bullish",
      "timestamp": "11:03"
-    }
-   ]
-  },
-  {
-   "video_id": "4XCKVo_6UOk",
-   "title": "今日の活況銘柄を見てみる！（キオクシア・ソフトバンクグループ・イビデン・日産自動車・ハーモニックドライブ・フィジカルAI関連・量子関連など）株式テクニカルチャート分析",
-   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-   "channel_name": "トレーダーTOMO",
-   "channel_short": "TOMO",
-   "slot": 2,
-   "published": "2026-12-24T07:26:35+00:00",
-   "overview": "米中貿易戦争の休戦延長を受けて日本株はギャップアップでスタートしたものの、半導体関連の重さもあり上値の重い展開となりました。動画では、年末特有の自社株買い自粛懸念が囁かれるキオクシアや、高値更新で強気継続のソフトバンクグループなどのチャートと需給を分析しています。また、トヨタとの提携報道で急伸した日産自動車や、出来高を伴って踏み上げ相場が期待されるハーモニックドライブなど、活況なフィジカルAI・ロボット関連銘柄の売買戦略を解説しています。",
-   "market_view": "米中貿易交渉の休戦期間延長を背景に地合いは底堅いものの、半導体規制などの逆風材料が残る中で強気一辺倒にはなりづらい相場環境です。",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "キオクシアホールディングス",
-     "ticker": "2855",
-     "stance": "bearish",
-     "timestamp": "05:20"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "ticker": "9984",
-     "stance": "bullish",
-     "timestamp": "08:18"
-    },
-    {
-     "name": "イビデン",
-     "ticker": "4062",
-     "stance": "neutral",
-     "timestamp": "09:00"
-    },
-    {
-     "name": "日産自動車",
-     "ticker": "7201",
-     "stance": "neutral",
-     "timestamp": "09:51"
-    },
-    {
-     "name": "ハーモニック・ドライブ・システムズ",
-     "ticker": "6324",
-     "stance": "bullish",
-     "timestamp": "11:00"
-    },
-    {
-     "name": "ミネベアミツミ",
-     "ticker": "6479",
-     "stance": "bullish",
-     "timestamp": "13:48"
-    },
-    {
-     "name": "サイバートラスト",
-     "ticker": "4498",
-     "stance": "neutral",
-     "timestamp": "14:09"
     }
    ]
   },

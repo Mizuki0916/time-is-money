@@ -283,6 +283,243 @@
    ]
   },
   {
+   "video_id": "M2tzhDmwZGg",
+   "title": "年末相場突入！明日狙う注目のテーマ株（レアアース関連株　PQC関連株　フィジカルAI関連株　IPO株　サイバーセキュリティ関連株など）株式テクニカルチャート分析",
+   "published": "2026-12-26T23:00:20+00:00",
+   "description": "🔽日本株オンラインサロン（現在募集停止中）\nエンジョイプランはいつでも初月無料★\n→　https://yoor.jp/door/tradertomo\n\n※ 参加プラン別のサービス内容はこちらの動画で解説しています。\n→https://youtu.be/AGZetFvA-Xk?si=Qy_ctky7kW1QSOHX\n\n株好きが集まる楽しいサロンを目指してます♪\n初心者歓迎です～ご参加お待ちしています！\n\n🔽７つの参加特典\n\n参加特典1 しこり玉　基礎編\n\n参加特典2 重要ローソク足パターン\n\n参加特典3 超重要チャートパターン\n\n参加特典4 期待値プラスでも破産する理由（資金管理の重要性）\n\n参加特典5 デイトレ・スイング銘柄の判断基準\n\n参加特典6 長期保有銘柄紹介（26年11月更新）\n\n参加特典7 ゼロから知る日本の半導体セクター\n\n\n🔽サブチャンネルもやってます＾＾\nhttps://w",
+   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
+   "channel_name": "トレーダーTOMO",
+   "channel_short": "TOMO",
+   "slot": 2,
+   "no_transcript": false,
+   "skip_reason": "",
+   "overview": "年末相場における注目テーマ株のテクニカル分析が解説された動画です。AIや半導体の大型銘柄ではなく、個人の資金が集まりやすいサイバーセキュリティ(PQC関連含む)、レアアース、フィジカルAI、IPO銘柄などの注目テーマを中心に、チャート形状や需給関係、支持線に基づく売買戦略が具体的に語られています。",
+   "market_view": "米国株はクリスマス休暇で出来高減少傾向にあり、年末相場全体として出来高は減少傾向。大型株よりもテーマ性のある銘柄に資金が流れる見込み。",
+   "market": "JP",
+   "picks": [
+    {
+     "name": "ユービキタスAI",
+     "name_en": "Ubiquitous AI Corporation",
+     "ticker": "3958",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "1000円目前で上値を狙える位置",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "10月高値からしぼんだ後に再度出来高を伴って高値を更新しており、上値にしこりがない状態であるため。",
+      "PTSで下落しギャップダウンの可能性があるため、支持線の動きを確認してから無理なく入ることが推奨されるため。"
+     ],
+     "timestamp": "01:54",
+     "confidence": "high"
+    },
+    {
+     "name": "サイバートラスト",
+     "name_en": "Cybertrust Japan Co.,Ltd.",
+     "ticker": "4498",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "支持線を確認してエントリーを判断",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "出来高1100万株を集めて前回の高値を抜けてストップ高となったが、3400円の支持線はやや心許ないため。",
+      "エントリーにあたっては、100円刻みのラインやVWAPでの支持線を確認してから一歩引いて臨むべきとされるため。"
+     ],
+     "timestamp": "03:32",
+     "confidence": "high"
+    },
+    {
+     "name": "セキュアヴェイル",
+     "name_en": "SECUREVEIL Inc.",
+     "ticker": "3042",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "950円のしこり抜けで1000円を狙う",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "3連続陰線から金曜日に大幅反発しており、出来高が伴えば950円付近のしこりを抜けていく期待があるため。",
+      "1000円の大台突破に向けた上部の上値追いを狙っていく戦略が有効と考えられるため。"
+     ],
+     "timestamp": "04:37",
+     "confidence": "medium"
+    },
+    {
+     "name": "ELEMENTS",
+     "name_en": "ELEMENTS Inc.",
+     "ticker": "5246",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "ボラ大きくスイングは避けデイトレ向き",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "出来高一段高で1200円ラインを突破しているが、信用買い残が増加しており悪質な玉が入っている懸念があるため。",
+      "株主のほとんどが含み益状態だがスイング保持はリスクが高く、ボラティリティ管理に注意が必要なため。"
+     ],
+     "timestamp": "05:14",
+     "confidence": "medium"
+    },
+    {
+     "name": "トレンドマイクロ",
+     "name_en": "Trend Micro Incorporated",
+     "ticker": "4704",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "8300円を支持線にゆったり上値を狙う",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "陽線を連続させて安値を切り上げる良好な足型となっており、8300円ラインを固めて上に抜けやすい格好なため。",
+      "派手な出来高増加はないものの安定感があり、ゆったり売買したい投資家に向いているため。"
+     ],
+     "timestamp": "06:46",
+     "confidence": "medium"
+    },
+    {
+     "name": "東邦亜鉛",
+     "name_en": "Toho Zinc Co., Ltd.",
+     "ticker": "6330",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "急落注意、テーマに乗った短期勝負",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "出来高1500万株と大盛況で大陽線を形成しているが、上昇局面で信用融資残が増加し質が悪化しているため。",
+      "単にテーマ性で短期買われている面が強く、ボラティリティが高いため急落やストップ安へ警戒が必要なため。"
+     ],
+     "timestamp": "07:33",
+     "confidence": "high"
+    },
+    {
+     "name": "岡本硝子",
+     "name_en": "Okamoto Glass Co., Ltd.",
+     "ticker": "7746",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "800円上部狙い、900円突破に期待",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "ストップ高で引けており、事前に出来高が枯れていたため上値で捕まっている売り圧力が少ないと考えられるため。",
+      "799円や777円付近に支持線が存在し、このラインを背に900円抜けを狙う動きが期待できるため。"
+     ],
+     "timestamp": "08:44",
+     "confidence": "high"
+    },
+    {
+     "name": "第一稀元素化学工業",
+     "name_en": "Daiichi Kigenso Kagaku Kogyo Co., Ltd.",
+     "ticker": "4082",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "2000円の大台突破と上値追い",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "出来高が470万株と一段高になっており、出来高の継続が確認できれば2000円超の上部を狙っていけるため。"
+     ],
+     "timestamp": "09:47",
+     "confidence": "medium"
+    },
+    {
+     "name": "双日",
+     "name_en": "Sojitz Corporation",
+     "ticker": "2768",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "5300円定着で寄り買い引け売り",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "6連続陽線で安値を切り上げ高値を更新しており、5300円ラインを丁寧に固めているためエントリー機会がある。",
+      "場中で急激に動く銘柄ではないため、寄り付きで買って引けで売るようなデイトレード戦略に適しているため。"
+     ],
+     "timestamp": "10:13",
+     "confidence": "medium"
+    },
+    {
+     "name": "ハーモニック・ドライブ・システムズ",
+     "name_en": "Harmonic Drive Systems Inc.",
+     "ticker": "6324",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "大口売りも下ヒゲ伸ばしニュートラル",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "金曜日に大口の売りが入り押し戻されたものの、下ヒゲをしっかり伸ばして安値を切り上げているため。",
+      "100円刻みのキリ番などを支持線に設定しつつリバウンドの可能性を探るニュートラルなスタンスが適するため。"
+     ],
+     "timestamp": "10:50",
+     "confidence": "medium"
+    },
+    {
+     "name": "非上場パートナーズ",
+     "name_en": "",
+     "ticker": "657A",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "1050円上部で1100・1200円狙う",
+     "target_price": "1100円、1200円",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "出来高700万株と盛況を維持しており、終盤に大口の買いが入るなど足型を整える動きが見られるため。",
+      "出来高ボリュームゾーンである1050円より上を推移すれば、1100円や1200円を目標に狙えるため。"
+     ],
+     "timestamp": "11:55",
+     "confidence": "high"
+    },
+    {
+     "name": "M&Aロイヤルホールディングス",
+     "name_en": "",
+     "ticker": "669A",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "足型良好も荒い値動きに注意",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "上昇局面がほぼ陽線で新高値圏にあるが、大口の上げた後にすぐ急落するパターンがあり難易度が高いため。",
+      "380円や400円付近が今後の支持線候補となり得るので、上抜けの期待を持ちつつも慎重な監視が必要なため。"
+     ],
+     "timestamp": "12:59",
+     "confidence": "medium"
+    },
+    {
+     "name": "任天堂",
+     "name_en": "Nintendo Co., Ltd.",
+     "ticker": "7974",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "持ち合い上抜けで9500円上狙い",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "長らく上抜けが重たかったレンジ帯を3連続陽線で抜け、上値追いへ向かう格好が整ったため。",
+      "9500円ライン付近でエネルギーを蓄積しており、ここからの上放れで上値追いが加速する可能性があるため。"
+     ],
+     "timestamp": "13:53",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
    "video_id": "iuLYqgVq7ew",
    "title": "PQC・サイバーセキュリティ・レアアース関連が活況！株式テクニカルチャート分析",
    "published": "2026-12-25T07:19:19+00:00",
@@ -414,139 +651,6 @@
       "1950円の上の水準から2000円の大台を上抜けることができるかが週明けの勝負どころとなる。"
      ],
      "timestamp": "11:03",
-     "confidence": "medium"
-    }
-   ]
-  },
-  {
-   "video_id": "4XCKVo_6UOk",
-   "title": "今日の活況銘柄を見てみる！（キオクシア・ソフトバンクグループ・イビデン・日産自動車・ハーモニックドライブ・フィジカルAI関連・量子関連など）株式テクニカルチャート分析",
-   "published": "2026-12-24T07:26:35+00:00",
-   "description": "🔽日本株オンラインサロン（現在募集停止中）\nエンジョイプランはいつでも初月無料★\n→　https://yoor.jp/door/tradertomo\n\n※ 参加プラン別のサービス内容はこちらの動画で解説しています。\n→https://youtu.be/AGZetFvA-Xk?si=Qy_ctky7kW1QSOHX\n\n株好きが集まる楽しいサロンを目指してます♪\n初心者歓迎です～ご参加お待ちしています！\n\n🔽７つの参加特典\n\n参加特典1 しこり玉　基礎編\n\n参加特典2 重要ローソク足パターン\n\n参加特典3 超重要チャートパターン\n\n参加特典4 期待値プラスでも破産する理由（資金管理の重要性）\n\n参加特典5 デイトレ・スイング銘柄の判断基準\n\n参加特典6 長期保有銘柄紹介（26年11月更新）\n\n参加特典7 ゼロから知る日本の半導体セクター\n\n\n🔽サブチャンネルもやってます＾＾\nhttps://w",
-   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-   "channel_name": "トレーダーTOMO",
-   "channel_short": "TOMO",
-   "slot": 2,
-   "no_transcript": false,
-   "skip_reason": "",
-   "overview": "米中貿易戦争の休戦延長を受けて日本株はギャップアップでスタートしたものの、半導体関連の重さもあり上値の重い展開となりました。動画では、年末特有の自社株買い自粛懸念が囁かれるキオクシアや、高値更新で強気継続のソフトバンクグループなどのチャートと需給を分析しています。また、トヨタとの提携報道で急伸した日産自動車や、出来高を伴って踏み上げ相場が期待されるハーモニックドライブなど、活況なフィジカルAI・ロボット関連銘柄の売買戦略を解説しています。",
-   "market_view": "米中貿易交渉の休戦期間延長を背景に地合いは底堅いものの、半導体規制などの逆風材料が残る中で強気一辺倒にはなりづらい相場環境です。",
-   "market": "JP",
-   "picks": [
-    {
-     "name": "キオクシアホールディングス",
-     "name_en": "Kioxia Holdings Corporation",
-     "ticker": "2855",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "自社株買い中断懸念と売り優勢の板状況",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "決算期末のガイドラインによる自社株買い停止懸念や、ギャップアップからの陰線で高値を切り下げる崩れたチャート形状。",
-      "板状況でオーバーの売り注文が非常に多く重たいほか、信用買い残の平均取得単価との乖離もあり上昇燃料に乏しい点。"
-     ],
-     "timestamp": "05:20",
-     "confidence": "high"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "name_en": "SoftBank Group Corp.",
-     "ticker": "9984",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "安値切り上げと高値更新で強気目線継続",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "下ヒゲ陰線ながら安値を切り上げ高値を更新する好型であり、4500円付近を支持線として強気目線を継続できる点。",
-      "空売りが踏まれている状況が続いており、新高値を上抜けることで戻り高値4700円〜4800円に向けた大相場が期待できる点。"
-     ],
-     "timestamp": "08:18",
-     "confidence": "high"
-    },
-    {
-     "name": "イビデン",
-     "name_en": "Ibiden Co., Ltd.",
-     "ticker": "4062",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "出来高減少を警戒しつつ長期打診買い検討",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "終値は切り上げており長期目線での打診買い検討は可能だが、個人信用買い残の増加と出来高の減少が懸念材料となる点。"
-     ],
-     "timestamp": "09:00",
-     "confidence": "medium"
-    },
-    {
-     "name": "日産自動車",
-     "name_en": "Nissan Motor Co., Ltd.",
-     "ticker": "7201",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "提携報道で急騰も300円の節目突破を注視",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "トヨタからの資本参加を含む提携交渉が追い風材料視されて急騰したものの、信用買い残が多く慌てて追う必要はない点。",
-      "意識されている300円の節目ラインの売りをしっかりこなして揉み合いから上抜けてこられるか見極めが必要な点。"
-     ],
-     "timestamp": "09:51",
-     "confidence": "medium"
-    },
-    {
-     "name": "ハーモニック・ドライブ・システムズ",
-     "name_en": "Harmonic Drive Systems Inc.",
-     "ticker": "6324",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "前回高値を力強く上抜け踏み上げ余地あり",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "出来高を大きく伸ばして前回高値を力強い陽線で上抜けており、空売り勢の含み損による踏み上げの上昇余地が期待できる点。",
-      "6400円〜6600円付近でしっかりとした踊り場(支持線)を形成できており、リスク管理をしながら上値を狙いやすい形状。"
-     ],
-     "timestamp": "11:00",
-     "confidence": "high"
-    },
-    {
-     "name": "ミネベアミツミ",
-     "name_en": "MinebeaMitsumi Inc.",
-     "ticker": "6479",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "フィジカルAIへの資金流入で強気形状",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "半導体中核銘柄からフィジカル関連銘柄へ資金が向かう中、十分な出来高を伴って急伸しており攻め手として好形状である点。"
-     ],
-     "timestamp": "13:48",
-     "confidence": "medium"
-    },
-    {
-     "name": "サイバートラスト",
-     "name_en": "Cybertrust Japan Co., Ltd.",
-     "ticker": "4498",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "2600円を背にしたデイトレ向きの展開",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "過去の意識ライン2600円が支持線となり3000円大台抜けを狙う展開だが、値幅が荒く週末の持ち越しは避けたデイトレ向き。"
-     ],
-     "timestamp": "14:09",
      "confidence": "medium"
     }
    ]
