@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T06:56:45.008150+09:00",
+ "generated_at": "2026-12-29T08:19:13.948679+09:00",
  "videos": [
   {
    "video_id": "hcUBYbVVIcw",
@@ -130,6 +130,64 @@
    ]
   },
   {
+   "video_id": "MeVnpQsWgbQ",
+   "title": "今日の活況銘柄を見てみる！（キオクシア・ソフトバンクグループ・フジクラ・ハーモニックドライブ・Jフロント・レアアース関連・サイバーセキュリティ関連など）株式テクニカルチャート分析",
+   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
+   "channel_name": "トレーダーTOMO",
+   "channel_short": "TOMO",
+   "slot": 2,
+   "published": "2026-12-28T07:22:09+00:00",
+   "overview": "年末最終週の薄商い相場において、日経平均が6万円を割り込む中、デイトレードに適した活況銘柄のテクニカル分析を行っています。大型半導体株の重さが目立つ一方、テーマ性のある小型株やフィジカルAI、レアアース関連銘柄に資金がシフトする展開を解説。キオクシアやソフトバンクグループ、ハーモニック・ドライブ、Jフロントなどのチャート形状や需給関係について詳しく触れています。",
+   "market_view": "日経平均は薄商いの中で6万円を割り込みレンジ推移となっていますが、大型株に資金が入りにくい一方でグロース市場やテーマ性を持つ小型株に強さが見られる相場環境です。",
+   "market": "JP",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "キオクシアホールディングス",
+     "ticker": "285A",
+     "stance": "bearish",
+     "timestamp": "03:36"
+    },
+    {
+     "name": "ソフトバンクグループ",
+     "ticker": "9984",
+     "stance": "bullish",
+     "timestamp": "05:08"
+    },
+    {
+     "name": "フジクラ",
+     "ticker": "5803",
+     "stance": "neutral",
+     "timestamp": "06:20"
+    },
+    {
+     "name": "ハーモニック・ドライブ・システムズ",
+     "ticker": "6324",
+     "stance": "bullish",
+     "timestamp": "07:18"
+    },
+    {
+     "name": "J.フロント リテイリング",
+     "ticker": "3086",
+     "stance": "bearish",
+     "timestamp": "09:08"
+    },
+    {
+     "name": "非上場パートナーズ",
+     "ticker": "657A",
+     "stance": "bullish",
+     "timestamp": "10:48"
+    },
+    {
+     "name": "岡本硝子",
+     "ticker": "7746",
+     "stance": "neutral",
+     "timestamp": "12:05"
+    }
+   ]
+  },
+  {
    "video_id": "hm9I-6e0DbI",
    "title": "損出しするべき？キオクシア・ソフトバンクグループ・フジクラ・太陽誘電・イビデンなど　株式テクニカルチャート分析",
    "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
@@ -172,70 +230,6 @@
      "ticker": "6976",
      "stance": "bearish",
      "timestamp": "15:43"
-    }
-   ]
-  },
-  {
-   "video_id": "JZ1WwklHFKc",
-   "title": "年末年始相場に備えて！　まったり雑談分析LIVE　12/27　１１時頃～",
-   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-   "channel_name": "トレーダーTOMO",
-   "channel_short": "TOMO",
-   "slot": 2,
-   "published": "2026-12-27T03:49:56+00:00",
-   "overview": "年末年始相場に向けた雑談分析LIVE動画。日経平均は年始に安値を試しに行く展開を警戒し、半導体関連株は焦って買わずに押し目を待つ姿勢を解説。個別の銘柄分析では、決算後のコスト削減と空売りの踏み上げが期待できるタイミーや、需給改善が見られる日産自動車、バイオCDMO事業の回復が期待される富士フイルムなどをポジティブに評価。一方で上値に捕まり玉が多いキオクシアや短期的急騰のミネベアミツミには慎重な見解が示された。",
-   "market_view": "日経平均は週足で持ち直す動きもあるが6万2000円付近の上値は重く、年明け以降に安値を見に行く展開を警戒。半導体・AI関連は米国の規制話題などの逆風があり焦って買わず、需給改善や決算通過を慎重に見極める姿勢が必要とされる。",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "東亜",
-     "ticker": "6315",
-     "stance": "bullish",
-     "timestamp": "04:09"
-    },
-    {
-     "name": "タイミー",
-     "ticker": "215A",
-     "stance": "bullish",
-     "timestamp": "06:13"
-    },
-    {
-     "name": "ミネベアミツミ",
-     "ticker": "6479",
-     "stance": "neutral",
-     "timestamp": "09:03"
-    },
-    {
-     "name": "キオクシアホールディングス",
-     "ticker": "285A",
-     "stance": "neutral",
-     "timestamp": "23:36"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "ticker": "9984",
-     "stance": "bullish",
-     "timestamp": "24:53"
-    },
-    {
-     "name": "日産自動車",
-     "ticker": "7201",
-     "stance": "bullish",
-     "timestamp": "51:49"
-    },
-    {
-     "name": "富士フイルムホールディングス",
-     "ticker": "4901",
-     "stance": "bullish",
-     "timestamp": "46:18"
-    },
-    {
-     "name": "NEC",
-     "ticker": "6701",
-     "stance": "bullish",
-     "timestamp": "1:19:35"
     }
    ]
   },
