@@ -154,21 +154,87 @@
    ]
   },
   {
-   "video_id": "7Vf5HySpF5E",
-   "title": "12/27【日本株稼ぎ時や‼︎半導体株ついに買いか⁉】キオクシア急落で日経平均続落。バリュー株強いぞ‼ドル円１６１円、米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC反発",
-   "published": "2026-12-26T12:31:56+00:00",
-   "description": "「12か月20％オフ」のメンバークーポンの有効期限12/24-1/3まで。枚数制限あり\nMEDIABLEのVIP、プラチナが対象です。\n\n ※クーポンコード：2026last\n\n◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーー",
+   "video_id": "3WA7dwqPk4c",
+   "title": "12/29【日本株に稼ぎ時‼️半導体株ついに復活か⁉️キオクシア急落はヤバい‼】日経平均は損益通算最終で下落→年末安銘柄に買い圧力発生⁉バリュー株強いぞ‼ドル円１６２円、米国株、仮想通貨BTC",
+   "published": "2026-12-28T09:15:01+00:00",
+   "description": "「12か月20％オフ」のメンバークーポンの有効期限1/3まで。枚数制限あり\nMEDIABLEのVIP、プラチナが対象です。\n\n ※クーポンコード：2026last\n\n◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n◆爆益戦略\n①https://youtu.be/oYvsDRcrXdw\n②htt",
    "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
    "channel_name": "Sho's投資情報局",
    "channel_short": "Sho",
    "slot": 3,
-   "no_transcript": true,
-   "skip_reason": "動画が非公開・削除・配信予定などで取得できません",
-   "attempts": 8,
-   "overview": "",
-   "market_view": "",
-   "market": "",
-   "picks": []
+   "no_transcript": false,
+   "skip_reason": "",
+   "overview": "動画では、損益通算最終日を通過した日本株の需給変化や、日経平均がPER16倍の上値抵抗を突破できない要因について解説されています。売り残の不足やドル建て日経平均のデッドクロス懸念から、年明けの日経平均はPER15〜16倍のレンジ推移になると分析。個別銘柄では、需給悪化から下落が続くキオクシアへの警戒感や、損益通算売り巡了後に寄り底から反転した藤倉などの動きが紹介されています。",
+   "market_view": "損益通算売りの通過による短期的な受給改善期待はあるものの、信用売り残不足やドル建てチャートの悪化から、日経平均はPER15〜16倍でのレンジ相場が続くと分析されています。",
+   "market": "JP",
+   "picks": [
+    {
+     "name": "日経平均株価",
+     "name_en": "Nikkei 225",
+     "ticker": "",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "PER15〜16倍でのレンジ推移を予想",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "PER16倍の6万2471円が上値抵抗となっており、信用売り残が8000億円未満と少なくショートカバーによる上昇燃料が不足している。",
+      "ドル建て日経平均において75日移動平均線と200日移動平均線のデッドクロスが近く、海外投資家の買いが入りにくい環境にある。"
+     ],
+     "timestamp": "00:00",
+     "confidence": "high"
+    },
+    {
+     "name": "キオクシア",
+     "name_en": "Kioxia Holdings Corporation",
+     "ticker": "285A",
+     "market": "JP",
+     "stance": "bearish",
+     "stance_note": "信用受給悪化と上値の重さを警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "過去2年間で信用受給が最も悪化しており、10月高値で買った信用買い残が来年4月にかけて将来的な売り圧力として残る。",
+      "長期移動平均線の断続的デッドクロス形成による悪いサインが出ており、足元でも3%下落するなど下落圧力が続いている。"
+     ],
+     "timestamp": "27:37",
+     "confidence": "high"
+    },
+    {
+     "name": "藤倉",
+     "name_en": "Fujikura Ltd.",
+     "ticker": "5803",
+     "market": "JP",
+     "stance": "neutral",
+     "stance_note": "損益通算売り巡了後の反転を注視",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "長期移動平均線のデッドクロス形成で下に突っ込んでいたが、損益通算売りが一巡した9時30分頃から受給改善期待の買いで反転上昇した。"
+     ],
+     "timestamp": "02:26",
+     "confidence": "medium"
+    },
+    {
+     "name": "ニチレイ",
+     "name_en": "Nichirei Corporation",
+     "ticker": "2871",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "大量保有報告等の材料で急騰",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "オアシスによる大量保有報告や各種思惑材料の浮上を受けて株価が急騰し、日経平均の上昇寄与度上位に入った。"
+     ],
+     "timestamp": "27:21",
+     "confidence": "medium"
+    }
+   ]
   },
   {
    "video_id": "QIJ7VTSNFKQ",

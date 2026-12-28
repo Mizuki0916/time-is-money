@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T08:19:04.119737+09:00",
+ "generated_at": "2026-12-29T08:51:54.905499+09:00",
  "channels": [
   {
    "id": "UCsaeHha7ai_NNX8or8Jyb-g",
@@ -35,12 +35,12 @@
   }
  ],
  "stats": {
-  "stocks": 28,
-  "videos": 7,
-  "videos_this_week": 5,
-  "bullish_lead": 10,
+  "stocks": 29,
+  "videos": 8,
+  "videos_this_week": 6,
+  "bullish_lead": 11,
   "split": 0,
-  "skipped": 1
+  "skipped": 0
  },
  "stocks": [
   {
@@ -91,6 +91,27 @@
      "timestamp": "19:15",
      "seconds": 1155,
      "confidence": "medium"
+    },
+    {
+     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+     "channel_name": "Sho's投資情報局",
+     "channel_short": "Sho",
+     "slot": 3,
+     "video_id": "3WA7dwqPk4c",
+     "video_title": "12/29【日本株に稼ぎ時‼️半導体株ついに復活か⁉️キオクシア急落はヤバい‼】日経平均は損益通算最終で下落→年末安銘柄に買い圧力発生⁉バリュー株強いぞ‼ドル円１６２円、米国株、仮想通貨BTC",
+     "published": "2026-12-28T09:15:01+00:00",
+     "stance": "bearish",
+     "stance_note": "信用受給悪化と上値の重さを警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "過去2年間で信用受給が最も悪化しており、10月高値で買った信用買い残が来年4月にかけて将来的な売り圧力として残る。",
+      "長期移動平均線の断続的デッドクロス形成による悪いサインが出ており、足元でも3%下落するなど下落圧力が続いている。"
+     ],
+     "timestamp": "27:37",
+     "seconds": 1657,
+     "confidence": "high"
     },
     {
      "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
@@ -262,6 +283,26 @@
      "confidence": "high"
     },
     {
+     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+     "channel_name": "Sho's投資情報局",
+     "channel_short": "Sho",
+     "slot": 3,
+     "video_id": "3WA7dwqPk4c",
+     "video_title": "12/29【日本株に稼ぎ時‼️半導体株ついに復活か⁉️キオクシア急落はヤバい‼】日経平均は損益通算最終で下落→年末安銘柄に買い圧力発生⁉バリュー株強いぞ‼ドル円１６２円、米国株、仮想通貨BTC",
+     "published": "2026-12-28T09:15:01+00:00",
+     "stance": "neutral",
+     "stance_note": "損益通算売り巡了後の反転を注視",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "長期移動平均線のデッドクロス形成で下に突っ込んでいたが、損益通算売りが一巡した9時30分頃から受給改善期待の買いで反転上昇した。"
+     ],
+     "timestamp": "02:26",
+     "seconds": 146,
+     "confidence": "medium"
+    },
+    {
      "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
      "channel_name": "トレーダーTOMO",
      "channel_short": "TOMO",
@@ -377,6 +418,133 @@
     "exchange_name": "Tokyo",
     "market_open": false,
     "symbol": "5803.T",
+    "source": "yahoo",
+    "fetched_at": "2026-12-28T21:55:28.848603+00:00"
+   }
+  },
+  {
+   "key": "IDX:^N225",
+   "name": "日経平均",
+   "name_en": "Nikkei 225",
+   "ticker": "N225",
+   "market": "JP",
+   "mentions": [
+    {
+     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
+     "channel_name": "Trader's Lab",
+     "channel_short": "TL",
+     "slot": 1,
+     "video_id": "QIJ7VTSNFKQ",
+     "video_title": "【日経平均】半導体輸出規制警戒 年内の不穏な値動き 来年のシナリオを立てろ   サンディスク・キオクシア・アドバンテスト・東京エレクトロン・サイバートラスト・オンコリスバイオ",
+     "published": "2026-12-28T10:00:34+00:00",
+     "stance": "bearish",
+     "stance_note": "2022年調整相場に酷似し下落基調警戒",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "25日線や雲の下限を下回るリスクがあり、2022年の利上げ相場のような長期的下落基調に発展する展開が警戒されるため。",
+      "6万2350円超えがない限り下げ基調は否定できず、PER15倍水準を維持できるかが年明け相場の焦点となるため。"
+     ],
+     "timestamp": "02:10",
+     "seconds": 130,
+     "confidence": "high"
+    },
+    {
+     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+     "channel_name": "Sho's投資情報局",
+     "channel_short": "Sho",
+     "slot": 3,
+     "video_id": "3WA7dwqPk4c",
+     "video_title": "12/29【日本株に稼ぎ時‼️半導体株ついに復活か⁉️キオクシア急落はヤバい‼】日経平均は損益通算最終で下落→年末安銘柄に買い圧力発生⁉バリュー株強いぞ‼ドル円１６２円、米国株、仮想通貨BTC",
+     "published": "2026-12-28T09:15:01+00:00",
+     "stance": "neutral",
+     "stance_note": "PER15〜16倍でのレンジ推移を予想",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "PER16倍の6万2471円が上値抵抗となっており、信用売り残が8000億円未満と少なくショートカバーによる上昇燃料が不足している。",
+      "ドル建て日経平均において75日移動平均線と200日移動平均線のデッドクロスが近く、海外投資家の買いが入りにくい環境にある。"
+     ],
+     "timestamp": "00:00",
+     "seconds": 0,
+     "confidence": "high"
+    }
+   ],
+   "consensus": {
+    "bullish": 0,
+    "bearish": 1,
+    "neutral": 1
+   },
+   "voices": 2,
+   "split": false,
+   "last_mentioned": "2026-12-28T10:00:34+00:00",
+   "channel_ids": [
+    "UCK9Pl6bbWqMC_x7IDca2tIg",
+    "UCsaeHha7ai_NNX8or8Jyb-g"
+   ],
+   "price": {
+    "date": "2026-12-25",
+    "close": 60245.04,
+    "change_pct": -0.61,
+    "live": null,
+    "live_change_pct": null,
+    "live_time": null,
+    "volume": 66700000,
+    "volume_ratio": 0.37,
+    "rsi14": 50.6,
+    "rsi_zone": "中立",
+    "ma25": 59438.36,
+    "ma75": 62642.58,
+    "trend": "戻り歩調",
+    "pos52": 45,
+    "spark": [
+     64659.47,
+     63290.11,
+     63081.86,
+     62188.63,
+     61077.9,
+     57434.77,
+     58775.5,
+     60459.58,
+     61248.59,
+     60819.36,
+     61142.35,
+     59662.02,
+     58860.43,
+     59024.28,
+     59444.21,
+     56436.65,
+     58644.63,
+     57011.62,
+     57499.16,
+     58711.11,
+     60070.75,
+     60355.85,
+     60632.73,
+     61609.9,
+     59944.73,
+     59623.36,
+     60012.33,
+     59354.99,
+     59814.04,
+     57564.61,
+     58683.56,
+     58198.21,
+     58033.11,
+     59765.96,
+     60482.35,
+     61438.76,
+     61013.6,
+     60196.63,
+     60615.39,
+     60245.04
+    ],
+    "currency": "JPY",
+    "exchange_name": "Osaka",
+    "market_open": false,
+    "symbol": "^N225",
     "source": "yahoo",
     "fetched_at": "2026-12-28T21:55:28.848603+00:00"
    }
@@ -1138,111 +1306,6 @@
    }
   },
   {
-   "key": "IDX:^N225",
-   "name": "日経平均",
-   "name_en": "Nikkei 225",
-   "ticker": "N225",
-   "market": "JP",
-   "mentions": [
-    {
-     "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-     "channel_name": "Trader's Lab",
-     "channel_short": "TL",
-     "slot": 1,
-     "video_id": "QIJ7VTSNFKQ",
-     "video_title": "【日経平均】半導体輸出規制警戒 年内の不穏な値動き 来年のシナリオを立てろ   サンディスク・キオクシア・アドバンテスト・東京エレクトロン・サイバートラスト・オンコリスバイオ",
-     "published": "2026-12-28T10:00:34+00:00",
-     "stance": "bearish",
-     "stance_note": "2022年調整相場に酷似し下落基調警戒",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "25日線や雲の下限を下回るリスクがあり、2022年の利上げ相場のような長期的下落基調に発展する展開が警戒されるため。",
-      "6万2350円超えがない限り下げ基調は否定できず、PER15倍水準を維持できるかが年明け相場の焦点となるため。"
-     ],
-     "timestamp": "02:10",
-     "seconds": 130,
-     "confidence": "high"
-    }
-   ],
-   "consensus": {
-    "bullish": 0,
-    "bearish": 1,
-    "neutral": 0
-   },
-   "voices": 1,
-   "split": false,
-   "last_mentioned": "2026-12-28T10:00:34+00:00",
-   "channel_ids": [
-    "UCsaeHha7ai_NNX8or8Jyb-g"
-   ],
-   "price": {
-    "date": "2026-12-25",
-    "close": 60245.04,
-    "change_pct": -0.61,
-    "live": null,
-    "live_change_pct": null,
-    "live_time": null,
-    "volume": 66700000,
-    "volume_ratio": 0.37,
-    "rsi14": 50.6,
-    "rsi_zone": "中立",
-    "ma25": 59438.36,
-    "ma75": 62642.58,
-    "trend": "戻り歩調",
-    "pos52": 45,
-    "spark": [
-     64659.47,
-     63290.11,
-     63081.86,
-     62188.63,
-     61077.9,
-     57434.77,
-     58775.5,
-     60459.58,
-     61248.59,
-     60819.36,
-     61142.35,
-     59662.02,
-     58860.43,
-     59024.28,
-     59444.21,
-     56436.65,
-     58644.63,
-     57011.62,
-     57499.16,
-     58711.11,
-     60070.75,
-     60355.85,
-     60632.73,
-     61609.9,
-     59944.73,
-     59623.36,
-     60012.33,
-     59354.99,
-     59814.04,
-     57564.61,
-     58683.56,
-     58198.21,
-     58033.11,
-     59765.96,
-     60482.35,
-     61438.76,
-     61013.6,
-     60196.63,
-     60615.39,
-     60245.04
-    ],
-    "currency": "JPY",
-    "exchange_name": "Osaka",
-    "market_open": false,
-    "symbol": "^N225",
-    "source": "yahoo",
-    "fetched_at": "2026-12-28T21:55:28.848603+00:00"
-   }
-  },
-  {
    "key": "US:WDC",
    "name": "サンディスク",
    "name_en": "SanDisk",
@@ -1845,6 +1908,110 @@
     "symbol": "4588.T",
     "source": "yahoo",
     "fetched_at": "2026-12-28T21:55:28.848603+00:00"
+   }
+  },
+  {
+   "key": "JP:2871",
+   "name": "ニチレイ",
+   "name_en": "Nichirei Corporation",
+   "ticker": "2871",
+   "market": "JP",
+   "mentions": [
+    {
+     "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+     "channel_name": "Sho's投資情報局",
+     "channel_short": "Sho",
+     "slot": 3,
+     "video_id": "3WA7dwqPk4c",
+     "video_title": "12/29【日本株に稼ぎ時‼️半導体株ついに復活か⁉️キオクシア急落はヤバい‼】日経平均は損益通算最終で下落→年末安銘柄に買い圧力発生⁉バリュー株強いぞ‼ドル円１６２円、米国株、仮想通貨BTC",
+     "published": "2026-12-28T09:15:01+00:00",
+     "stance": "bullish",
+     "stance_note": "大量保有報告等の材料で急騰",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "オアシスによる大量保有報告や各種思惑材料の浮上を受けて株価が急騰し、日経平均の上昇寄与度上位に入った。"
+     ],
+     "timestamp": "27:21",
+     "seconds": 1641,
+     "confidence": "medium"
+    }
+   ],
+   "consensus": {
+    "bullish": 1,
+    "bearish": 0,
+    "neutral": 0
+   },
+   "voices": 1,
+   "split": false,
+   "last_mentioned": "2026-12-28T09:15:01+00:00",
+   "channel_ids": [
+    "UCK9Pl6bbWqMC_x7IDca2tIg"
+   ],
+   "price": {
+    "date": "2026-12-28",
+    "close": 2625.0,
+    "change_pct": 13.91,
+    "live": null,
+    "live_change_pct": null,
+    "live_time": null,
+    "volume": 11288400,
+    "volume_ratio": 7.81,
+    "rsi14": 75.1,
+    "rsi_zone": "買われすぎ",
+    "ma25": 2327.4,
+    "ma75": 2229.92,
+    "trend": "上昇基調",
+    "pos52": 100,
+    "spark": [
+     2148.5,
+     2152.0,
+     2151.0,
+     2257.0,
+     2129.5,
+     2138.0,
+     2126.0,
+     2279.0,
+     2343.0,
+     2359.0,
+     2417.0,
+     2389.0,
+     2337.5,
+     2347.5,
+     2310.0,
+     2309.0,
+     2359.0,
+     2309.0,
+     2270.0,
+     2242.5,
+     2239.0,
+     2302.0,
+     2303.0,
+     2336.0,
+     2360.5,
+     2340.0,
+     2354.0,
+     2362.5,
+     2341.0,
+     2375.0,
+     2380.5,
+     2328.5,
+     2346.5,
+     2312.0,
+     2268.5,
+     2268.0,
+     2264.0,
+     2285.0,
+     2304.5,
+     2625.0
+    ],
+    "currency": "JPY",
+    "exchange_name": "Tokyo",
+    "market_open": false,
+    "symbol": "2871.T",
+    "source": "yahoo",
+    "fetched_at": "2026-12-28T23:51:54.992999+00:00"
    }
   },
   {
