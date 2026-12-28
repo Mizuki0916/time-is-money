@@ -1,6 +1,134 @@
 {
- "generated_at": "2026-12-28T23:52:45.414685+09:00",
+ "generated_at": "2026-12-29T06:56:45.008150+09:00",
  "videos": [
+  {
+   "video_id": "hcUBYbVVIcw",
+   "title": "12/28【日本株稼ぎ時や‼︎半導体株ついに買いか⁉】キオクシア急落で日経平均続落。バリュー株強いぞ‼ドル円１６１円、米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC反発",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "published": "2026-12-28T14:22:26+00:00",
+   "overview": "この動画では、年末の損益通算に伴う投げ売りが最終日を迎えたことを受け、日本株全体の地合いや個別銘柄の需給変化についての分析が行われています。フジクラや任天堂などチャート形状や需給が良い銘柄には強気の姿勢が示された一方、キオクシアのように信用買い残が多く需給が悪化している銘柄には警戒感が示されました。投資判断においては需給とテクニカル指標の改善を見極め、初動を捉えることの重要性が強調されています。",
+   "market_view": "損益通算に伴う売り圧力が一服し受給改善期待の買いが入りやすい局面だが、銘柄選定では需給の良し悪しを最優先で確認する必要がある。",
+   "market": "JP",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "フジクラ",
+     "ticker": "5803",
+     "stance": "bullish",
+     "timestamp": "01:54"
+    },
+    {
+     "name": "キオクシアホールディングス",
+     "ticker": "285A",
+     "stance": "bearish",
+     "timestamp": "05:27"
+    },
+    {
+     "name": "JX金属",
+     "ticker": "5016",
+     "stance": "neutral",
+     "timestamp": "09:28"
+    },
+    {
+     "name": "任天堂",
+     "ticker": "7974",
+     "stance": "bullish",
+     "timestamp": "16:20"
+    },
+    {
+     "name": "安川電機",
+     "ticker": "6506",
+     "stance": "neutral",
+     "timestamp": "22:10"
+    },
+    {
+     "name": "村田製作所",
+     "ticker": "6981",
+     "stance": "bearish",
+     "timestamp": "25:30"
+    },
+    {
+     "name": "川崎重工業",
+     "ticker": "7012",
+     "stance": "neutral",
+     "timestamp": "31:10"
+    },
+    {
+     "name": "ワークマン",
+     "ticker": "7564",
+     "stance": "bullish",
+     "timestamp": "57:30"
+    }
+   ]
+  },
+  {
+   "video_id": "QIJ7VTSNFKQ",
+   "title": "【日経平均】半導体輸出規制警戒 年内の不穏な値動き 来年のシナリオを立てろ   サンディスク・キオクシア・アドバンテスト・東京エレクトロン・サイバートラスト・オンコリスバイオ",
+   "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
+   "channel_name": "Trader's Lab",
+   "channel_short": "TL",
+   "slot": 1,
+   "published": "2026-12-28T10:00:34+00:00",
+   "overview": "2026年年末の株式市場について、日経平均は下げ基調が継続しており2022年の調整相場に酷似する下落リスクを警戒する分析を行っています。米国の半導体輸出規制強化を巡る不透明感や日経平均寄与度が高い主力半導体株の弱さが重しとなっています。個別では過熱感のあるサイバートラストや、失望売りで連続ストップ安となったオンコリスバイオのトレード戦略が解説されています。",
+   "market_view": "日経平均や米主要指数は下落基調を否定できておらず、年明け以降に2022年の利上げ相場のような長期調整へ発展するリスクがあるため警戒が必要です。",
+   "market": "MIX",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "日経平均株価",
+     "ticker": "N225",
+     "stance": "bearish",
+     "timestamp": "02:10"
+    },
+    {
+     "name": "NVIDIA",
+     "ticker": "NVDA",
+     "stance": "bearish",
+     "timestamp": "17:54"
+    },
+    {
+     "name": "サンディスク",
+     "ticker": "WDC",
+     "stance": "bearish",
+     "timestamp": "18:45"
+    },
+    {
+     "name": "キオクシアホールディングス",
+     "ticker": "285A",
+     "stance": "bearish",
+     "timestamp": "19:15"
+    },
+    {
+     "name": "アドバンテスト",
+     "ticker": "6857",
+     "stance": "bearish",
+     "timestamp": "20:36"
+    },
+    {
+     "name": "東京エレクトロン",
+     "ticker": "8035",
+     "stance": "bearish",
+     "timestamp": "21:40"
+    },
+    {
+     "name": "サイバートラスト",
+     "ticker": "4498",
+     "stance": "bullish",
+     "timestamp": "21:55"
+    },
+    {
+     "name": "オンコリスバイオファーマ",
+     "ticker": "4588",
+     "stance": "neutral",
+     "timestamp": "23:02"
+    }
+   ]
+  },
   {
    "video_id": "hm9I-6e0DbI",
    "title": "損出しするべき？キオクシア・ソフトバンクグループ・フジクラ・太陽誘電・イビデンなど　株式テクニカルチャート分析",
@@ -127,46 +255,6 @@
    "picks": []
   },
   {
-   "video_id": "iRXGP3u8RaE",
-   "title": "12/26【日本株稼ぎ時や‼︎半導体株ついに買いか⁉】キオクシア急落で日経平均続落。バリュー株強いぞ‼ドル円１６１円、米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC反発",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "published": "2026-12-26T03:00:00+00:00",
-   "overview": "日経平均株価の続落に伴い、半導体関連株やハイテク株の投げ売りが続く現状と今後の展開を解説しています。信用売り残8000億円の節目や過去2018年等の相場パターンと比較し、受給関係とテクニカル指標に基づいた市場の二極化傾向を指摘。堅調なバリュー株と投げ売られた半導体株の買い場探しの戦略を提示しています。",
-   "market_view": "年内の日経平均はボックス圏での推移を予想。需給が良く移動平均線のゴールデンクロスが点灯するバリュー株優位が続く一方、半導体株は損益通算通過後の反発余地に注目。",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "キオクシアホールディングス",
-     "ticker": "285A",
-     "stance": "bearish",
-     "timestamp": "35:25"
-    },
-    {
-     "name": "任天堂",
-     "ticker": "7974",
-     "stance": "bullish",
-     "timestamp": "34:15"
-    },
-    {
-     "name": "SUBARU",
-     "ticker": "7270",
-     "stance": "bullish",
-     "timestamp": "34:50"
-    },
-    {
-     "name": "フジクラ",
-     "ticker": "5803",
-     "stance": "bearish",
-     "timestamp": "35:43"
-    }
-   ]
-  },
-  {
    "video_id": "FrdZg5q8oeU",
    "title": "【日経平均】不穏な雰囲気漂う 個別はサイバーセキュリティが熱い！ オンコリスバイオは恐怖の下げ！   サンディスク・キオクシア・アドバンテスト東京エレクトロン・オンコリスバイオ・サイバートラスト",
    "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
@@ -209,46 +297,6 @@
      "ticker": "4588",
      "stance": "bearish",
      "timestamp": "27:38"
-    }
-   ]
-  },
-  {
-   "video_id": "ZZ_SZId47kA",
-   "title": "【日経平均】やばい事起きる 楽観視してる人 これ見ても買いますか？ サイバー関連が熱い？  NVIDIA・アドバンテスト・オンコリスバイオ・サイバートラスト",
-   "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
-   "channel_name": "Trader's Lab",
-   "channel_short": "TL",
-   "slot": 1,
-   "published": "2026-12-23T11:29:46+00:00",
-   "overview": "本動画では、年末年始に向けた日経平均株価や米国主要指数のチャート分析と今後のリスク要因が解説されています。米中リスクによる半導体株安や需給の重さを背景に、年明け以降相場全体に対して警戒感を示しています。個別銘柄では、急落したオンコリスバイオや半導体関連のアドバンテスト、NVIDIA、サイバートラストのテクニカル分析を行っています。",
-   "market_view": "米半導体規制への警戒感や信用需給の重さから、指数全体は戻り売り圧力が強く年明け以降も波乱の展開を警戒しています。",
-   "market": "MIX",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "NVIDIA",
-     "ticker": "NVDA",
-     "stance": "bearish",
-     "timestamp": "24:25"
-    },
-    {
-     "name": "アドバンテスト",
-     "ticker": "6857",
-     "stance": "bearish",
-     "timestamp": "25:15"
-    },
-    {
-     "name": "オンコリスバイオファーマ",
-     "ticker": "4588",
-     "stance": "neutral",
-     "timestamp": "26:40"
-    },
-    {
-     "name": "サイバートラスト",
-     "ticker": "4498",
-     "stance": "bullish",
-     "timestamp": "32:32"
     }
    ]
   },
