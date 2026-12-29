@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T06:50:28.157080+00:00",
+ "updated_at": "2026-12-29T15:28:41.527792+00:00",
  "symbols": {
   "JP:1111": {
    "date": "2026-08-17",
@@ -4165,10 +4165,10 @@
    "date": "2026-12-28",
    "close": 141.85,
    "change_pct": 0.01,
-   "live": null,
-   "live_change_pct": null,
-   "live_time": null,
-   "volume": 139280600,
+   "live": 142.06,
+   "live_change_pct": 0.15,
+   "live_time": 1798558120,
+   "volume": 140549200,
    "volume_ratio": 0.46,
    "rsi14": 47.4,
    "rsi_zone": "中立",
@@ -4220,10 +4220,10 @@
    ],
    "currency": "USD",
    "exchange_name": "NasdaqGS",
-   "market_open": false,
+   "market_open": true,
    "symbol": "NVDA",
    "source": "yahoo",
-   "fetched_at": "2026-12-28T21:55:28.848603+00:00"
+   "fetched_at": "2026-12-29T15:28:41.527792+00:00"
   },
   "JP:593A": {
    "date": "2026-09-08",
@@ -4991,11 +4991,11 @@
    "date": "2026-12-28",
    "close": 358.47,
    "change_pct": -0.36,
-   "live": null,
-   "live_change_pct": null,
-   "live_time": null,
-   "volume": 4300462,
-   "volume_ratio": 0.64,
+   "live": 356.62,
+   "live_change_pct": -0.51,
+   "live_time": 1798558120,
+   "volume": 4308400,
+   "volume_ratio": 0.65,
    "rsi14": 56.9,
    "rsi_zone": "中立",
    "ma25": 322.31,
@@ -5046,10 +5046,10 @@
    ],
    "currency": "USD",
    "exchange_name": "NasdaqGS",
-   "market_open": false,
+   "market_open": true,
    "symbol": "WDC",
    "source": "yahoo",
-   "fetched_at": "2026-12-28T21:55:28.848603+00:00"
+   "fetched_at": "2026-12-29T15:28:41.527792+00:00"
   },
   "JP:6522": {
    "date": "2026-08-28",
@@ -6975,10 +6975,10 @@
    "date": "2026-12-28",
    "close": 746.26,
    "change_pct": -1.83,
-   "live": null,
-   "live_change_pct": null,
-   "live_time": null,
-   "volume": 23939811,
+   "live": 729.15,
+   "live_change_pct": -2.29,
+   "live_time": 1798558126,
+   "volume": 24139400,
    "volume_ratio": 0.61,
    "rsi14": 48.4,
    "rsi_zone": "中立",
@@ -7030,10 +7030,10 @@
    ],
    "currency": "USD",
    "exchange_name": "NasdaqGS",
-   "market_open": false,
+   "market_open": true,
    "symbol": "MU",
    "source": "yahoo",
-   "fetched_at": "2026-12-28T21:55:28.848603+00:00"
+   "fetched_at": "2026-12-29T15:28:41.527792+00:00"
   },
   "US:ADBE": {
    "date": "2026-09-04",
@@ -8319,11 +8319,11 @@
    "date": "2026-12-28",
    "close": 117.71,
    "change_pct": -1.94,
-   "live": null,
-   "live_change_pct": null,
-   "live_time": null,
-   "volume": 15218595,
-   "volume_ratio": 0.42,
+   "live": 116.68,
+   "live_change_pct": -0.88,
+   "live_time": 1798558123,
+   "volume": 15560900,
+   "volume_ratio": 0.43,
    "rsi14": 55.2,
    "rsi_zone": "中立",
    "ma25": 108.29,
@@ -8374,10 +8374,10 @@
    ],
    "currency": "USD",
    "exchange_name": "NYSE",
-   "market_open": false,
+   "market_open": true,
    "symbol": "ORCL",
    "source": "yahoo",
-   "fetched_at": "2026-12-28T21:55:28.848603+00:00"
+   "fetched_at": "2026-12-29T15:28:41.527792+00:00"
   },
   "JP:1605": {
    "date": "2026-12-03",
