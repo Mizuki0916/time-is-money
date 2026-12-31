@@ -1,6 +1,79 @@
 {
- "generated_at": "2027-01-01T05:46:52.616822+09:00",
+ "generated_at": "2027-01-01T08:40:03.070950+09:00",
  "videos": [
+  {
+   "video_id": "x-iMv1s6fCU",
+   "title": "2026年→2027年　ゆく投資くる投資　年越しLIVE！！！！！",
+   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
+   "channel_name": "トレーダーTOMO",
+   "channel_short": "TOMO",
+   "slot": 2,
+   "published": "2026-12-31T15:23:45+00:00",
+   "overview": "年越しライブ配信において、2027年に向けた相場展望と注目銘柄の見解が語られました。日経平均は自社株買いやAI半導体関連の回復を背景に7万円到達の可能性があるとし、前半はTOPIX優位、後半にかけて半導体が追いかける展開を予想しています。個別銘柄ではNTTやキオクシア、NEC、電源開発などを高評価し、テーマ性や足型の良さに着目した売買戦略を解説しています。",
+   "market_view": "2027年の日経平均は自社株買いの支えやAIデータセンター投資の継続により、高値を狙える環境であり7万円超えも十分にあり得ると見ています。",
+   "market": "JP",
+   "no_transcript": false,
+   "skip_reason": "",
+   "picks": [
+    {
+     "name": "NTT",
+     "ticker": "9432",
+     "stance": "bullish",
+     "timestamp": "12:30"
+    },
+    {
+     "name": "キオクシアホールディングス",
+     "ticker": "285A",
+     "stance": "bullish",
+     "timestamp": "19:24"
+    },
+    {
+     "name": "JX金属",
+     "ticker": "5024",
+     "stance": "bullish",
+     "timestamp": "05:51"
+    },
+    {
+     "name": "NEC",
+     "ticker": "6701",
+     "stance": "bullish",
+     "timestamp": "24:28"
+    },
+    {
+     "name": "電源開発(J-POWER)",
+     "ticker": "9513",
+     "stance": "bullish",
+     "timestamp": "31:54"
+    },
+    {
+     "name": "HENNGE",
+     "ticker": "4475",
+     "stance": "bullish",
+     "timestamp": "35:10"
+    },
+    {
+     "name": "サンリオ",
+     "ticker": "8136",
+     "stance": "bullish",
+     "timestamp": "56:05"
+    }
+   ]
+  },
+  {
+   "video_id": "XqigQ24DiF8",
+   "title": "1/1【日本株、半導体株年明けどうなる⁉2026年相場まとめ】キオクシア急騰。日経平均続伸で非AI関連銘柄強い‼ドル円162円、米国株、ナスダック、ハイテク株下落。仮想通貨BTC反発",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "published": "2026-12-31T12:44:41+00:00",
+   "overview": "",
+   "market_view": "",
+   "market": "",
+   "no_transcript": true,
+   "skip_reason": "動画が非公開・削除・配信予定などで取得できません",
+   "picks": []
+  },
   {
    "video_id": "HkUwg_rpcfE",
    "title": "トランプ氏、イラン攻撃再開を本格検討銅関税15％明日から！2026年相場をサラッと振り返る",
@@ -152,82 +225,6 @@
    ]
   },
   {
-   "video_id": "R4WDwVOVmkk",
-   "title": "12/30【日本株爆益‼︎半導体株ついに買いか‼】キオクシア上昇、日経平均続伸。バリュー株強いぞ‼ドル円162円、米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC反発",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "published": "2026-12-30T14:28:30+00:00",
-   "overview": "12月30日の大納会後に行われたライブ配信動画です。日経平均株価の年内プラス着地や年間を通じた相場予想の的中を振り返りつつ、チャンネル視聴者からの利益報告や勝率アンケート結果を共有しています。また、寄り底から上昇する最近の相場傾向や需給面の分析を踏まえ、日本電信電話、IHI、任天堂など複数の個別銘柄についてテクニカル分析を行っています。",
-   "market_view": "日経平均株価は大幅プラスで着地したものの、理論値PER16倍付近が目先の天井ラインとして意識されます。日勝合計の売り残が高水準ですが配当落ち後の来月初頭のデータを確認するまでは慎重な見極めが必要です。",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "日本電信電話",
-     "ticker": "9432",
-     "stance": "bullish",
-     "timestamp": "08:27"
-    },
-    {
-     "name": "フジクラ",
-     "ticker": "5803",
-     "stance": "bullish",
-     "timestamp": "12:15"
-    },
-    {
-     "name": "日東紡績",
-     "ticker": "3110",
-     "stance": "bullish",
-     "timestamp": "23:01"
-    },
-    {
-     "name": "AGC",
-     "ticker": "5201",
-     "stance": "bearish",
-     "timestamp": "24:00"
-    },
-    {
-     "name": "TOWA",
-     "ticker": "6315",
-     "stance": "bullish",
-     "timestamp": "27:26"
-    },
-    {
-     "name": "IHI",
-     "ticker": "7013",
-     "stance": "bullish",
-     "timestamp": "39:00"
-    },
-    {
-     "name": "ルネサスエレクトロニクス",
-     "ticker": "6723",
-     "stance": "neutral",
-     "timestamp": "42:30"
-    },
-    {
-     "name": "三井E&S",
-     "ticker": "7003",
-     "stance": "neutral",
-     "timestamp": "57:20"
-    },
-    {
-     "name": "任天堂",
-     "ticker": "7974",
-     "stance": "bullish",
-     "timestamp": "01:02:00"
-    },
-    {
-     "name": "住友金属鉱山",
-     "ticker": "5713",
-     "stance": "neutral",
-     "timestamp": "01:09:55"
-    }
-   ]
-  },
-  {
    "video_id": "QIJ7VTSNFKQ",
    "title": "【日経平均】半導体輸出規制警戒 年内の不穏な値動き 来年のシナリオを立てろ   サンディスク・キオクシア・アドバンテスト・東京エレクトロン・サイバートラスト・オンコリスバイオ",
    "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
@@ -288,64 +285,6 @@
      "ticker": "4588",
      "stance": "neutral",
      "timestamp": "23:02"
-    }
-   ]
-  },
-  {
-   "video_id": "MeVnpQsWgbQ",
-   "title": "今日の活況銘柄を見てみる！（キオクシア・ソフトバンクグループ・フジクラ・ハーモニックドライブ・Jフロント・レアアース関連・サイバーセキュリティ関連など）株式テクニカルチャート分析",
-   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-   "channel_name": "トレーダーTOMO",
-   "channel_short": "TOMO",
-   "slot": 2,
-   "published": "2026-12-28T07:22:09+00:00",
-   "overview": "年末最終週の薄商い相場において、日経平均が6万円を割り込む中、デイトレードに適した活況銘柄のテクニカル分析を行っています。大型半導体株の重さが目立つ一方、テーマ性のある小型株やフィジカルAI、レアアース関連銘柄に資金がシフトする展開を解説。キオクシアやソフトバンクグループ、ハーモニック・ドライブ、Jフロントなどのチャート形状や需給関係について詳しく触れています。",
-   "market_view": "日経平均は薄商いの中で6万円を割り込みレンジ推移となっていますが、大型株に資金が入りにくい一方でグロース市場やテーマ性を持つ小型株に強さが見られる相場環境です。",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "キオクシアホールディングス",
-     "ticker": "285A",
-     "stance": "bearish",
-     "timestamp": "03:36"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "ticker": "9984",
-     "stance": "bullish",
-     "timestamp": "05:08"
-    },
-    {
-     "name": "フジクラ",
-     "ticker": "5803",
-     "stance": "neutral",
-     "timestamp": "06:20"
-    },
-    {
-     "name": "ハーモニック・ドライブ・システムズ",
-     "ticker": "6324",
-     "stance": "bullish",
-     "timestamp": "07:18"
-    },
-    {
-     "name": "J.フロント リテイリング",
-     "ticker": "3086",
-     "stance": "bearish",
-     "timestamp": "09:08"
-    },
-    {
-     "name": "非上場パートナーズ",
-     "ticker": "657A",
-     "stance": "bullish",
-     "timestamp": "10:48"
-    },
-    {
-     "name": "岡本硝子",
-     "ticker": "7746",
-     "stance": "neutral",
-     "timestamp": "12:05"
     }
    ]
   },

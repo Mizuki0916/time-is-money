@@ -1,6 +1,23 @@
 {
  "videos": [
   {
+   "video_id": "XqigQ24DiF8",
+   "title": "1/1【日本株、半導体株年明けどうなる⁉2026年相場まとめ】キオクシア急騰。日経平均続伸で非AI関連銘柄強い‼ドル円162円、米国株、ナスダック、ハイテク株下落。仮想通貨BTC反発",
+   "published": "2026-12-31T12:44:41+00:00",
+   "description": "「12か月20％オフ」のメンバークーポンの有効期限1/3まで。枚数制限あり\nMEDIABLEのVIP、プラチナが対象です。\n\n ※クーポンコード：2026last\n\n◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーーーーーーーー",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "no_transcript": true,
+   "skip_reason": "動画が非公開・削除・配信予定などで取得できません",
+   "attempts": 1,
+   "overview": "",
+   "market_view": "",
+   "market": "",
+   "picks": []
+  },
+  {
    "video_id": "GcGpTA1kbuo",
    "title": "12/31【日本株、半導体株年明けどうなる⁉2026年相場まとめ】キオクシア急騰。日経平均続伸で非AI関連銘柄強い‼ドル円162円、米国株、ナスダック、ハイテク株下落。仮想通貨BTC反発",
    "published": "2026-12-31T03:00:05+00:00",
@@ -82,193 +99,6 @@
       "チャート形状において三角持ち合いの保ち合いを明確に上放れて上昇傾向にあるため。"
      ],
      "timestamp": "33:16",
-     "confidence": "medium"
-    }
-   ]
-  },
-  {
-   "video_id": "R4WDwVOVmkk",
-   "title": "12/30【日本株爆益‼︎半導体株ついに買いか‼】キオクシア上昇、日経平均続伸。バリュー株強いぞ‼ドル円162円、米国株、ナスダック、ハイテク株どうなる。仮想通貨BTC反発",
-   "published": "2026-12-30T14:28:30+00:00",
-   "description": "「12か月20％オフ」のメンバークーポンの有効期限1/3まで。枚数制限あり\nMEDIABLEのVIP、プラチナが対象です。\n\n ※クーポンコード：2026last\n\n◆Mediableはこちらから\nhttps://mediable.jp/channels/f665eb63-743a-4e5b-aafa-de6c9142c945\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【秘話】https://youtube.com/live/8NnnTwlmxKg\n\n◆LINEスタンプはこちらから\nhttps://line.me/S/sticker/16105562\n\n◆使用している分析ツールのリンクはこちらから\nhttps://jp.tradingview.com/gopro/?share_your_love=yukiha1002\nーーーーーーーーーーーーーーーーーーーーーーー",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "no_transcript": false,
-   "skip_reason": "",
-   "overview": "12月30日の大納会後に行われたライブ配信動画です。日経平均株価の年内プラス着地や年間を通じた相場予想の的中を振り返りつつ、チャンネル視聴者からの利益報告や勝率アンケート結果を共有しています。また、寄り底から上昇する最近の相場傾向や需給面の分析を踏まえ、日本電信電話、IHI、任天堂など複数の個別銘柄についてテクニカル分析を行っています。",
-   "market_view": "日経平均株価は大幅プラスで着地したものの、理論値PER16倍付近が目先の天井ラインとして意識されます。日勝合計の売り残が高水準ですが配当落ち後の来月初頭のデータを確認するまでは慎重な見極めが必要です。",
-   "market": "JP",
-   "picks": [
-    {
-     "name": "日本電信電話",
-     "name_en": "Nippon Telegraph and Telephone Corporation",
-     "ticker": "9432",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "バンドウォーク形成で180円回復",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "ボリンジャーバンドのプラス2シグマに沿って上昇するバンドウォークが始まっており180円台を回復している。",
-      "過去に引いたフィボナッチのレッドゾーンである194円から203円のラインに向かって上昇している。"
-     ],
-     "timestamp": "08:27",
-     "confidence": "medium"
-    },
-    {
-     "name": "フジクラ",
-     "name_en": "Fujikura Ltd.",
-     "ticker": "5803",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "寄り底からの急上昇と上抜け期待",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "寄り付きで大きく下落したものの、その後に急上昇してプラテンする最近の傾向通りの動きを見せている。",
-      "ボリンジャーバンドの幅縮小からトンネルを形成し、上抜けてバンドウォークになるかが注目される。"
-     ],
-     "timestamp": "12:15",
-     "confidence": "medium"
-    },
-    {
-     "name": "日東紡績",
-     "name_en": "Nittobo",
-     "ticker": "3110",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "三角持ち合い上抜けで初動の可能性",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "三角持ち合いからRSIが上抜けており、MACDがゴールデンクロスを形成すれば上昇初動となる可能性がある。",
-      "PER18.1倍、PBR2.36倍、信用倍率は2.1倍となっており指標面でも悪くない水準にある。"
-     ],
-     "timestamp": "23:01",
-     "confidence": "medium"
-    },
-    {
-     "name": "AGC",
-     "name_en": "AGC Inc.",
-     "ticker": "5201",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "チャート形状が弱く下落警戒",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "ガラスセクター全般が弱い動きとなっており、チャート上の意識されるサポートラインを下回っている。",
-      "現在の意識されているラインを下回ってきた場合は、さらに一段安へ向かう可能性があるため警戒が必要である。"
-     ],
-     "timestamp": "24:00",
-     "confidence": "medium"
-    },
-    {
-     "name": "TOWA",
-     "name_en": "TOWA Corporation",
-     "ticker": "6315",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "複数移動平均線のクロスと上抜け期待",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "株価の下落が限定的であり、逆ヘッドアンドショルダーの形状を形成して上抜けるかが焦点となっている。",
-      "50日や75日、100日移動平均線のゴールデンクロス形成が進み、逆ヘッドアンドショルダー完成後の上昇が期待される。"
-     ],
-     "timestamp": "27:26",
-     "confidence": "medium"
-    },
-    {
-     "name": "IHI",
-     "name_en": "IHI Corporation",
-     "ticker": "7013",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "逆ヘッドアンドショルダー抜けで需給改善",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "逆ヘッドアンドショルダーを上抜けてからトレンドが発生しており、バンドウォークの形状になりつつある。",
-      "信用買い残がピーク時の約730万株から減少傾向にあり、受給バランスの改善が明確に見られている。"
-     ],
-     "timestamp": "39:00",
-     "confidence": "high"
-    },
-    {
-     "name": "ルネサスエレクトロニクス",
-     "name_en": "Renesas Electronics Corporation",
-     "ticker": "6723",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "揉み合い中で明確な初動待ち",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "悪材料で下げた後に揉み合いが続いており、現時点では明確な上昇初動のシグナルは確認できない。",
-      "50日移動平均線付近でとどまっており、5日線と50日線のゴールデンクロス形成後の動きを注視する必要がある。"
-     ],
-     "timestamp": "42:30",
-     "confidence": "medium"
-    },
-    {
-     "name": "三井E&S",
-     "name_en": "Mitsui E&S Co., Ltd.",
-     "ticker": "7003",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "200日線4400円付近での戻り売りに注意",
-     "target_price": "4400円",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "上昇トレンドでバンドウォーク中であるが、過去数ヶ月揉み合った4400円付近には戻り売りが出やすい。",
-      "200日移動平均線やフィボナッチのレッドゾーンが位置する4400円近辺が目先の上限ターゲットとなる。"
-     ],
-     "timestamp": "57:20",
-     "confidence": "medium"
-    },
-    {
-     "name": "任天堂",
-     "name_en": "Nintendo Co., Ltd.",
-     "ticker": "7974",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "強烈なバンドウォーク継続",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "9700円台まで上昇しており、ボリンジャーバンドに沿って力強く上昇するバンドウォークが継続している。",
-      "信用倍率が2.96倍まで改善しており、信用買い残の減少と売り残の増加により需給面も良好である。"
-     ],
-     "timestamp": "01:02:00",
-     "confidence": "high"
-    },
-    {
-     "name": "住友金属鉱山",
-     "name_en": "Sumitomo Metal Mining Co., Ltd.",
-     "ticker": "5713",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "高値から半値水準での底値模索",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "高値12,000円から半値程度まで下落して停滞しており、配当利回りは3.33%となっている。",
-      "PBRは0.76倍と解散価値を下回る水準にあるが、過去にはPBR0.4倍台の低い水準も存在した。"
-     ],
-     "timestamp": "01:09:55",
      "confidence": "medium"
     }
    ]
@@ -580,6 +410,138 @@
    ]
   },
   {
+   "video_id": "x-iMv1s6fCU",
+   "title": "2026年→2027年　ゆく投資くる投資　年越しLIVE！！！！！",
+   "published": "2026-12-31T15:23:45+00:00",
+   "description": "🔽「株オンラインサロン」新規メンバー募集中！\n→　https://yoor.jp/door/tradertomo\n\n※ 参加プラン別のサービス内容はこちらの動画で解説しています。\n→https://youtu.be/LtXywHzgOHs?si=G3UipVQW0JsWkv5t\n\n株好きが集まる楽しいサロンを目指してます♪\n初心者歓迎です～ご参加お待ちしています！",
+   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
+   "channel_name": "トレーダーTOMO",
+   "channel_short": "TOMO",
+   "slot": 2,
+   "no_transcript": false,
+   "skip_reason": "",
+   "overview": "年越しライブ配信において、2027年に向けた相場展望と注目銘柄の見解が語られました。日経平均は自社株買いやAI半導体関連の回復を背景に7万円到達の可能性があるとし、前半はTOPIX優位、後半にかけて半導体が追いかける展開を予想しています。個別銘柄ではNTTやキオクシア、NEC、電源開発などを高評価し、テーマ性や足型の良さに着目した売買戦略を解説しています。",
+   "market_view": "2027年の日経平均は自社株買いの支えやAIデータセンター投資の継続により、高値を狙える環境であり7万円超えも十分にあり得ると見ています。",
+   "market": "JP",
+   "picks": [
+    {
+     "name": "NTT",
+     "name_en": "Nippon Telegraph and Telephone Corporation",
+     "ticker": "9432",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "足型良好で高値更新、180円撤退ライン",
+     "target_price": "",
+     "entry": "",
+     "stop": "180円",
+     "reasons": [
+      "足型が非常に良く高値を取ってきており、180円付近を撤退ラインに設定すればトレンドに乗っていけると判断している。",
+      "従来の情報通信分野から光半導体や光関連技術への期待感が深まることで、今後の株価の上昇駆動になると見ている。"
+     ],
+     "timestamp": "12:30",
+     "confidence": "high"
+    },
+    {
+     "name": "キオクシアホールディングス",
+     "name_en": "Kioxia Holdings Corporation",
+     "ticker": "285A",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "7000〜8000円台は拾い集めゾーン",
+     "target_price": "",
+     "entry": "7000円〜8000円台",
+     "stop": "",
+     "reasons": [
+      "日経平均全体の反転には同社の活躍が不可欠であり、将来的な米国上場などの話題が進めば買い安心感が強まると見ている。",
+      "信用買い残が多く高値追いは避けるべきだが、7000円から8000円台の価格帯であれば中長期的に拾い集めてよい位置である。"
+     ],
+     "timestamp": "19:24",
+     "confidence": "high"
+    },
+    {
+     "name": "JX金属",
+     "name_en": "JX Advanced Metals Corporation",
+     "ticker": "5024",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "2000円割れは拾い集めて良い水準",
+     "target_price": "",
+     "entry": "2000円割れ",
+     "stop": "",
+     "reasons": [
+      "短期的に株価が下値を固めてきており、2000円を割り込むような局面があれば押し目買い・拾い集めを進めたい局面である。",
+      "既存の資源事業の不調リスクはあるものの、半導体向けの薄膜材料事業などの成長分野には大きな伸ばししろがあると見込んでいる。"
+     ],
+     "timestamp": "05:51",
+     "confidence": "medium"
+    },
+    {
+     "name": "NEC",
+     "name_en": "NEC Corporation",
+     "ticker": "6701",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "量子・セキュリティ材料評価で堅調",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "主力のITサービス事業が好調であることに加え、近年テーマ化している量子技術やセキュリティ関連銘柄としても高く評価できる。"
+     ],
+     "timestamp": "24:28",
+     "confidence": "medium"
+    },
+    {
+     "name": "電源開発(J-POWER)",
+     "name_en": "Electric Power Development Co., Ltd.",
+     "ticker": "9513",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "ネックライン上抜けの綺麗相場",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "ネックラインを上に抜けていく非常にきれいなチャート形状をしており、電力インフラという国策テーマの強さも追い風となっている。"
+     ],
+     "timestamp": "31:54",
+     "confidence": "high"
+    },
+    {
+     "name": "HENNGE",
+     "name_en": "HENNGE K.K.",
+     "ticker": "4475",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "セキュリティテーマで高足型維持",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "セキュリティ関連テーマに乗っており、チャートの形を崩さず適度な売りこなす動きが見られるため継続保有しやすい。"
+     ],
+     "timestamp": "35:10",
+     "confidence": "medium"
+    },
+    {
+     "name": "サンリオ",
+     "name_en": "Sanrio Company, Ltd.",
+     "ticker": "8136",
+     "market": "JP",
+     "stance": "bullish",
+     "stance_note": "割安放置、中長期での反転期待",
+     "target_price": "",
+     "entry": "",
+     "stop": "",
+     "reasons": [
+      "強力なIPを多数保持しているにもかかわらず株価指標面で過度に安くなっており、個人投資家の需給整理が進めば反転上昇すると予想している。"
+     ],
+     "timestamp": "56:05",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
    "video_id": "HkUwg_rpcfE",
    "title": "トランプ氏、イラン攻撃再開を本格検討銅関税15％明日から！2026年相場をサラッと振り返る",
    "published": "2026-12-31T04:50:20+00:00",
@@ -678,142 +640,6 @@
      ],
      "timestamp": "12:01",
      "confidence": "medium"
-    }
-   ]
-  },
-  {
-   "video_id": "MeVnpQsWgbQ",
-   "title": "今日の活況銘柄を見てみる！（キオクシア・ソフトバンクグループ・フジクラ・ハーモニックドライブ・Jフロント・レアアース関連・サイバーセキュリティ関連など）株式テクニカルチャート分析",
-   "published": "2026-12-28T07:22:09+00:00",
-   "description": "🔽日本株オンラインサロン（現在募集停止中）\nエンジョイプランはいつでも初月無料★\n→　https://yoor.jp/door/tradertomo\n\n※ 参加プラン別のサービス内容はこちらの動画で解説しています。\n→https://youtu.be/AGZetFvA-Xk?si=Qy_ctky7kW1QSOHX\n\n株好きが集まる楽しいサロンを目指してます♪\n初心者歓迎です～ご参加お待ちしています！\n\n🔽７つの参加特典\n\n参加特典1 しこり玉　基礎編\n\n参加特典2 重要ローソク足パターン\n\n参加特典3 超重要チャートパターン\n\n参加特典4 期待値プラスでも破産する理由（資金管理の重要性）\n\n参加特典5 デイトレ・スイング銘柄の判断基準\n\n参加特典6 長期保有銘柄紹介（26年11月更新）\n\n参加特典7 ゼロから知る日本の半導体セクター\n\n\n🔽サブチャンネルもやってます＾＾\nhttps://w",
-   "channel_id": "UCdQdRRLoajrt-5TEaAxslxA",
-   "channel_name": "トレーダーTOMO",
-   "channel_short": "TOMO",
-   "slot": 2,
-   "no_transcript": false,
-   "skip_reason": "",
-   "overview": "年末最終週の薄商い相場において、日経平均が6万円を割り込む中、デイトレードに適した活況銘柄のテクニカル分析を行っています。大型半導体株の重さが目立つ一方、テーマ性のある小型株やフィジカルAI、レアアース関連銘柄に資金がシフトする展開を解説。キオクシアやソフトバンクグループ、ハーモニック・ドライブ、Jフロントなどのチャート形状や需給関係について詳しく触れています。",
-   "market_view": "日経平均は薄商いの中で6万円を割り込みレンジ推移となっていますが、大型株に資金が入りにくい一方でグロース市場やテーマ性を持つ小型株に強さが見られる相場環境です。",
-   "market": "JP",
-   "picks": [
-    {
-     "name": "キオクシアホールディングス",
-     "name_en": "Kioxia Holdings Corporation",
-     "ticker": "285A",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "戻り売り圧力が重く下抜け警戒",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "信用買い残が多く真上の抵抗が重いため上昇しにくく三角持ち合いを下に抜けそうな形状。",
-      "板の状況も弱く買い主体が見えないため年明けの盛り上がりを待つのが無難な状態である。"
-     ],
-     "timestamp": "03:36",
-     "confidence": "high"
-    },
-    {
-     "name": "ソフトバンクグループ",
-     "name_en": "SoftBank Group Corp.",
-     "ticker": "9984",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "4300円を支持線に上目線継続",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "悪材料による急落時も4300円の支持線で下げ止まり下ヒゲ陽線を形成し上目線を継続できる。",
-      "上値の4500円付近は重いものの高値圏で8500万株の出来高を保ち売りをこなしている。"
-     ],
-     "timestamp": "05:08",
-     "confidence": "high"
-    },
-    {
-     "name": "フジクラ",
-     "name_en": "Fujikura Ltd.",
-     "ticker": "5803",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "2400円手前で揉み合い方向感模索",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "2400円ラインの手前で揉み合っており2380円のVWAPラインが支持線となっている。",
-      "2400円を大きく抜ければ三角持ち合い上抜けの形になるが現状は方向感が定まっていない。"
-     ],
-     "timestamp": "06:20",
-     "confidence": "medium"
-    },
-    {
-     "name": "ハーモニック・ドライブ・システムズ",
-     "name_en": "Harmonic Drive Systems Inc.",
-     "ticker": "6324",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "需給改善で新高値抜けを期待",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "フィジカルAI関連の注目銘柄として年末の薄商いの中でも出来高を伴い需給が改善している。",
-      "貸株の減少に伴い空売りの踏み上げやショートカバーが入る公算が高く7000円抜けも狙える。"
-     ],
-     "timestamp": "07:18",
-     "confidence": "high"
-    },
-    {
-     "name": "J.フロント リテイリング",
-     "name_en": "J. Front Retailing Co., Ltd.",
-     "ticker": "3086",
-     "market": "JP",
-     "stance": "bearish",
-     "stance_note": "制度変更による免税減収で警戒",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "免税手続きの変更により11月以降の免税売上高が約25パーセント減少して決算が失速。",
-      "週足で5連続陰線を形成しており制度変更による中長期的な業績圧迫が懸念される状況。"
-     ],
-     "timestamp": "09:08",
-     "confidence": "high"
-    },
-    {
-     "name": "非上場パートナーズ",
-     "name_en": "",
-     "ticker": "657A",
-     "market": "JP",
-     "stance": "bullish",
-     "stance_note": "上場来高値更新もデイトレ限定",
-     "target_price": "",
-     "entry": "",
-     "stop": "1050円",
-     "reasons": [
-      "上場来高値を更新しており1050円の上で耐えた後に1100円のラインを維持している。",
-      "場中の価格変動が非常に荒くスイングトレードは危険なためデイトレ限定で上値を狙う。"
-     ],
-     "timestamp": "10:48",
-     "confidence": "medium"
-    },
-    {
-     "name": "岡本硝子",
-     "name_en": "Okamoto Glass Co., Ltd.",
-     "ticker": "7746",
-     "market": "JP",
-     "stance": "neutral",
-     "stance_note": "レアアース思惑で急騰も日勝負",
-     "target_price": "",
-     "entry": "",
-     "stop": "",
-     "reasons": [
-      "米中摩擦を背景とした中国のレアアース規制強化の思惑から出来高を大幅に伸ばし急騰。",
-      "PERやPBRが割高な水準にあり持ち越しは危険なためデイトレードに限定した対応が必要。"
-     ],
-     "timestamp": "12:05",
-     "confidence": "high"
     }
    ]
   },
