@@ -1,6 +1,21 @@
 {
- "generated_at": "2027-01-02T06:09:58.743255+09:00",
+ "generated_at": "2027-01-02T07:57:22.337354+09:00",
  "videos": [
+  {
+   "video_id": "brPeYrIN92E",
+   "title": "1/2【日本株、半導体株年明けどうなる⁉利上げ懸念で日経CFD1000円安】キオクシア急騰。日経平均続伸で非AI関連銘柄強い‼ドル円162円、米国株、ナスダック、ハイテク株下落。仮想通貨BTC反発",
+   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
+   "channel_name": "Sho's投資情報局",
+   "channel_short": "Sho",
+   "slot": 3,
+   "published": "2027-01-01T13:16:38+00:00",
+   "overview": "",
+   "market_view": "",
+   "market": "",
+   "no_transcript": true,
+   "skip_reason": "動画が非公開・削除・配信予定などで取得できません",
+   "picks": []
+  },
   {
    "video_id": "x-iMv1s6fCU",
    "title": "2026年→2027年　ゆく投資くる投資　年越しLIVE！！！！！",
@@ -121,46 +136,6 @@
    ]
   },
   {
-   "video_id": "GcGpTA1kbuo",
-   "title": "12/31【日本株、半導体株年明けどうなる⁉2026年相場まとめ】キオクシア急騰。日経平均続伸で非AI関連銘柄強い‼ドル円162円、米国株、ナスダック、ハイテク株下落。仮想通貨BTC反発",
-   "channel_id": "UCK9Pl6bbWqMC_x7IDca2tIg",
-   "channel_name": "Sho's投資情報局",
-   "channel_short": "Sho",
-   "slot": 3,
-   "published": "2026-12-31T03:00:05+00:00",
-   "overview": "2026年の相場振り返りと年明けに向けた相場展望を解説する動画。日経平均は続伸し6万1,060円で引けたが、PER16倍の理論値付近が上値抵抗として重いと指摘。市場全体の空売り残高や信用倍率の推移から2018年相場との類似性を解説し、年前半は出遅れバリュー株など非AI関連銘柄が堅調に推移し、年半ばから後半にかけて受給が改善した半導体株の復活が期待されると分析している。",
-   "market_view": "日経平均はPER16倍ラインが上値抵抗となりやすい。年前半は非AI関連の出遅れバリュー株中心の展開となり、年半ば以降に受給改善を待って半導体株の本格回復が期待される。",
-   "market": "JP",
-   "no_transcript": false,
-   "skip_reason": "",
-   "picks": [
-    {
-     "name": "任天堂",
-     "ticker": "7974",
-     "stance": "bullish",
-     "timestamp": "05:39"
-    },
-    {
-     "name": "ソニーグループ",
-     "ticker": "6758",
-     "stance": "bullish",
-     "timestamp": "05:39"
-    },
-    {
-     "name": "キオクシアホールディングス",
-     "ticker": "285A",
-     "stance": "neutral",
-     "timestamp": "04:59"
-    },
-    {
-     "name": "フジクラ",
-     "ticker": "5803",
-     "stance": "bullish",
-     "timestamp": "33:16"
-    }
-   ]
-  },
-  {
    "video_id": "1f-jXsFWBpU",
    "title": "2026年 LAST LIVE 今年も1年間ありがとうございました！",
    "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
@@ -225,66 +200,60 @@
    ]
   },
   {
-   "video_id": "QIJ7VTSNFKQ",
-   "title": "【日経平均】半導体輸出規制警戒 年内の不穏な値動き 来年のシナリオを立てろ   サンディスク・キオクシア・アドバンテスト・東京エレクトロン・サイバートラスト・オンコリスバイオ",
+   "video_id": "vmKNqciL8RA",
+   "title": "大納会 今年もお疲れ様でした！ 来年の相場はやばい動きになります PQC・サイバー関連が熱いか  キオクシア・サイバートラスト・セグエ・網屋・HENNGE・オンコリスバイオ・ノースサンド",
    "channel_id": "UCsaeHha7ai_NNX8or8Jyb-g",
    "channel_name": "Trader's Lab",
    "channel_short": "TL",
    "slot": 1,
-   "published": "2026-12-28T10:00:34+00:00",
-   "overview": "2026年年末の株式市場について、日経平均は下げ基調が継続しており2022年の調整相場に酷似する下落リスクを警戒する分析を行っています。米国の半導体輸出規制強化を巡る不透明感や日経平均寄与度が高い主力半導体株の弱さが重しとなっています。個別では過熱感のあるサイバートラストや、失望売りで連続ストップ安となったオンコリスバイオのトレード戦略が解説されています。",
-   "market_view": "日経平均や米主要指数は下落基調を否定できておらず、年明け以降に2022年の利上げ相場のような長期調整へ発展するリスクがあるため警戒が必要です。",
-   "market": "MIX",
+   "published": "2026-12-30T11:49:47+00:00",
+   "overview": "2026年大納会を迎え、AI半導体バブルの低迷と調整局面の警戒、そして来年テーマ株として有望なサイバーセキュリティ関連銘柄の分析が解説されました。主要指数はダウ理論や移動平均線から依然として下落基調・レンジ内にあると分析され、今後はモメンタムのあるテーマ株や急落後の自律反発狙いなど丁寧な銘柄選定が重要になると示されています。",
+   "market_view": "日経平均や米株指数は10月高値を基準とした下落N波動が否定されておらず、戻り高値を超えるまでは上目線になれない厳しい調整・レンジ相場が続くと分析されています。",
+   "market": "JP",
    "no_transcript": false,
    "skip_reason": "",
    "picks": [
     {
-     "name": "日経平均株価",
-     "ticker": "N225",
-     "stance": "bearish",
-     "timestamp": "02:10"
-    },
-    {
-     "name": "NVIDIA",
-     "ticker": "NVDA",
-     "stance": "bearish",
-     "timestamp": "17:54"
-    },
-    {
-     "name": "サンディスク",
-     "ticker": "WDC",
-     "stance": "bearish",
-     "timestamp": "18:45"
-    },
-    {
-     "name": "キオクシアホールディングス",
+     "name": "キオクシア",
      "ticker": "285A",
      "stance": "bearish",
-     "timestamp": "19:15"
-    },
-    {
-     "name": "アドバンテスト",
-     "ticker": "6857",
-     "stance": "bearish",
-     "timestamp": "20:36"
-    },
-    {
-     "name": "東京エレクトロン",
-     "ticker": "8035",
-     "stance": "bearish",
-     "timestamp": "21:40"
+     "timestamp": "29:45"
     },
     {
      "name": "サイバートラスト",
      "ticker": "4498",
      "stance": "bullish",
-     "timestamp": "21:55"
+     "timestamp": "35:39"
+    },
+    {
+     "name": "セグエグループ",
+     "ticker": "3968",
+     "stance": "bullish",
+     "timestamp": "39:03"
+    },
+    {
+     "name": "網屋",
+     "ticker": "4258",
+     "stance": "bullish",
+     "timestamp": "40:31"
+    },
+    {
+     "name": "HENNGE",
+     "ticker": "4475",
+     "stance": "neutral",
+     "timestamp": "41:59"
     },
     {
      "name": "オンコリスバイオファーマ",
      "ticker": "4588",
      "stance": "neutral",
-     "timestamp": "23:02"
+     "timestamp": "43:08"
+    },
+    {
+     "name": "ノースサンド",
+     "ticker": "4377",
+     "stance": "bullish",
+     "timestamp": "50:00"
     }
    ]
   },
