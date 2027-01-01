@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T15:07:18.645084+09:00",
+ "generated_at": "2027-01-02T00:00:05.701614+09:00",
  "channels": [
   {
    "id": "UCsaeHha7ai_NNX8or8Jyb-g",
@@ -514,8 +514,8 @@
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 139787428,
-    "volume_ratio": 0.56,
+    "volume": 140789800,
+    "volume_ratio": 0.57,
     "rsi14": 42.5,
     "rsi_zone": "中立",
     "ma25": 138.17,
@@ -569,7 +569,7 @@
     "market_open": false,
     "symbol": "NVDA",
     "source": "yahoo",
-    "fetched_at": "2026-12-31T23:38:49.255288+00:00"
+    "fetched_at": "2027-01-01T15:00:05.711021+00:00"
    }
   },
   {
@@ -2842,7 +2842,7 @@
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 4586254,
+    "volume": 4588800,
     "volume_ratio": 0.75,
     "rsi14": 52.7,
     "rsi_zone": "中立",
@@ -2897,7 +2897,7 @@
     "market_open": false,
     "symbol": "WDC",
     "source": "yahoo",
-    "fetched_at": "2026-12-31T23:38:49.255288+00:00"
+    "fetched_at": "2027-01-01T15:00:05.711021+00:00"
    }
   },
   {
@@ -3156,7 +3156,7 @@
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 19413317,
+    "volume": 19478300,
     "volume_ratio": 0.56,
     "rsi14": 47.3,
     "rsi_zone": "中立",
@@ -3211,7 +3211,7 @@
     "market_open": false,
     "symbol": "ORCL",
     "source": "yahoo",
-    "fetched_at": "2026-12-31T23:38:49.255288+00:00"
+    "fetched_at": "2027-01-01T15:00:05.711021+00:00"
    }
   },
   {
@@ -3260,7 +3260,7 @@
     "live": null,
     "live_change_pct": null,
     "live_time": null,
-    "volume": 26527114,
+    "volume": 26664600,
     "volume_ratio": 0.73,
     "rsi14": 41.5,
     "rsi_zone": "中立",
@@ -3315,7 +3315,7 @@
     "market_open": false,
     "symbol": "MU",
     "source": "yahoo",
-    "fetched_at": "2026-12-31T23:38:49.255288+00:00"
+    "fetched_at": "2027-01-01T15:00:05.711021+00:00"
    }
   },
   {
